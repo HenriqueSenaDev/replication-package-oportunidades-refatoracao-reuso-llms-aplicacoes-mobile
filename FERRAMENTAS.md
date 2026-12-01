@@ -91,4 +91,4 @@ Consulte a [documentação oficial de instalação do CodeQL CLI](https://docs.g
 
 ## Particularidades dos projetos
 
-A pasta `especificidades/` será criada na raiz do repositório para reunir as particularidades e os procedimentos de cada projeto. Para extrair Kotlin com o CodeQL, é necessário compilar as fontes selecionadas durante a criação da base.
+A pasta `especificidades/`, na raiz do repositório, reúne as particularidades e os procedimentos de cada projeto. Para extrair Kotlin com o CodeQL, é necessário compilar as fontes selecionadas durante a criação da base.

@@ -20,9 +20,17 @@ A contagem abrange arquivos `.java` e `.kt` rastreados pelo Git, incluindo teste
 Os valores foram obtidos com o script [contar_linhas.py](contar_linhas.py), usando Python 3 e Pygments 2.17.2. Para reproduzi-los, coloque os clones completos na pasta `repositorios/`, mantenha os arquivos das cópias de trabalho sem alterações nos commits indicados e execute, na raiz deste repositório:
 
 ```bash
-python3 contar_linhas.py
+python3 -m venv .venv
+.venv/bin/python -m pip install Pygments==2.17.2
+.venv/bin/python contar_linhas.py
 ```
 
 ## Ferramentas
 
 Consulte [FERRAMENTAS.md](FERRAMENTAS.md) para conhecer e instalar as ferramentas de análise utilizadas na pesquisa.
+
+## Métricas estáticas
+
+Consulte [METRICAS_ESTATICAS.md](METRICAS_ESTATICAS.md) para conhecer as métricas, seus objetivos e as ferramentas utilizadas.
+
+Os [resultados antes da refatoração](resultados/metricas-estaticas/pre-refatoracao/README.md) estão organizados por ferramenta, com o histórico das coletas.
