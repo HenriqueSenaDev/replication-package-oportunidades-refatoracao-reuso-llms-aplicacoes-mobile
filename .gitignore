@@ -1,0 +1,9 @@
+/repositorios/
+/ferramentas/
+/resultados/codeql/*/
+/resultados/codeql/*.bqrs
+/resultados/codeql/antennapod-acoplamento.csv
+__pycache__/
+*.py[cod]
+
+.venv/
