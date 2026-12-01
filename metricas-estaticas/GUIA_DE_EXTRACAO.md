@@ -41,16 +41,16 @@ Os comandos abaixo são um **exemplo para o AntennaPod**, usando a base registra
 
 ```bash
 ferramentas/codeql/codeql query run metricas-estaticas/consultas/acoplamento/acoplamento.ql \
-  --database=resultados/metricas-estaticas/pre-refatoracao/codeql/antennapod-master-playdebug-com-testes \
-  --output=resultados/metricas-estaticas/pre-refatoracao/codeql/antennapod-acoplamento.bqrs
+  --database=resultados/pre-refatoracao/metricas-estaticas/code-ql/antennapod/antennapod-master-playdebug-com-testes \
+  --output=resultados/pre-refatoracao/metricas-estaticas/code-ql/antennapod/antennapod-acoplamento.bqrs
 
 ferramentas/codeql/codeql bqrs decode --format=csv \
-  --output=resultados/metricas-estaticas/pre-refatoracao/codeql/antennapod-acoplamento.csv \
-  resultados/metricas-estaticas/pre-refatoracao/codeql/antennapod-acoplamento.bqrs
+  --output=resultados/pre-refatoracao/metricas-estaticas/code-ql/antennapod/antennapod-acoplamento.csv \
+  resultados/pre-refatoracao/metricas-estaticas/code-ql/antennapod/antennapod-acoplamento.bqrs
 
 python3 metricas-estaticas/scripts/normalizar_csv_codeql.py repositorios/AntennaPod \
-  resultados/metricas-estaticas/pre-refatoracao/codeql/antennapod-acoplamento.csv \
-  resultados/metricas-estaticas/pre-refatoracao/codeql/antennapod-acoplamento-relativo.csv
+  resultados/pre-refatoracao/metricas-estaticas/code-ql/antennapod/antennapod-acoplamento.csv \
+  resultados/pre-refatoracao/metricas-estaticas/code-ql/antennapod/antennapod-acoplamento-relativo.csv
 ```
 
 O CSV bruto contém caminhos absolutos da máquina; o CSV normalizado é apropriado para compartilhar. Preserve os resultados existentes ou escolha novos nomes ao repetir a análise.
@@ -62,7 +62,7 @@ O [script de auditoria](scripts/auditar_cobertura_codeql.py) compara os arquivos
 ```bash
 python3 metricas-estaticas/scripts/auditar_cobertura_codeql.py \
   repositorios/AntennaPod \
-  resultados/metricas-estaticas/pre-refatoracao/codeql/antennapod-master-playdebug-com-testes/src.zip
+  resultados/pre-refatoracao/metricas-estaticas/code-ql/antennapod/antennapod-master-playdebug-com-testes/src.zip
 ```
 
 A presença de um arquivo no arquivo de fontes não comprova, sozinha, que todos os seus elementos foram extraídos semanticamente sem erros. Avalie as ausências conforme a variante e os módulos selecionados.
@@ -94,11 +94,11 @@ Antes de executar o scanner, compile as fontes necessárias conforme o documento
 - [Analisar o Nextcloud Android](../especificidades/nextcloud.md#sonarqube--compilar-e-analisar)
 - [Analisar o Signal Android](../especificidades/signal.md#sonarqube--compilar-e-analisar)
 
-O scanner envia o relatório ao servidor; aguarde também a tarefa de processamento do servidor terminar com `SUCCESS`. O identificador dessa tarefa aparece no log do scanner e no arquivo `report-task.txt` gerado pela análise. Guarde o log da execução para registrar eventuais avisos.
+O scanner envia o relatório ao servidor; aguarde também a tarefa de processamento do servidor terminar com `SUCCESS`. O identificador dessa tarefa aparece na saída do scanner e no arquivo `report-task.txt` gerado pela análise. Registre os avisos relevantes nos metadados da execução.
 
 ## 7. SonarQube — exportar os resultados
 
-O [script de exportação SonarQube](scripts/exportar_resultados_sonar.py) consulta o servidor e gera um CSV com medidas por arquivo, um resumo por linguagem e arquivos JSON com componentes e metadados. Use-o somente após confirmar `SUCCESS` e com o token definido no ambiente. O script exige a chave do projeto, o identificador da tarefa, o commit, a variante, a versão do scanner, o caminho do log e o prefixo dos arquivos de saída; esses valores variam por projeto e por execução.
+O [script de exportação SonarQube](scripts/exportar_resultados_sonar.py) consulta o servidor e gera um CSV com medidas por arquivo, um resumo por linguagem e arquivos JSON com componentes e metadados. Use-o somente após confirmar `SUCCESS` e com o token definido no ambiente. O script exige a chave do projeto, o identificador da tarefa, o commit, a variante, a versão do scanner e o prefixo dos arquivos de saída; esses valores variam por projeto e por execução. O argumento `--log` é opcional; sem ele, avisos não são extraídos automaticamente.
 
 Para consultar os argumentos disponíveis, execute:
 
@@ -106,4 +106,4 @@ Para consultar os argumentos disponíveis, execute:
 python3 metricas-estaticas/scripts/exportar_resultados_sonar.py --help
 ```
 
-O script consulta as medidas atuais da chave informada; confirme que elas pertencem à análise que deseja exportar antes de usá-lo. Os resultados já coletados estão em `resultados/metricas-estaticas/pre-refatoracao/sonarqube/`. Para uma nova execução, guarde separadamente o identificador da tarefa, a chave e os demais parâmetros junto aos resultados para torná-la reproduzível.
+O script consulta as medidas atuais da chave informada; confirme que elas pertencem à análise que deseja exportar antes de usá-lo. Os resultados já coletados estão em `resultados/pre-refatoracao/metricas-estaticas/sonar-qube/`. Para uma nova execução, guarde separadamente o identificador da tarefa, a chave e os demais parâmetros junto aos resultados para torná-la reproduzível.

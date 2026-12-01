@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "serverVersion": "26.11.0.134175",
+    "analysisId": "c20e5d4e-8359-4fb1-8240-2d0fb98802ca",
+    "analysisStatus": "SUCCESS",
+    "executedAt": "2026-11-25T12:18:11+0000",
+    "scannerVersion": "SonarScanner for Gradle 7.3.1.8318",
+    "repositoryCommit": "d80704ab561a411d17c9454330930281265b72b8",
+    "variant": "pureDebug",
+    "testsIndexed": 35,
+    "unitTestFiles": 18,
+    "androidTestFiles": 17,
+    "testMeasuresReturned": 0,
+    "warnings": [
+      "Android Lint report files unavailable for app/api/backend/widgets.",
+      "Missing blame information for root build.gradle.kts.",
+      "Scanner reported unresolved imports/types and preview features."
+    ],
+    "note": "A decisão metodológica é manter a métrica Sonar restrita à produção e registrar que os testes são excluídos das métricas de código-fonte."
+  },
+  "projectMeasures": {
+    "complexity": "8952",
+    "functions": "4177",
+    "classes": "1095",
+    "ncloc": "106200",
+    "files": "1051",
+    "lines": "144323"
+  },
+  "scannerCommand": "SONAR_TOKEN=<token-local> ./gradlew sonar --no-daemon --no-parallel --max-workers=1 -Dorg.gradle.jvmargs=-Xmx1536m -Pkotlin.daemon.jvmargs=-Xmx1g -Dsonar.scanner.javaOpts=-Xmx1024m --console=plain",
+  "result": "BUILD SUCCESSFUL; Sonar Compute Engine task status SUCCESS. Gradle output: BUILD SUCCESSFUL in 1m 37s.",
+  "runLog": "The console output was captured during execution but tee could not create its target because the intermediate directory did not exist. A later attempted log file is retained separately and is explicitly marked as a failed configuration test."
+}

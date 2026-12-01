@@ -48,7 +48,7 @@ def main():
     parser.add_argument("--commit", required=True)
     parser.add_argument("--variant", required=True)
     parser.add_argument("--scanner-version", required=True)
-    parser.add_argument("--log", required=True, type=Path)
+    parser.add_argument("--log", type=Path, help="log opcional para registrar avisos")
     parser.add_argument("--output-prefix", required=True, type=Path)
     parser.add_argument("--note", default="")
     args = parser.parse_args()
@@ -98,7 +98,7 @@ def main():
             )
 
     warnings = []
-    if args.log.exists():
+    if args.log is not None and args.log.exists():
         for line in args.log.read_text(encoding="utf-8", errors="replace").splitlines():
             if " WARN " in line:
                 message = line.split(" WARN ", 1)[1].strip()

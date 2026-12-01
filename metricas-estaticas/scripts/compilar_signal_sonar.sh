@@ -15,8 +15,7 @@ COMMON_ARGS=(
 ./gradlew "${COMMON_ARGS[@]}" \
   -Dorg.gradle.jvmargs='-Xmx6g -Dfile.encoding=UTF-8 -XX:+UseParallelGC -XX:MaxMetaspaceSize=1g' \
   :Signal-Android:compilePlayProdReleaseKotlin \
-  :Signal-Android:compilePlayProdReleaseJavaWithJavac \
-  2>&1 | tee "$STUDY_ROOT/resultados/metricas-estaticas/pre-refatoracao/sonarqube/signal-playprodrelease-build.log"
+  :Signal-Android:compilePlayProdReleaseJavaWithJavac
 
 ./gradlew "${COMMON_ARGS[@]}" \
   -Dorg.gradle.jvmargs='-Xmx6g -Dfile.encoding=UTF-8 -XX:+UseParallelGC -XX:MaxMetaspaceSize=1g' \
@@ -36,5 +35,4 @@ COMMON_ARGS=(
   :demo:list-detail:compileReleaseKotlin :demo:list-detail:compileReleaseJavaWithJavac \
   :screener:compileReleaseKotlin :screener:compileReleaseJavaWithJavac \
   :fast-lint:compileKotlin :fast-lint:compileJava \
-  :lintchecks:compileKotlin :lintchecks:compileJava \
-  2>&1 | tee "$STUDY_ROOT/resultados/metricas-estaticas/pre-refatoracao/sonarqube/signal-auxiliary-modules-build.log"
+  :lintchecks:compileKotlin :lintchecks:compileJava

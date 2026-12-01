@@ -1,0 +1,4 @@
+arquivo,nome_tipo,linha,acoplamento_total,acoplamento_codigo_fonte
+wire-handler/lib/src/main/kotlin/org/signal/wire/Factory.kt,org.signal.wire.Factory,5,5,1
+wire-handler/lib/src/main/kotlin/org/signal/wire/Handler.kt,org.signal.wire.Handler,19,5,1
+wire-handler/lib/src/main/kotlin/org/signal/wire/Handler.kt,org.signal.wire.Handler$Companion,21,4,1

@@ -1,0 +1,47 @@
+{
+  "metadata": {
+    "serverVersion": "26.11.0.134175",
+    "analysisId": "c20e5d4e-8359-4fb1-8240-2d0fb98802ca",
+    "analysisStatus": "SUCCESS",
+    "executedAt": "2026-11-25T12:18:11+0000",
+    "scannerVersion": "SonarScanner for Gradle 7.3.1.8318",
+    "repositoryCommit": "d80704ab561a411d17c9454330930281265b72b8",
+    "variant": "pureDebug",
+    "testsIndexed": 35,
+    "unitTestFiles": 18,
+    "androidTestFiles": 17,
+    "testMeasuresReturned": 0,
+    "warnings": [
+      "Android Lint report files unavailable for app/api/backend/widgets.",
+      "Missing blame information for root build.gradle.kts.",
+      "Scanner reported unresolved imports/types and preview features."
+    ],
+    "note": "A decisão metodológica é manter a métrica Sonar restrita à produção e registrar que os testes são excluídos das métricas de código-fonte."
+  },
+  "projectMeasures": {
+    "complexity": "8952",
+    "functions": "4177",
+    "classes": "1095",
+    "ncloc": "106200",
+    "files": "1051",
+    "lines": "144323"
+  },
+  "productionFileCount": 638,
+  "testFileCount": 35,
+  "byLanguage": {
+    "java": {
+      "files": 107,
+      "complexity": 2134,
+      "functions": 1358,
+      "classes": 207,
+      "ncloc": 10913
+    },
+    "kotlin": {
+      "files": 531,
+      "complexity": 6818,
+      "functions": 2819,
+      "classes": 888,
+      "ncloc": 57559
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "metadata": {
+    "serverVersion": "26.11.0.134175",
+    "analysisId": "382c16ce-215a-4f45-88a6-32fe082866a0",
+    "analysisStatus": "SUCCESS",
+    "executedAt": "2026-11-25T13:17:21+0000",
+    "scannerVersion": "SonarScanner CLI 7.2.0.5079",
+    "repositoryCommit": "f196548ce87fa92f7ab9ffaa3692e9ab5f70acfc",
+    "variant": "playDebug",
+    "productionFilesIndexed": 551,
+    "testFilesIndexed": 90,
+    "note": "Test files were indexed separately; Sonar source-code metrics exclude them."
+  },
+  "projectMeasures": {
+    "complexity": "11409",
+    "functions": "4174",
+    "classes": "674",
+    "ncloc": "57568",
+    "files": "551",
+    "lines": "69965"
+  },
+  "scannerCommand": "SONAR_TOKEN=$SONAR_TOKEN sonar-scanner -Dproject.settings=../../configuracoes/sonar/antennapod-master-playdebug.properties (executado dentro de repositorios/AntennaPod)",
+  "compilationDuringSonar": "none; used pre-existing CodeQL build outputs",
+  "scannerGradleAttempt": "failed before analysis in :app:sonarResolver with fileCollection is null; not used for results",
+  "warnings": [
+    "Java libraries and test libraries were not provided to CLI.",
+    "Unresolved imports/types reported.",
+    "Preview features reported."
+  ],
+  "result": "SonarScanner CLI EXECUTION SUCCESS; Compute Engine analysis SUCCESS."
+}

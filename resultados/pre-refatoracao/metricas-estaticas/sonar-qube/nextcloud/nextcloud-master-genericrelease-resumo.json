@@ -1,0 +1,48 @@
+{
+  "metadata": {
+    "serverVersion": "26.11.0.134175",
+    "analysisId": "848db528-f176-4354-88de-50e2019b08f7",
+    "analysisStatus": "SUCCESS",
+    "executedAt": "2026-11-25T14:50:02+0000",
+    "scannerVersion": "SonarScanner CLI 7.2.0.5079",
+    "repositoryCommit": "846e22f76c10b2b156c5f9f3145d8643b85dbc79",
+    "variant": "genericRelease",
+    "productionFilesIndexed": 1184,
+    "testFilesIndexed": 0,
+    "note": "A análise considera apenas os diretórios de produção main, generic e release da variante genericRelease. Testes não foram compilados nem incluídos.",
+    "warnings": [
+      "Missing 'sonar.java.libraries' property. You might end up with less precise analysis results.",
+      "Unresolved imports/types have been detected during analysis. Enable DEBUG mode to see them.",
+      "Use of preview features have been detected during analysis. Enable DEBUG mode to see them.",
+      "Test files were detected using a path heuristic because \"sonar.tests\" is not set. To improve the analysis accuracy, it is recommended to configure it, e.g.: \"sonar.tests=src/test\"."
+    ]
+  },
+  "projectMeasures": {
+    "complexity": "16930",
+    "functions": "8120",
+    "classes": "1640",
+    "ncloc": "110843",
+    "files": "1184",
+    "lines": "148570"
+  },
+  "productionFileCount": 1184,
+  "testFileCount": 0,
+  "byLanguage": {
+    "java": {
+      "files": 199,
+      "complexity": 4334,
+      "functions": 1984,
+      "classes": 251,
+      "ncloc": 25245,
+      "lines": 35608
+    },
+    "kotlin": {
+      "files": 985,
+      "complexity": 12596,
+      "functions": 6136,
+      "classes": 1389,
+      "ncloc": 85598,
+      "lines": 112962
+    }
+  }
+}

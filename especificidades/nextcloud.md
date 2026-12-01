@@ -10,9 +10,10 @@ Instale a plataforma Android necessária:
 ## CodeQL — criar a base
 Execute no clone `repositorios/nextcloud-android`. O comando utilizado inclui `testGenericDebugUnitTest` e, portanto, **executa testes unitários**. Escolha um novo caminho de base se ele já existir.
 ```bash
+mkdir -p resultados/pre-refatoracao/metricas-estaticas/code-ql/nextcloud
 cd repositorios/nextcloud-android
 ../../ferramentas/codeql/codeql database create \
-  ../../resultados/metricas-estaticas/pre-refatoracao/codeql/nextcloud-master-genericdebug-com-testes-v3 \
+  ../../resultados/pre-refatoracao/metricas-estaticas/code-ql/nextcloud/nextcloud-master-genericdebug-com-testes-v3 \
   --language=java-kotlin --threads=1 --ram=3500 \
   --command='./gradlew --no-daemon --no-build-cache --rerun-tasks --no-parallel --max-workers=1 -Dorg.gradle.jvmargs=-Xmx2g -Pkotlin.compiler.execution.strategy=in-process :app:assembleGenericDebug :app:testGenericDebugUnitTest :app:assembleGenericDebugAndroidTest'
 cd ../..

@@ -4,9 +4,10 @@ Use JDK 21, Gradle Wrapper do projeto, plataforma Android 37.0, build tools 36.0
 ## CodeQL — criar a base
 O comando seguinte captura a variante principal e os testes selecionados. Ele não inclui o sub-build `wire-handler/lib`; a extração unificada permanece pendente no caderno. Escolha um novo caminho de base se ele já existir.
 ```bash
+mkdir -p resultados/pre-refatoracao/metricas-estaticas/code-ql/signal
 cd repositorios/Signal-Android
 ../../ferramentas/codeql/codeql database create \
-  ../../resultados/metricas-estaticas/pre-refatoracao/codeql/signal-main-playproddebug-com-testes-v1 \
+  ../../resultados/pre-refatoracao/metricas-estaticas/code-ql/signal/signal-main-playproddebug-com-testes-v1 \
   --language=java-kotlin --threads=1 --ram=2500 \
   --command='./gradlew --no-daemon --no-build-cache --no-configuration-cache --rerun-tasks --no-parallel --max-workers=1 -Dorg.gradle.jvmargs=-Xmx4g -Pkotlin.compiler.execution.strategy=in-process :Signal-Android:assemblePlayProdDebug :Signal-Android:compilePlayProdDebugUnitTestSources :Signal-Android:compilePlayProdDebugAndroidTestSources :Signal-Android:compilePlayProdDebugScreenshotTestSources compileDebugKotlin compileDebugJavaWithJavac compileDebugUnitTestSources compileDebugAndroidTestSources compileDebugScreenshotTestSources assembleDebugTestFixtures compileKotlin compileJava compileTestKotlin compileTestJava'
 cd ../..

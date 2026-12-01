@@ -1,8 +1,8 @@
 /repositorios/
 /ferramentas/
-/resultados/metricas-estaticas/pre-refatoracao/codeql/*/
-/resultados/metricas-estaticas/pre-refatoracao/codeql/*.bqrs
-/resultados/metricas-estaticas/pre-refatoracao/codeql/*-acoplamento.csv
+/resultados/pre-refatoracao/metricas-estaticas/code-ql/*/*/
+/resultados/pre-refatoracao/metricas-estaticas/code-ql/*/*.bqrs
+/resultados/pre-refatoracao/metricas-estaticas/code-ql/*/*-acoplamento.csv
 __pycache__/
 *.py[cod]
 

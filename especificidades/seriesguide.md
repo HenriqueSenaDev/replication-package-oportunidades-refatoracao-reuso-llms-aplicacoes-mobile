@@ -17,9 +17,10 @@ O patch configura o scanner Gradle e a variante. O build usa um arquivo `app/goo
 ## CodeQL — criar a base
 As tarefas compilam as fontes de produção e testes selecionadas. Escolha um novo caminho de base se ele já existir.
 ```bash
+mkdir -p resultados/pre-refatoracao/metricas-estaticas/code-ql/seriesguide
 cd repositorios/SeriesGuide-codeql
 ../../ferramentas/codeql/codeql database create \
-  ../../resultados/metricas-estaticas/pre-refatoracao/codeql/seriesguide-main-puredebug-com-testes \
+  ../../resultados/pre-refatoracao/metricas-estaticas/code-ql/seriesguide/seriesguide-main-puredebug-com-testes \
   --language=java-kotlin --threads=1 --ram=1800 \
   --command='./gradlew --no-daemon --no-build-cache --rerun-tasks --no-parallel --max-workers=1 -Dorg.gradle.jvmargs=-Xmx1536m -Pkotlin.daemon.jvmargs=-Xmx2g :app:compilePureDebugKotlin :app:compilePureDebugJavaWithJavac :app:compilePureDebugUnitTestKotlin :app:compilePureDebugUnitTestJavaWithJavac :app:compilePureDebugAndroidTestKotlin :app:compilePureDebugAndroidTestJavaWithJavac :api:compileDebugJavaWithJavac :backend:compileDebugKotlin :backend:compileDebugJavaWithJavac :widgets:compileDebugKotlin :widgets:compileDebugJavaWithJavac'
 cd ../..

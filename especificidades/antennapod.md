@@ -4,10 +4,10 @@ Use JDK 21, Android SDK 36 e o Gradle Wrapper do projeto. A variante é `playDeb
 ## CodeQL — criar a base
 A captura compila fontes da variante e testes selecionados. Escolha um novo caminho de base se ela já existir.
 ```bash
-mkdir -p resultados/metricas-estaticas/pre-refatoracao/codeql
+mkdir -p resultados/pre-refatoracao/metricas-estaticas/code-ql/antennapod
 cd repositorios/AntennaPod
 ../../ferramentas/codeql/codeql database create \
-  ../../resultados/metricas-estaticas/pre-refatoracao/codeql/antennapod-master-playdebug-com-testes \
+  ../../resultados/pre-refatoracao/metricas-estaticas/code-ql/antennapod/antennapod-master-playdebug-com-testes \
   --language=java-kotlin \
   --command='./gradlew --no-daemon --no-build-cache --rerun-tasks assemblePlayDebug assemblePlayDebugUnitTest assembleDebugUnitTest assemblePlayDebugAndroidTest'
 cd ../..
