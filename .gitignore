@@ -1,8 +1,8 @@
 /repositorios/
 /ferramentas/
-/resultados/codeql/*/
-/resultados/codeql/*.bqrs
-/resultados/codeql/antennapod-acoplamento.csv
+/resultados/metricas-estaticas/pre-refatoracao/codeql/*/
+/resultados/metricas-estaticas/pre-refatoracao/codeql/*.bqrs
+/resultados/metricas-estaticas/pre-refatoracao/codeql/*-acoplamento.csv
 __pycache__/
 *.py[cod]
 

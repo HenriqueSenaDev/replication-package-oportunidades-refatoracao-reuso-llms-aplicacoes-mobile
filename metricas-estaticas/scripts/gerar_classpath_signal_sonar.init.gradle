@@ -1,0 +1,22 @@
+// Init script de apoio à análise Sonar do Signal-Android.
+// Extrai os JARs do classpath exato de compilePlayProdReleaseJavaWithJavac.
+gradle.projectsEvaluated {
+  gradle.rootProject.allprojects.each { p ->
+    if (p.path.endsWith('Signal-Android')) {
+      p.tasks.register('dumpSonarClasspath') {
+        doLast {
+          def compileTask = p.tasks.getByName('compilePlayProdReleaseJavaWithJavac')
+          def jars = compileTask.classpath.files
+            .findAll { it.isFile() && it.name.endsWith('.jar') }
+            .collect { it.canonicalPath }
+            .unique()
+            .sort()
+          def output = new File(p.projectDir, 'build/sonar-java-libraries.txt')
+          output.parentFile.mkdirs()
+          output.text = jars.join(',')
+          println("Sonar Java libraries: ${jars.size()} JARs -> ${output}")
+        }
+      }
+    }
+  }
+}
