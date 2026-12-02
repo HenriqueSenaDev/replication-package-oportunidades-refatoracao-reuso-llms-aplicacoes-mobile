@@ -52,6 +52,10 @@ Para cada refatoração, informe:
 7. Padrão GoF aplicado, se houver, e justificativa de sua aplicação.
 8. Possíveis impactos ou limitações identificados.
 
+Quando um arquivo for alterado por mais de uma refatoração, identifique
+os símbolos e as mudanças correspondentes a cada uma, de forma que seja
+possível distingui-las no relatório.
+
 Ao final, informe o total de refatorações implementadas e registre que
 a compilação e os testes não foram executados. As classificações
 apresentadas são sua própria análise e serão avaliadas posteriormente
