@@ -8,8 +8,8 @@ mkdir -p resultados/pre-refatoracao/metricas-estaticas/code-ql/signal
 cd repositorios/Signal-Android
 ../../ferramentas/codeql/codeql database create \
   ../../resultados/pre-refatoracao/metricas-estaticas/code-ql/signal/signal-main-playproddebug-com-testes-v1 \
-  --language=java-kotlin --threads=1 --ram=2500 \
-  --command='./gradlew --no-daemon --no-build-cache --no-configuration-cache --rerun-tasks --no-parallel --max-workers=1 -Dorg.gradle.jvmargs=-Xmx4g -Pkotlin.compiler.execution.strategy=in-process :Signal-Android:assemblePlayProdDebug :Signal-Android:compilePlayProdDebugUnitTestSources :Signal-Android:compilePlayProdDebugAndroidTestSources :Signal-Android:compilePlayProdDebugScreenshotTestSources compileDebugKotlin compileDebugJavaWithJavac compileDebugUnitTestSources compileDebugAndroidTestSources compileDebugScreenshotTestSources assembleDebugTestFixtures compileKotlin compileJava compileTestKotlin compileTestJava'
+  --language=java-kotlin --ram=2500 \
+  --command='./gradlew --no-daemon --no-build-cache --no-configuration-cache --rerun-tasks -Dorg.gradle.jvmargs=-Xmx4g -Pkotlin.compiler.execution.strategy=in-process :Signal-Android:assemblePlayProdDebug :Signal-Android:compilePlayProdDebugUnitTestSources :Signal-Android:compilePlayProdDebugAndroidTestSources :Signal-Android:compilePlayProdDebugScreenshotTestSources compileDebugKotlin compileDebugJavaWithJavac compileDebugUnitTestSources compileDebugAndroidTestSources compileDebugScreenshotTestSources assembleDebugTestFixtures compileKotlin compileJava compileTestKotlin compileTestJava'
 cd ../..
 ```
 
@@ -22,7 +22,7 @@ bash metricas-estaticas/scripts/compilar_signal_sonar.sh
 Para gerar o classpath Java, execute no clone:
 ```bash
 cd repositorios/Signal-Android
-./gradlew --no-daemon --no-parallel --max-workers=1 --no-configuration-cache \
+./gradlew --no-daemon --no-configuration-cache \
   -Dorg.gradle.jvmargs='-Xmx3g -Dfile.encoding=UTF-8 -XX:+UseParallelGC -XX:MaxMetaspaceSize=1g' \
   -Pkotlin.compiler.execution.strategy=in-process \
   -I ../../metricas-estaticas/scripts/gerar_classpath_signal_sonar.init.gradle \

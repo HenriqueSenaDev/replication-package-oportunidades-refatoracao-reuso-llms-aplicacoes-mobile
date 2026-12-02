@@ -20,6 +20,8 @@ git -C repositorios/Signal-Android switch --detach 2dd57038758b7630c028dcfd5eaf4
 
 As compilações da coleta usaram JDK 21 e os Gradle Wrappers dos projetos. Instale os componentes Android e aceite as licenças exigidas conforme o documento de especificidades de cada projeto. Execute um projeto por vez.
 
+Se necessário, limite o paralelismo com `--max-workers=N` nos comandos Gradle e `--threads=N` nos comandos CodeQL, substituindo `N` pela quantidade desejada. No script de compilação do Signal, a opção Gradle pode ser acrescentada a `COMMON_ARGS`.
+
 ## 2. CodeQL — criar a base
 
 Uma **base CodeQL** é um diretório que reúne os dados extraídos das fontes e das relações entre elementos do código, além de um arquivo com fontes capturadas. A consulta de acoplamento lê essa base; ela precisa estar finalizada antes da consulta.

@@ -6,8 +6,6 @@ cd "$STUDY_ROOT/repositorios/Signal-Android"
 
 COMMON_ARGS=(
   --no-daemon
-  --no-parallel
-  --max-workers=1
   --no-configuration-cache
   -Pkotlin.compiler.execution.strategy=in-process
 )

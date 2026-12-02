@@ -21,8 +21,8 @@ mkdir -p resultados/pre-refatoracao/metricas-estaticas/code-ql/seriesguide
 cd repositorios/SeriesGuide-codeql
 ../../ferramentas/codeql/codeql database create \
   ../../resultados/pre-refatoracao/metricas-estaticas/code-ql/seriesguide/seriesguide-main-puredebug-com-testes \
-  --language=java-kotlin --threads=1 --ram=1800 \
-  --command='./gradlew --no-daemon --no-build-cache --rerun-tasks --no-parallel --max-workers=1 -Dorg.gradle.jvmargs=-Xmx1536m -Pkotlin.daemon.jvmargs=-Xmx2g :app:compilePureDebugKotlin :app:compilePureDebugJavaWithJavac :app:compilePureDebugUnitTestKotlin :app:compilePureDebugUnitTestJavaWithJavac :app:compilePureDebugAndroidTestKotlin :app:compilePureDebugAndroidTestJavaWithJavac :api:compileDebugJavaWithJavac :backend:compileDebugKotlin :backend:compileDebugJavaWithJavac :widgets:compileDebugKotlin :widgets:compileDebugJavaWithJavac'
+  --language=java-kotlin --ram=1800 \
+  --command='./gradlew --no-daemon --no-build-cache --rerun-tasks -Dorg.gradle.jvmargs=-Xmx1536m -Pkotlin.daemon.jvmargs=-Xmx2g :app:compilePureDebugKotlin :app:compilePureDebugJavaWithJavac :app:compilePureDebugUnitTestKotlin :app:compilePureDebugUnitTestJavaWithJavac :app:compilePureDebugAndroidTestKotlin :app:compilePureDebugAndroidTestJavaWithJavac :api:compileDebugJavaWithJavac :backend:compileDebugKotlin :backend:compileDebugJavaWithJavac :widgets:compileDebugKotlin :widgets:compileDebugJavaWithJavac'
 cd ../..
 
 ```
@@ -31,7 +31,7 @@ cd ../..
 Se os bytecodes necessários ainda não existirem, compile:
 ```bash
 cd repositorios/SeriesGuide-codeql
-./gradlew --no-daemon --no-build-cache --rerun-tasks --no-parallel --max-workers=1 \
+./gradlew --no-daemon --no-build-cache --rerun-tasks \
   -Dorg.gradle.jvmargs=-Xmx1536m -Pkotlin.daemon.jvmargs=-Xmx2g \
   :app:compilePureDebugKotlin :app:compilePureDebugJavaWithJavac \
   :app:compilePureDebugUnitTestKotlin :app:compilePureDebugUnitTestJavaWithJavac \
@@ -46,7 +46,7 @@ Com o servidor ativo e `SONAR_TOKEN` definido, execute o scanner Gradle:
 ```bash
 cd repositorios/SeriesGuide-codeql
 SONAR_TOKEN="$SONAR_TOKEN" ./gradlew sonar \
-  --no-daemon --no-parallel --max-workers=1 \
+  --no-daemon \
   -Dorg.gradle.jvmargs=-Xmx1536m \
   -Pkotlin.daemon.jvmargs=-Xmx1g \
   -Dsonar.scanner.javaOpts=-Xmx1024m \

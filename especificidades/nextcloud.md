@@ -14,8 +14,8 @@ mkdir -p resultados/pre-refatoracao/metricas-estaticas/code-ql/nextcloud
 cd repositorios/nextcloud-android
 ../../ferramentas/codeql/codeql database create \
   ../../resultados/pre-refatoracao/metricas-estaticas/code-ql/nextcloud/nextcloud-master-genericdebug-com-testes-v3 \
-  --language=java-kotlin --threads=1 --ram=3500 \
-  --command='./gradlew --no-daemon --no-build-cache --rerun-tasks --no-parallel --max-workers=1 -Dorg.gradle.jvmargs=-Xmx2g -Pkotlin.compiler.execution.strategy=in-process :app:assembleGenericDebug :app:testGenericDebugUnitTest :app:assembleGenericDebugAndroidTest'
+  --language=java-kotlin --ram=3500 \
+  --command='./gradlew --no-daemon --no-build-cache --rerun-tasks -Dorg.gradle.jvmargs=-Xmx2g -Pkotlin.compiler.execution.strategy=in-process :app:assembleGenericDebug :app:testGenericDebugUnitTest :app:assembleGenericDebugAndroidTest'
 cd ../..
 ```
 
@@ -23,7 +23,7 @@ cd ../..
 No clone `repositorios/nextcloud-android`, compile as fontes de produção:
 ```bash
 cd repositorios/nextcloud-android
-./gradlew --no-daemon --no-parallel --max-workers=1 \
+./gradlew --no-daemon \
   -Dorg.gradle.jvmargs='-Xmx2g -Dfile.encoding=UTF-8 -XX:+UseParallelGC -XX:MaxMetaspaceSize=512m' \
   -Pkotlin.compiler.execution.strategy=in-process \
   :app:compileGenericReleaseKotlin :app:compileGenericReleaseJavaWithJavac
