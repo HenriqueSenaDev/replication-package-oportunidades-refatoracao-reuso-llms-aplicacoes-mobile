@@ -1,6 +1,10 @@
 # Resultados da pesquisa
 
-Esta pasta reúne as saídas das análises dos projetos nas versões originais, antes das refatorações.
+Esta pasta reúne os resultados dos projetos antes e depois das refatorações.
+
+Os resultados das refatorações estão organizados por modelo em [pos-refatoracao/](pos-refatoracao/).
+
+## Métricas antes das refatorações
 
 | Projeto | Complexidade ciclomática Java | Complexidade ciclomática Kotlin | Registros CodeQL Java | Registros CodeQL Kotlin |
 | --- | ---: | ---: | ---: | ---: |
