@@ -1,0 +1,37 @@
+{
+  "metadata": {
+    "serverVersion": "26.11.0.134175",
+    "analysisId": "32762f12-1afa-43f2-8f4b-e52b4f3fa02e",
+    "analysisStatus": "SUCCESS",
+    "executedAt": "2026-12-04T12:10:09+0000",
+    "scannerVersion": "SonarScanner CLI 7.2.0.5079",
+    "repositoryCommit": "289da3da2c34a1f9dd1f0e974401ca11777c774f",
+    "variant": "genericRelease",
+    "productionFilesIndexed": 1187,
+    "testFilesIndexed": 0,
+    "note": "Produção main, generic e release; testes fora do escopo Sonar.",
+    "warnings": [
+      "Missing 'sonar.java.libraries' property. You might end up with less precise analysis results.",
+      "Unresolved imports/types have been detected during analysis. Enable DEBUG mode to see them.",
+      "Use of preview features have been detected during analysis. Enable DEBUG mode to see them.",
+      "Test files were detected using a path heuristic because \"sonar.tests\" is not set. To improve the analysis accuracy, it is recommended to configure it, e.g.: \"sonar.tests=src/test\"."
+    ]
+  },
+  "projectMeasures": {
+    "complexity": "16886",
+    "functions": "8116",
+    "classes": "1640",
+    "ncloc": "110783",
+    "files": "1187",
+    "lines": "148523"
+  },
+  "scannerCommand": "SONAR_TOKEN=$SONAR_TOKEN sonar-scanner -Dproject.settings=../../metricas-estaticas/configuracoes/sonar/sonar.properties",
+  "compilationDuringSonar": "none; used previously generated variant bytecodes",
+  "computeEngineTaskId": "33b79b6e-c639-4e7c-9479-484d829de45f",
+  "warnings": [
+    "Missing 'sonar.java.libraries' property. You might end up with less precise analysis results.",
+    "Unresolved imports/types have been detected during analysis. Enable DEBUG mode to see them.",
+    "Use of preview features have been detected during analysis. Enable DEBUG mode to see them.",
+    "Test files were detected using a path heuristic because \"sonar.tests\" is not set. To improve the analysis accuracy, it is recommended to configure it, e.g.: \"sonar.tests=src/test\"."
+  ]
+}

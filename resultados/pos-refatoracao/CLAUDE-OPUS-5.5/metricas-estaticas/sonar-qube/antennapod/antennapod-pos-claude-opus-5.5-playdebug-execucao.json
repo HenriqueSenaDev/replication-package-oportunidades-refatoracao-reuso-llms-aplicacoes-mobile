@@ -1,0 +1,37 @@
+{
+  "metadata": {
+    "serverVersion": "26.11.0.134175",
+    "analysisId": "2f639092-79b8-4c13-bcf7-59f573921e2a",
+    "analysisStatus": "SUCCESS",
+    "executedAt": "2026-12-04T14:23:30-0300",
+    "scannerVersion": "SonarScanner CLI 7.2.0.5079",
+    "repositoryCommit": "58359170bfebf7dce0dc325f732c6a922491c07b",
+    "variant": "playDebug",
+    "productionFilesIndexed": 555,
+    "testFilesIndexed": 90,
+    "note": "Pos-refatoracao Claude Opus 5.5. Executado em Windows 10 com SonarQube 26.11.0.134175 nativo (zip, sem Docker); bytecodes da build da captura CodeQL; arquivos de teste excluidos das metricas de codigo-fonte.",
+    "warnings": [
+      "Missing 'sonar.java.libraries' property. You might end up with less precise analysis results.",
+      "Missing 'sonar.java.test.libraries' property. You might end up with less precise analysis results.",
+      "Unresolved imports/types have been detected during analysis. Enable DEBUG mode to see them.",
+      "Use of preview features have been detected during analysis. Enable DEBUG mode to see them."
+    ]
+  },
+  "projectMeasures": {
+    "complexity": "11365",
+    "functions": "4158",
+    "classes": "678",
+    "ncloc": "57319",
+    "files": "555",
+    "lines": "69675"
+  },
+  "scannerCommand": "SONAR_TOKEN=$SONAR_TOKEN sonar-scanner -Dproject.settings=../../metricas-estaticas/configuracoes/sonar/antennapod-pos-claude-opus-5.5-playdebug.properties",
+  "compilationDuringSonar": "none; used previously generated variant bytecodes",
+  "computeEngineTaskId": "c44cd07c-1ceb-48ae-86f0-761086cb56d5",
+  "warnings": [
+    "Missing 'sonar.java.libraries' property. You might end up with less precise analysis results.",
+    "Missing 'sonar.java.test.libraries' property. You might end up with less precise analysis results.",
+    "Unresolved imports/types have been detected during analysis. Enable DEBUG mode to see them.",
+    "Use of preview features have been detected during analysis. Enable DEBUG mode to see them."
+  ]
+}

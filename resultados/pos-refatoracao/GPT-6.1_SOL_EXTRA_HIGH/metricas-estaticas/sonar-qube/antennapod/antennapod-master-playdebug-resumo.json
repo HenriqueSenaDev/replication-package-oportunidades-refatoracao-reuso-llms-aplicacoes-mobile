@@ -1,0 +1,47 @@
+{
+  "metadata": {
+    "serverVersion": "26.11.0.134175",
+    "analysisId": "23bdc56b-7254-4fbc-9ee0-9ad08ee36609",
+    "analysisStatus": "SUCCESS",
+    "executedAt": "2026-12-04T10:55:29+0000",
+    "scannerVersion": "SonarScanner CLI 7.2.0.5079",
+    "repositoryCommit": "dc30b2467fec59762816e2a8260814b151e89453",
+    "variant": "playDebug",
+    "productionFilesIndexed": 554,
+    "testFilesIndexed": 90,
+    "note": "Código de produção; testes indexados separadamente; captura CodeQL em playDebug.",
+    "warnings": [
+      "Java libraries and test libraries were not provided to CLI.",
+      "Unresolved imports/types reported.",
+      "Preview features reported."
+    ]
+  },
+  "projectMeasures": {
+    "complexity": "11408",
+    "functions": "4183",
+    "classes": "677",
+    "ncloc": "57525",
+    "files": "554",
+    "lines": "69924"
+  },
+  "productionFileCount": 554,
+  "testFileCount": 90,
+  "byLanguage": {
+    "java": {
+      "files": 540,
+      "complexity": 11343,
+      "functions": 4159,
+      "classes": 664,
+      "ncloc": 56599,
+      "lines": 68893
+    },
+    "kotlin": {
+      "files": 14,
+      "complexity": 65,
+      "functions": 24,
+      "classes": 13,
+      "ncloc": 926,
+      "lines": 1031
+    }
+  }
+}

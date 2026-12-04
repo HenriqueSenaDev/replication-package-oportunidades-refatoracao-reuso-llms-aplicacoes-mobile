@@ -3,7 +3,16 @@
 /resultados/pre-refatoracao/metricas-estaticas/code-ql/*/*/
 /resultados/pre-refatoracao/metricas-estaticas/code-ql/*/*.bqrs
 /resultados/pre-refatoracao/metricas-estaticas/code-ql/*/*-acoplamento.csv
+/resultados/pos-refatoracao/*/metricas-estaticas/code-ql/*/*/
+/resultados/pos-refatoracao/*/metricas-estaticas/code-ql/*/*.bqrs
+/resultados/pos-refatoracao/*/metricas-estaticas/code-ql/*/*-acoplamento.csv
 __pycache__/
 *.py[cod]
 
 .venv/
+/resultados/pos-refatoracao/*/metricas-estaticas/code-ql/*/*/
+/resultados/pos-refatoracao/*/metricas-estaticas/code-ql/*/*.bqrs
+/resultados/pos-refatoracao/*/metricas-estaticas/code-ql/*/*-acoplamento.csv
+/resultados/pos-refatoracao/*/metricas-estaticas/code-ql/*/*-auditoria-cobertura.txt
+/resultados/pos-refatoracao/*/metricas-estaticas/code-ql/*/codeql-database-create.log
+/resultados/pos-refatoracao/*/metricas-estaticas/sonar-qube/*/*.log

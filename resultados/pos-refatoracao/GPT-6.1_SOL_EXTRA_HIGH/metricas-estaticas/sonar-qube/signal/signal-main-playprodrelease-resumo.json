@@ -1,0 +1,48 @@
+{
+  "metadata": {
+    "serverVersion": "26.11.0.134175",
+    "analysisId": "7c824563-bb51-405a-9cff-0680fedf6297",
+    "analysisStatus": "SUCCESS",
+    "executedAt": "2026-12-04T14:09:22+0000",
+    "scannerVersion": "SonarScanner CLI 7.2.0.5079",
+    "repositoryCommit": "2db9c3324019c24da474f5fb9035e4206e8813ed",
+    "variant": "playProdRelease",
+    "productionFilesIndexed": 5684,
+    "testFilesIndexed": 0,
+    "note": "Produção main/release e módulos auxiliares selecionados; Java usa classpath compilePlayProdReleaseJavaWithJavac; wire-handler/lib incluído sem bytecode próprio.",
+    "warnings": [
+      "Unresolved imports/types have been detected during analysis. Enable DEBUG mode to see them.",
+      "Use of preview features have been detected during analysis. Enable DEBUG mode to see them.",
+      "Invalid character encountered in file /home/luiz-sena/development/academics/reuso-trabalho-final/repositorios/worktrees/sol61-signal/core/util-jvm/src/main/java/org/signal/core/util/BidiUtil.kt at line 181 for encoding UTF-8. Please fix file content or configure the encoding to be used using property 'sonar.sourceEncoding'.",
+      "Test files were detected using a path heuristic because \"sonar.tests\" is not set. To improve the analysis accuracy, it is recommended to configure it, e.g.: \"sonar.tests=src/test\"."
+    ]
+  },
+  "projectMeasures": {
+    "complexity": "89866",
+    "functions": "39095",
+    "classes": "11830",
+    "ncloc": "596469",
+    "files": "5684",
+    "lines": "769610"
+  },
+  "productionFileCount": 5684,
+  "testFileCount": 0,
+  "byLanguage": {
+    "java": {
+      "files": 1493,
+      "complexity": 32132,
+      "functions": 15156,
+      "classes": 2552,
+      "ncloc": 158734,
+      "lines": 208696
+    },
+    "kotlin": {
+      "files": 4191,
+      "complexity": 57734,
+      "functions": 23939,
+      "classes": 9278,
+      "ncloc": 437735,
+      "lines": 560914
+    }
+  }
+}
