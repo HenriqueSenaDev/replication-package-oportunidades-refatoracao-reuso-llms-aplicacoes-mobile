@@ -1,0 +1,48 @@
+{
+  "metadata": {
+    "serverVersion": "26.11.0.134175",
+    "analysisId": "d119aad1-93f4-4694-a39a-c105ab71de52",
+    "analysisStatus": "SUCCESS",
+    "executedAt": "2026-12-04T17:59:54+0000",
+    "scannerVersion": "SonarScanner CLI 7.2.0.5079",
+    "repositoryCommit": "b5d318611039f1c6eef07241c51710e3ad08c334",
+    "variant": "playDebug",
+    "productionFilesIndexed": 571,
+    "testFilesIndexed": 90,
+    "note": "Coleta pós-refatoração neon (Gemini 4 Neon High). Test files indexed separately; Sonar source-code metrics exclude them.",
+    "warnings": [
+      "Missing 'sonar.java.libraries' property. You might end up with less precise analysis results.",
+      "Missing 'sonar.java.test.libraries' property. You might end up with less precise analysis results.",
+      "Unresolved imports/types have been detected during analysis. Enable DEBUG mode to see them.",
+      "Use of preview features have been detected during analysis. Enable DEBUG mode to see them."
+    ]
+  },
+  "projectMeasures": {
+    "complexity": "11361",
+    "functions": "4274",
+    "classes": "695",
+    "ncloc": "56743",
+    "files": "571",
+    "lines": "69169"
+  },
+  "productionFileCount": 571,
+  "testFileCount": 90,
+  "byLanguage": {
+    "java": {
+      "files": 555,
+      "complexity": 11294,
+      "functions": 4246,
+      "classes": 682,
+      "ncloc": 55846,
+      "lines": 68161
+    },
+    "kotlin": {
+      "files": 16,
+      "complexity": 67,
+      "functions": 28,
+      "classes": 13,
+      "ncloc": 897,
+      "lines": 1008
+    }
+  }
+}

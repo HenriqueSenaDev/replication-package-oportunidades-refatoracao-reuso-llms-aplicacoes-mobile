@@ -1,0 +1,74 @@
+Repository: /home/emill/replication-package-oportunidades-refatoracao-reuso-llms-aplicacoes-mobile/repositorios/neon-AntennaPod
+Source archive: /home/emill/replication-package-oportunidades-refatoracao-reuso-llms-aplicacoes-mobile/resultados/pos-refatoracao/neon/metricas-estaticas/code-ql/antennapod/antennapod-master-playdebug-com-testes-neon/src.zip
+Tracked Java/Kotlin files: 666
+
+Coverage by module and source set (present / tracked):
+  app                      androidTest            27/  27
+  app                      main                  161/ 161
+  app                      play                    1/   1
+  app                      test                    3/   3
+  app-wearos               main                   16/  16
+  event                    main                   23/  23
+  model                    main                   27/  27
+  model                    test                    9/   9
+  net/common               main                    9/   9
+  net/common               test                    2/   2
+  net/discovery            main                   10/  10
+  net/download/service     main                   27/  27
+  net/download/service     test                    9/   9
+  net/download/service-interface main                    7/   7
+  net/download/service-interface test                    2/   2
+  net/ssl                  free                    0/   1
+  net/ssl                  main                    5/   5
+  net/ssl                  play                    1/   1
+  net/sync/gpoddernet      main                   12/  12
+  net/sync/gpoddernet      test                    1/   1
+  net/sync/service         main                    6/   6
+  net/sync/service         test                    2/   2
+  net/sync/service-interface main                    9/   9
+  net/sync/wear-interface  main                    4/   4
+  net/sync/wear-interface  test                    1/   1
+  parser/feed              main                   22/  22
+  parser/feed              test                    6/   6
+  parser/media             main                   21/  21
+  parser/media             test                    8/   8
+  parser/transcript        main                    5/   5
+  parser/transcript        test                    3/   3
+  playback/base            main                    4/   4
+  playback/base            test                    1/   1
+  playback/cast            free                    0/   4
+  playback/cast            play                    8/   8
+  playback/service         main                   25/  25
+  playback/service         test                    2/   2
+  storage/database         main                   25/  25
+  storage/database         test                   10/  10
+  storage/database-maintenance-service main                    1/   1
+  storage/importexport     main                   10/  10
+  storage/importexport     test                    2/   2
+  storage/preferences      main                    7/   7
+  system                   main                    3/   3
+  ui/app-start-intent      main                    5/   5
+  ui/chapters              main                    2/   2
+  ui/chapters              test                    1/   1
+  ui/common                main                   27/  27
+  ui/common                test                    1/   1
+  ui/discovery             main                    7/   7
+  ui/echo                  main                   18/  18
+  ui/episodes              main                    3/   3
+  ui/glide                 main                    9/   9
+  ui/notifications         main                    1/   1
+  ui/preferences           main                   31/  31
+  ui/statistics            main                   14/  14
+  ui/transcript            main                    1/   1
+  ui/widget                main                    4/   4
+
+Missing tracked files: 5
+  In generated/build paths (review whether in scope): 0
+  Other missing paths (review; not presumed errors): 5
+    net/ssl/src/free/java/de/danoeh/antennapod/net/ssl/SslProviderInstaller.java
+    playback/cast/src/free/java/de/danoeh/antennapod/playback/cast/CastEnabledActivity.java
+    playback/cast/src/free/java/de/danoeh/antennapod/playback/cast/CastPlayerWrapper.java
+    playback/cast/src/free/java/de/danoeh/antennapod/playback/cast/CastPsmp.java
+    playback/cast/src/free/java/de/danoeh/antennapod/playback/cast/CastStateListener.java
+
+Interpretation: absent paths may be outside the selected variant or not compiled. Archive presence alone does not prove semantic extraction; inspect CodeQL logs, database elements, and representative Java/Kotlin results. Generated code must be assessed against the study's exclusion policy separately.

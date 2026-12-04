@@ -33,4 +33,4 @@ Consulte [FERRAMENTAS.md](FERRAMENTAS.md) para conhecer e instalar as ferramenta
 
 Consulte [METRICAS_ESTATICAS.md](METRICAS_ESTATICAS.md) para conhecer as métricas, seus objetivos e as ferramentas utilizadas.
 
-Os [resultados antes da refatoração](resultados/README.md) estão organizados por ferramenta, com o histórico das coletas.
+Os [resultados antes da refatoração](resultados/README.md) estão organizados por ferramenta, com o histórico das coletas. Os [resultados após refatoração (neon)](resultados/pos-refatoracao/neon/README.md) reúnem as métricas pós-refatoração do modelo `neon` e a comparação com o baseline.

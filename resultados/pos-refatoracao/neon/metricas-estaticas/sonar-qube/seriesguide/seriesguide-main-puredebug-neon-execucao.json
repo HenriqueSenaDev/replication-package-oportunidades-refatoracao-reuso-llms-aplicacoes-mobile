@@ -1,0 +1,27 @@
+{
+  "metadata": {
+    "serverVersion": "26.11.0.134175",
+    "analysisId": "307725ff-5739-4f9b-a24a-aed78c7c83c4",
+    "analysisStatus": "SUCCESS",
+    "executedAt": "2026-12-04T20:22:54+0000",
+    "scannerVersion": "SonarScanner for Gradle 7.3.1.8318",
+    "repositoryCommit": "0af808a0cda052e8327d76525581ff07e07b66b7",
+    "variant": "pureDebug",
+    "productionFilesIndexed": 645,
+    "testFilesIndexed": 35,
+    "note": "Coleta pós-refatoração neon (Gemini 4 Neon High). Métrica Sonar restrita ao código de produção.",
+    "warnings": []
+  },
+  "projectMeasures": {
+    "complexity": "8863",
+    "functions": "4206",
+    "classes": "1102",
+    "ncloc": "105871",
+    "files": "1058",
+    "lines": "143856"
+  },
+  "scannerCommand": "SONAR_TOKEN=$SONAR_TOKEN sonar-scanner -Dproject.settings=../../metricas-estaticas/configuracoes/sonar/seriesguide-main-puredebug-neon.properties",
+  "compilationDuringSonar": "none; used previously generated variant bytecodes",
+  "computeEngineTaskId": "d71d1663-b2ae-4876-b77f-aaf5893956f6",
+  "warnings": []
+}

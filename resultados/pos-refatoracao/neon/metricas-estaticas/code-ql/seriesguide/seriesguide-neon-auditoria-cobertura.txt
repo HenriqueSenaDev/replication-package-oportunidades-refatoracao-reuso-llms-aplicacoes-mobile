@@ -1,0 +1,18 @@
+Repository: /home/emill/replication-package-oportunidades-refatoracao-reuso-llms-aplicacoes-mobile/repositorios/neon-SeriesGuide
+Source archive: /home/emill/replication-package-oportunidades-refatoracao-reuso-llms-aplicacoes-mobile/resultados/pos-refatoracao/neon/metricas-estaticas/code-ql/seriesguide/seriesguide-main-puredebug-com-testes-neon/src.zip
+Tracked Java/Kotlin files: 674
+
+Coverage by module and source set (present / tracked):
+  api                      main                    9/  10
+  app                      androidTest            17/  17
+  app                      main                  580/ 580
+  app                      test                   18/  18
+  backend                  main                   40/  40
+  widgets                  main                    9/   9
+
+Missing tracked files: 1
+  In generated/build paths (review whether in scope): 0
+  Other missing paths (review; not presumed errors): 1
+    api/src/main/java/com/battlelancer/seriesguide/api/package-info.java
+
+Interpretation: absent paths may be outside the selected variant or not compiled. Archive presence alone does not prove semantic extraction; inspect CodeQL logs, database elements, and representative Java/Kotlin results. Generated code must be assessed against the study's exclusion policy separately.
