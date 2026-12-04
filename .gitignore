@@ -3,6 +3,9 @@
 /resultados/pre-refatoracao/metricas-estaticas/code-ql/*/*/
 /resultados/pre-refatoracao/metricas-estaticas/code-ql/*/*.bqrs
 /resultados/pre-refatoracao/metricas-estaticas/code-ql/*/*-acoplamento.csv
+/resultados/pos-refatoracao/*/metricas-estaticas/code-ql/*/*/
+/resultados/pos-refatoracao/*/metricas-estaticas/code-ql/*/*.bqrs
+/resultados/pos-refatoracao/*/metricas-estaticas/code-ql/*/*-acoplamento.csv
 __pycache__/
 *.py[cod]
 

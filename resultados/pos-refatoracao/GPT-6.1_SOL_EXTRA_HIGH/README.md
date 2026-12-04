@@ -10,3 +10,5 @@ Cada commit reúne as alterações realizadas no projeto e o relatório produzid
 | Signal Android | [`2db9c3324019c24da474f5fb9035e4206e8813ed`](https://github.com/HenriqueSenaDev/Signal-Android/commit/2db9c3324019c24da474f5fb9035e4206e8813ed) | [Relatório](https://github.com/HenriqueSenaDev/Signal-Android/blob/2db9c3324019c24da474f5fb9035e4206e8813ed/RELATORIO_REFATORACAO.md) |
 
 Durante as execuções, os agentes não compilaram os projetos nem executaram testes ou ferramentas de métricas.
+
+As métricas extraídas posteriormente estão em [metricas-estaticas/](metricas-estaticas/), separadas por ferramenta e projeto. Os CSVs de acoplamento com caminhos relativos, a auditoria de cobertura e as exportações SonarQube podem ser versionados. As bases CodeQL completas, os arquivos BQRS e os CSVs com caminhos absolutos permanecem locais e são ignorados pelo Git.

@@ -1,0 +1,48 @@
+{
+  "metadata": {
+    "serverVersion": "26.11.0.134175",
+    "analysisId": "45499799-5a8f-4a2b-915e-6a505e04f35a",
+    "analysisStatus": "SUCCESS",
+    "executedAt": "2026-12-04T11:42:20+0000",
+    "scannerVersion": "SonarScanner for Gradle 7.3.1.8318",
+    "repositoryCommit": "0a30992282897243bbc873e5e57a62c66e0ca3ca",
+    "variant": "pureDebug",
+    "productionFilesIndexed": 641,
+    "testFilesIndexed": 35,
+    "note": "Variante pureDebug; testes indexados separadamente; build com Kotlin no processo Gradle.",
+    "warnings": [
+      "Unresolved imports/types reported.",
+      "Preview features reported.",
+      "Android Lint reports not found.",
+      "Missing blame information for build.gradle.kts, modified by the Sonar configuration patch."
+    ]
+  },
+  "projectMeasures": {
+    "complexity": "8951",
+    "functions": "4183",
+    "classes": "1095",
+    "ncloc": "106135",
+    "files": "1054",
+    "lines": "144283"
+  },
+  "productionFileCount": 641,
+  "testFileCount": 35,
+  "byLanguage": {
+    "java": {
+      "files": 107,
+      "complexity": 2134,
+      "functions": 1358,
+      "classes": 207,
+      "ncloc": 10913,
+      "lines": 21109
+    },
+    "kotlin": {
+      "files": 534,
+      "complexity": 6817,
+      "functions": 2825,
+      "classes": 888,
+      "ncloc": 57494,
+      "lines": 79949
+    }
+  }
+}
