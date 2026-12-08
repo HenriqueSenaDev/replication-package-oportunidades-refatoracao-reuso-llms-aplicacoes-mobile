@@ -11,6 +11,10 @@ Cada commit reúne as alterações realizadas no projeto, e cada pull request no
 
 Durante as execuções, os agentes não compilaram os projetos nem executaram testes ou ferramentas de métricas.
 
-Consulte o [extrato técnico da falha de compilação do Nextcloud](falha-compilacao-nextcloud-r14.md).
+## Métricas, limites e reprodução
+
+Este diretório reúne os relatórios originais. O diretório [`neon/`](../neon/README.md) reúne as métricas e comparações disponíveis, incluindo a RQ3 de AntennaPod e SeriesGuide. A consolidação mantém Gemini/Nextcloud e Gemini/Signal como pendentes. A tentativa de compilação do Nextcloud está documentada no [extrato técnico](falha-compilacao-nextcloud-r14.md).
 
 Os PDFs históricos de Nextcloud e Signal com nomes hifenizados registravam no cabeçalho o aplicativo SeriesGuide e o SHA `0af808a0cda052e8327d76525581ff07e07b66b7`. Permanecem recuperáveis no commit `2d1f5f8` desse pacote. Os links acima apontam para os documentos identificados pelos SHAs de cada aplicativo.
+
+[Índice dos resultados](../../README.md) · [Reprodução da RQ3](../../../metricas-estaticas/scripts/rq3/README.md) · [Consolidação e limitações](../../consolidacao-rq3/rq3-limitacoes.md)

@@ -26,4 +26,4 @@ A numeração à esquerda corresponde ao log original. O caminho absoluto do clo
 
 O registro de execução está no diretório local `ferramentas/gemini-nextcloud-sonar.5NQA6Zrd/`. O arquivo `commit.txt` registra os SHAs pós e pré, `comando-gradle.txt` registra as tarefas solicitadas e `gradle.log` contém as linhas transcritas. O SHA-256 do log integral usado neste extrato é `3a432b0c42aa05146298790e283adec0162eed443bf2fe3e6ac4831b5130100a`. O log integral permanece local.
 
-[Índice Gemini e relatório original](README.md)
+[Índice Gemini e relatório original](README.md) · [Limitações da RQ3](../../consolidacao-rq3/rq3-limitacoes.md)

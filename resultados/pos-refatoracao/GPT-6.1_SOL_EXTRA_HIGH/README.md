@@ -12,3 +12,9 @@ Cada commit reúne as alterações realizadas no projeto e o relatório produzid
 Durante as execuções, os agentes não compilaram os projetos nem executaram testes ou ferramentas de métricas.
 
 As métricas extraídas posteriormente estão em [metricas-estaticas/](metricas-estaticas/), separadas por ferramenta e projeto. Os CSVs de acoplamento com caminhos relativos, a auditoria de cobertura e as exportações SonarQube podem ser versionados. As bases CodeQL completas, os arquivos BQRS e os CSVs com caminhos absolutos permanecem locais e são ignorados pelo Git.
+
+## Análise local da RQ3
+
+Os recortes por arquivo e tipo estão disponíveis para [AntennaPod](comparacao/rq3/antennapod/relatorio.md), [SeriesGuide](comparacao/rq3/seriesguide/relatorio.md), [Nextcloud Android](comparacao/rq3/nextcloud/relatorio.md) e [Signal Android](comparacao/rq3/signal/relatorio.md). O acoplamento CodeQL permanece provisório. Consulte a [auditoria de proveniência](comparacao/rq3/proveniencia-codeql.md) para os limites da captura pós-refatoração.
+
+[Índice dos resultados](../../README.md) · [Reprodução da RQ3](../../../metricas-estaticas/scripts/rq3/README.md) · [Consolidação e limitações](../../consolidacao-rq3/rq3-limitacoes.md)

@@ -4,7 +4,17 @@ Esta pasta reúne as métricas estáticas coletadas nas worktrees refatoradas pe
 
 Nesta rodada foram coletados **AntennaPod** e **SeriesGuide**. **Nextcloud Android** e **Signal Android** encontram-se **pendentes de coleta** (`n/d`).
 
+[Relatórios originais Gemini 4 Neon High](../Gemini-4-Neon-High/README.md)
+
+[Índice dos resultados](../../README.md) · [Reprodução da RQ3](../../../metricas-estaticas/scripts/rq3/README.md) · [Consolidação e limitações](../../consolidacao-rq3/rq3-limitacoes.md)
+
+Este diretório contém as métricas e comparações do Gemini, identificado como Neon nos artefatos de coleta.
+
 ## Commits analisados
+
+O [piloto da RQ3 no AntennaPod](comparacao/rq3/antennapod/relatorio.md) documenta a comparação local dos arquivos e tipos alterados, com CSVs e auditorias de correspondência.
+
+A [análise da RQ3 no SeriesGuide](comparacao/rq3/seriesguide/relatorio.md) inclui a auditoria de scripts Gradle sem medição e a cobertura dos arquivos alterados.
 
 | Projeto | Branch (`neon`) | Commit original | Commit `neon` | Status da coleta |
 | --- | --- | --- | --- | --- |

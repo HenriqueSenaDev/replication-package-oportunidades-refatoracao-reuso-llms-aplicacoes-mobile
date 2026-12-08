@@ -41,4 +41,4 @@ O resumo tabular registra as contagens de redução, manutenção e aumento, o t
 
 ## Reprodução
 
-O [exportador dos diffs](../../../../../metricas-estaticas/scripts/exportar_diffs_rq3.py) recebe o diretório dos clones no WSL e um destino JSON novo. O [analisador da RQ3](../../../../../metricas-estaticas/scripts/analisar_rq3_claude.py) recebe esse JSON e um diretório de saída novo. O analisador usa Matplotlib 3.11.2, Tree-sitter 0.27.0, tree-sitter-java 0.23.5 e tree-sitter-kotlin 1.1.0. Os scripts leem as coletas já armazenadas.
+O [exportador dos diffs](../../../../../metricas-estaticas/scripts/exportar_diffs_rq3.py) recebe o diretório dos clones no WSL e um destino JSON novo. O [analisador da RQ3](../../../../../metricas-estaticas/scripts/analisar_rq3_claude.py) recebe esse JSON e um diretório de saída novo. O analisador, com `--sem-figuras`, usa Tree-sitter 0.27.0, tree-sitter-java 0.23.5 e tree-sitter-kotlin 1.1.0. Os scripts leem as coletas já armazenadas.

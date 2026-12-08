@@ -27,6 +27,7 @@ Na coleta original, a configuração do scanner Signal que concluiu usou `CLAUDE
 Gere uma comparação global nova a partir dos CSVs e JSONs existentes:
 
 ```bash
+mkdir -p ferramentas
 python3 metricas-estaticas/scripts/claude/claude-comparar.py --saida ferramentas/comparacao-reproduzida
 ```
 
@@ -34,12 +35,12 @@ Use `--projeto nextcloud` ou `--projeto signal` para limitar a seleção, e `--m
 
 ```bash
 python3 metricas-estaticas/scripts/exportar_diffs_rq3.py repositorios ferramentas/rq3-diffs-reproduzidos.json
-python3 metricas-estaticas/scripts/analisar_rq3_claude.py ferramentas/rq3-diffs-reproduzidos.json ferramentas/rq3-reproduzida
+python3 metricas-estaticas/scripts/analisar_rq3_claude.py ferramentas/rq3-diffs-reproduzidos.json ferramentas/rq3-reproduzida --sem-figuras
 ```
 
 Por padrão, os CSVs de auditoria são gravados na subpasta `auditoria/` da saída. Use `--auditoria` para indicar outro diretório de destino.
 
-Use um ambiente Python com Matplotlib 3.11.2, tree-sitter 0.27.0, tree-sitter-java 0.23.5 e tree-sitter-kotlin 1.1.0. A [documentação da RQ3](../../../resultados/pos-refatoracao/CLAUDE-OPUS-5.5/metricas-estaticas/auditoria-rq3/README.md) explica os critérios de correspondência e exclusão e os CSVs.
+Use um ambiente Python com tree-sitter 0.27.0, tree-sitter-java 0.23.5 e tree-sitter-kotlin 1.1.0. A [documentação da RQ3](../../../resultados/pos-refatoracao/CLAUDE-OPUS-5.5/metricas-estaticas/auditoria-rq3/README.md) explica os critérios de correspondência e exclusão e os CSVs.
 
 Para atualizar os relatórios narrativos em PDF a partir dos Markdown existentes, execute o comando abaixo na raiz do repositório com Markdown 3.8.2 e PyMuPDF 2.2.
 
