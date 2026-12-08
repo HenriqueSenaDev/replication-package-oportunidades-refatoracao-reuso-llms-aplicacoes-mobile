@@ -1,0 +1,7 @@
+projeto,ferramenta,status,quantidade
+signal,CodeQL,declaração preservada,29
+signal,CodeQL,sem par confiável antes,9
+signal,CodeQL,sem par confiável depois,2
+signal,CodeQL,tipo alterado comparável,27
+signal,SonarQube,arquivo adicionado,4
+signal,SonarQube,comparável,27

@@ -1,0 +1,3 @@
+projeto,versão,arquivo,declaração,espécie,linha
+seriesguide,antes,app/src/main/java/com/battlelancer/seriesguide/dataliberation/AutoBackupTask.kt,AutoBackupTask,class_declaration,35
+seriesguide,depois,app/src/main/java/com/battlelancer/seriesguide/dataliberation/AutoBackupTask.kt,AutoBackupTask,class_declaration,36

@@ -1,0 +1,10 @@
+projeto,versão,arquivo,tipo,registros,sem_par,linhas
+signal,antes,app/src/main/java/org/thoughtcrime/securesms/wallpaper/UriChatWallpaper.java,<anonymous class>,3,0,32; 72; 173
+signal,antes,core/util/src/main/java/org/signal/core/util/CursorExtensions.kt,org.signal.core.util.K,2,0,166; 173
+signal,antes,core/util/src/main/java/org/signal/core/util/CursorExtensions.kt,org.signal.core.util.T,8,0,73; 77; 81; 100; 110; 152; 187; 200
+signal,antes,core/util/src/main/java/org/signal/core/util/CursorExtensions.kt,org.signal.core.util.V,2,0,166; 173
+signal,depois,app/src/main/java/org/thoughtcrime/securesms/wallpaper/UriChatWallpaper.java,<anonymous class>,3,0,33; 69; 178
+signal,depois,core/serialization/src/main/java/org/signal/core/util/serialization/StringValueSerializer.kt,org.signal.core.util.serialization.T,2,2,17; 32
+signal,depois,core/util/src/main/java/org/signal/core/util/CursorExtensions.kt,org.signal.core.util.K,2,0,134; 141
+signal,depois,core/util/src/main/java/org/signal/core/util/CursorExtensions.kt,org.signal.core.util.T,8,0,73; 77; 81; 94; 98; 122; 153; 164
+signal,depois,core/util/src/main/java/org/signal/core/util/CursorExtensions.kt,org.signal.core.util.V,2,0,134; 141

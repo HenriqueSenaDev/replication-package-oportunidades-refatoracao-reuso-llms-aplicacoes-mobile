@@ -1,0 +1,63 @@
+projeto,versão,arquivo,tipo,registros,sem_par,linhas
+antennapod,antes,app/src/main/java/de/danoeh/antennapod/ui/screen/feed/ItemFilterDialog.java,<anonymous class>,3,3,48; 60; 84
+antennapod,antes,app/src/main/java/de/danoeh/antennapod/ui/screen/feed/ItemSortDialog.java,<anonymous class>,4,1,31; 68; 78; 94
+antennapod,antes,app/src/main/java/de/danoeh/antennapod/ui/screen/feed/RemoveFeedDialog.java,<anonymous class>,14,1,78; 79; 80; 81; 83; 102; 131; 141; 144; 162; 172; 175; 184; 198
+antennapod,antes,app/src/main/java/de/danoeh/antennapod/ui/screen/playback/SleepTimerDialog.java,<anonymous class>,22,1,84; 92; 102; 105; 128; 159; 190; 204; 216; 218; 220; 230; 235; 237; 246; 257; 283; 290; 296; 409; 411; 424
+antennapod,antes,app/src/main/java/de/danoeh/antennapod/ui/screen/playback/TranscriptDialogFragment.java,<anonymous class>,7,0,74; 85; 128; 176; 191; 192; 229
+antennapod,antes,app/src/main/java/de/danoeh/antennapod/ui/screen/playback/audio/CoverFragment.java,<anonymous class>,16,0,83; 86; 103; 110; 112; 113; 126; 138; 144; 155; 159; 161; 162; 176; 255; 275
+antennapod,antes,app/src/main/java/de/danoeh/antennapod/ui/screen/preferences/SwipePreferencesFragment.java,<anonymous class>,14,14,28; 29; 32; 33; 36; 37; 40; 41; 44; 45; 48; 49; 52; 53
+antennapod,antes,app/src/main/java/de/danoeh/antennapod/ui/screen/subscriptions/SubscriptionsFilterDialog.java,<anonymous class>,3,3,45; 72; 106
+antennapod,antes,app/src/main/java/de/danoeh/antennapod/ui/swipeactions/SwipeActionsDialog.java,<anonymous class>,5,0,119; 129; 153; 154; 183
+antennapod,antes,app/src/main/java/de/danoeh/antennapod/ui/view/ShownotesWebView.java,<anonymous class>,2,0,75; 196
+antennapod,antes,net/discovery/src/main/java/de/danoeh/antennapod/net/discovery/ItunesPodcastSearcher.java,<anonymous class>,2,1,32; 83
+antennapod,antes,net/sync/gpoddernet/src/main/java/de/danoeh/antennapod/net/sync/nextcloud/NextcloudLoginFlow.java,<anonymous class>,7,0,70; 82; 86; 95; 96; 100; 102
+antennapod,antes,net/sync/service/src/main/java/de/danoeh/antennapod/net/sync/service/SynchronizationQueueImpl.java,<anonymous class>,5,2,49; 83; 90; 100; 110
+antennapod,antes,playback/service/src/main/java/de/danoeh/antennapod/playback/service/internal/MediaLibrarySessionCallback.java,<anonymous class>,35,0,263; 273; 280; 285; 291; 298; 303; 321; 324; 325; 346; 366; 380; 381; 416; 418; 419; 436; 443; 444; 447; 450; 459; 463; 466; 468; 475; 492; 494; 505; 508; 510; 523; 526; 527
+antennapod,antes,storage/database/src/main/java/de/danoeh/antennapod/storage/database/DBReader.java,<anonymous class>,6,2,693; 707; 721; 736; 765; 803
+antennapod,antes,storage/database/src/main/java/de/danoeh/antennapod/storage/database/DBWriter.java,<anonymous class>,40,26,67; 90; 105; 178; 205; 264; 277; 311; 327; 347; 379; 456; 474; 479; 540; 552; 570; 589; 593; 635; 659; 674; 687; 697; 715; 724; 741; 755; 769; 785; 799; 813; 843; 853; 864; 897; 900; 923; 937; 951
+antennapod,antes,ui/discovery/src/main/java/de/danoeh/antennapod/ui/discovery/DiscoveryFragment.java,<anonymous class>,12,5,115; 122; 175; 186; 191; 195; 200; 242; 245; 248; 251; 255
+antennapod,antes,ui/discovery/src/main/java/de/danoeh/antennapod/ui/discovery/OnlineSearchFragment.java,<anonymous class>,9,2,97; 109; 135; 140; 153; 158; 182; 191; 196
+antennapod,antes,ui/discovery/src/main/java/de/danoeh/antennapod/ui/discovery/QuickFeedDiscoveryFragment.java,<anonymous class>,6,1,48; 120; 127; 132; 142; 148
+antennapod,antes,ui/echo/src/main/java/de/danoeh/antennapod/ui/echo/screen/FinalShareScreen.java,<anonymous class>,4,1,46; 100; 124; 125
+antennapod,antes,ui/echo/src/main/java/de/danoeh/antennapod/ui/echo/screen/QueueScreen.java,<anonymous class>,3,3,78; 81; 95
+antennapod,antes,ui/echo/src/main/java/de/danoeh/antennapod/ui/echo/screen/TimeReleasePlayScreen.java,<anonymous class>,3,2,59; 63; 63
+antennapod,antes,ui/preferences/src/main/java/de/danoeh/antennapod/ui/preferences/screen/ProxyDialog.java,<anonymous class>,8,0,62; 73; 108; 156; 246; 262; 284; 290
+antennapod,antes,ui/preferences/src/main/java/de/danoeh/antennapod/ui/preferences/screen/about/AboutFragment.java,<anonymous class>,4,0,37; 47; 53; 57
+antennapod,antes,ui/preferences/src/main/java/de/danoeh/antennapod/ui/preferences/screen/about/DevelopersFragment.java,<anonymous class>,3,3,31; 49; 50
+antennapod,antes,ui/preferences/src/main/java/de/danoeh/antennapod/ui/preferences/screen/about/LicensesFragment.java,<anonymous class>,4,3,47; 71; 72; 95
+antennapod,antes,ui/preferences/src/main/java/de/danoeh/antennapod/ui/preferences/screen/about/SpecialThanksFragment.java,<anonymous class>,3,3,32; 49; 50
+antennapod,antes,ui/preferences/src/main/java/de/danoeh/antennapod/ui/preferences/screen/about/TranslatorsFragment.java,<anonymous class>,3,3,28; 45; 46
+antennapod,antes,ui/statistics/src/main/java/de/danoeh/antennapod/ui/statistics/downloads/DownloadStatisticsFragment.java,<anonymous class>,4,3,75; 78; 84; 88
+antennapod,antes,ui/statistics/src/main/java/de/danoeh/antennapod/ui/statistics/subscriptions/SubscriptionStatisticsFragment.java,<anonymous class>,4,3,117; 120; 126; 135
+antennapod,antes,ui/statistics/src/main/java/de/danoeh/antennapod/ui/statistics/years/YearsStatisticsFragment.java,<anonymous class>,3,3,88; 91; 95
+antennapod,depois,app-wearos/src/main/java/de/danoeh/antennapod/wearos/WearListViewModel.kt,de.danoeh.antennapod.wearos.T,2,2,18; 25
+antennapod,depois,app/src/main/java/de/danoeh/antennapod/ui/BaseFilterDialog.java,<anonymous class>,2,2,38; 55
+antennapod,depois,app/src/main/java/de/danoeh/antennapod/ui/screen/feed/ItemSortDialog.java,<anonymous class>,3,0,27; 64; 74
+antennapod,depois,app/src/main/java/de/danoeh/antennapod/ui/screen/feed/RemoveFeedDialog.java,<anonymous class>,13,0,74; 75; 76; 77; 79; 106; 116; 119; 137; 147; 150; 159; 173
+antennapod,depois,app/src/main/java/de/danoeh/antennapod/ui/screen/playback/SleepTimerDialog.java,<anonymous class>,21,0,80; 88; 98; 101; 134; 165; 179; 191; 193; 195; 205; 210; 212; 221; 232; 258; 265; 271; 384; 386; 399
+antennapod,depois,app/src/main/java/de/danoeh/antennapod/ui/screen/playback/TranscriptDialogFragment.java,<anonymous class>,7,0,71; 82; 121; 169; 184; 185; 222
+antennapod,depois,app/src/main/java/de/danoeh/antennapod/ui/screen/playback/audio/CoverFragment.java,<anonymous class>,16,0,80; 83; 100; 107; 109; 110; 123; 135; 141; 152; 156; 158; 159; 173; 252; 272
+antennapod,depois,app/src/main/java/de/danoeh/antennapod/ui/screen/preferences/SwipePreferencesFragment.java,<anonymous class>,2,2,38; 39
+antennapod,depois,app/src/main/java/de/danoeh/antennapod/ui/swipeactions/SwipeActionsDialog.java,<anonymous class>,5,0,61; 71; 95; 96; 125
+antennapod,depois,app/src/main/java/de/danoeh/antennapod/ui/view/ShownotesWebView.java,<anonymous class>,2,0,72; 184
+antennapod,depois,net/common/src/main/java/de/danoeh/antennapod/net/common/CachedHttpFetcher.java,de.danoeh.antennapod.net.common.T,4,4,15; 19; 26; 39
+antennapod,depois,net/sync/gpoddernet/src/main/java/de/danoeh/antennapod/net/sync/nextcloud/NextcloudLoginFlow.java,<anonymous class>,7,0,70; 81; 85; 94; 95; 99; 101
+antennapod,depois,net/sync/service/src/main/java/de/danoeh/antennapod/net/sync/service/SynchronizationQueueImpl.java,<anonymous class>,6,3,52; 86; 90; 94; 98; 105
+antennapod,depois,parser/media/src/main/java/de/danoeh/antennapod/parser/media/MediaReaderFactory.java,<anonymous class>,8,8,22; 31; 41; 46; 52; 62; 71; 76
+antennapod,depois,playback/service/src/main/java/de/danoeh/antennapod/playback/service/internal/MediaLibrarySessionCallback.java,<anonymous class>,35,0,263; 273; 276; 281; 287; 294; 297; 315; 318; 319; 340; 360; 367; 368; 416; 418; 419; 436; 443; 444; 447; 450; 459; 463; 466; 468; 475; 492; 494; 505; 508; 510; 523; 526; 527
+antennapod,depois,storage/database/src/main/java/de/danoeh/antennapod/storage/database/DBReader.java,<anonymous class>,19,15,205; 218; 234; 238; 242; 246; 257; 269; 360; 457; 599; 616; 633; 651; 666; 699; 711; 722; 744
+antennapod,depois,storage/database/src/main/java/de/danoeh/antennapod/storage/database/DBReader.java,de.danoeh.antennapod.storage.database.T,2,2,683; 687
+antennapod,depois,storage/database/src/main/java/de/danoeh/antennapod/storage/database/DBWriter.java,<anonymous class>,42,28,68; 91; 106; 176; 203; 258; 265; 295; 306; 320; 352; 429; 441; 446; 508; 517; 531; 547; 551; 593; 613; 624; 633; 638; 656; 661; 673; 682; 691; 703; 712; 722; 748; 754; 760; 793; 796; 817; 827; 836; 879; 891
+antennapod,depois,ui/chapters/src/main/java/de/danoeh/antennapod/ui/chapters/ChapterUtils.java,<anonymous class>,2,2,228; 228
+antennapod,depois,ui/discovery/src/main/java/de/danoeh/antennapod/ui/discovery/BaseOnlineSearchFragment.java,<anonymous class>,2,2,43; 45
+antennapod,depois,ui/discovery/src/main/java/de/danoeh/antennapod/ui/discovery/DiscoveryFragment.java,<anonymous class>,9,2,75; 86; 87; 89; 130; 133; 136; 139; 143
+antennapod,depois,ui/discovery/src/main/java/de/danoeh/antennapod/ui/discovery/OnlineSearchFragment.java,<anonymous class>,7,0,65; 85; 98; 103; 125; 128; 130
+antennapod,depois,ui/discovery/src/main/java/de/danoeh/antennapod/ui/discovery/QuickFeedDiscoveryFragment.java,<anonymous class>,5,0,38; 107; 116; 126; 132
+antennapod,depois,ui/echo/src/main/java/de/danoeh/antennapod/ui/echo/screen/FinalShareScreen.java,<anonymous class>,3,0,38; 78; 99
+antennapod,depois,ui/echo/src/main/java/de/danoeh/antennapod/ui/echo/screen/QueueScreen.java,<anonymous class>,2,2,55; 55
+antennapod,depois,ui/echo/src/main/java/de/danoeh/antennapod/ui/echo/screen/TimeReleasePlayScreen.java,<anonymous class>,2,1,37; 38
+antennapod,depois,ui/preferences/src/main/java/de/danoeh/antennapod/ui/preferences/screen/ProxyDialog.java,<anonymous class>,8,0,61; 72; 107; 155; 243; 259; 281; 287
+antennapod,depois,ui/preferences/src/main/java/de/danoeh/antennapod/ui/preferences/screen/about/AboutFragment.java,<anonymous class>,4,0,28; 33; 39; 43
+antennapod,depois,ui/preferences/src/main/java/de/danoeh/antennapod/ui/preferences/screen/about/SimpleIconListFragment.java,<anonymous class>,3,3,38; 42; 47
+antennapod,depois,ui/preferences/src/main/java/de/danoeh/antennapod/ui/preferences/screen/about/SimpleIconListFragment.java,de.danoeh.antennapod.ui.preferences.screen.about.T,2,2,24; 28
+antennapod,depois,ui/statistics/src/main/java/de/danoeh/antennapod/ui/statistics/BaseStatisticsFragment.java,<anonymous class>,3,3,76; 79; 83

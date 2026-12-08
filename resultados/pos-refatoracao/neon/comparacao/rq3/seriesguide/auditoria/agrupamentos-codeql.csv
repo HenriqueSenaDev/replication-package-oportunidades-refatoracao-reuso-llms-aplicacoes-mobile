@@ -1,0 +1,17 @@
+projeto,versão,arquivo,tipo,registros,sem_par,linhas
+seriesguide,antes,app/src/main/java/com/battlelancer/seriesguide/history/UserEpisodeStreamFragment.kt,<anonymous class>,2,1,48; 89
+seriesguide,antes,app/src/main/java/com/battlelancer/seriesguide/history/UserMovieStreamFragment.kt,<anonymous class>,2,1,43; 53
+seriesguide,antes,app/src/main/java/com/battlelancer/seriesguide/movies/details/MovieDetailsModel.kt,com.battlelancer.seriesguide.movies.details.T,2,1,0; 85
+seriesguide,antes,app/src/main/java/com/battlelancer/seriesguide/shows/episodes/EpisodeDetailsFragment.kt,<anonymous class>,2,0,715; 731
+seriesguide,antes,app/src/main/java/com/battlelancer/seriesguide/shows/episodes/EpisodesFragment.kt,<anonymous class>,2,0,166; 183
+seriesguide,antes,app/src/main/java/com/battlelancer/seriesguide/shows/overview/OverviewFragment.kt,<anonymous class>,3,0,687; 773; 807
+seriesguide,antes,app/src/main/java/com/battlelancer/seriesguide/shows/search/discover/AddShowDialogViewModel.kt,com.battlelancer.seriesguide.shows.search.discover.T,2,1,0; 101
+seriesguide,depois,app/src/main/java/com/battlelancer/seriesguide/dataliberation/JsonImportTask.kt,com.battlelancer.seriesguide.dataliberation.T,2,1,182; 199
+seriesguide,depois,app/src/main/java/com/battlelancer/seriesguide/history/StreamFragment.kt,<anonymous class>,2,1,108; 169
+seriesguide,depois,app/src/main/java/com/battlelancer/seriesguide/movies/details/MovieDetailsModel.kt,com.battlelancer.seriesguide.movies.details.T,2,1,0; 79
+seriesguide,depois,app/src/main/java/com/battlelancer/seriesguide/shows/episodes/EpisodeDetailsFragment.kt,<anonymous class>,2,0,697; 713
+seriesguide,depois,app/src/main/java/com/battlelancer/seriesguide/shows/episodes/EpisodesFragment.kt,<anonymous class>,2,0,166; 183
+seriesguide,depois,app/src/main/java/com/battlelancer/seriesguide/shows/overview/OverviewFragment.kt,<anonymous class>,3,0,685; 771; 805
+seriesguide,depois,app/src/main/java/com/battlelancer/seriesguide/shows/search/discover/AddShowDialogViewModel.kt,com.battlelancer.seriesguide.shows.search.discover.T,2,1,0; 95
+seriesguide,depois,app/src/main/java/com/battlelancer/seriesguide/sync/HexagonSyncHelper.kt,com.battlelancer.seriesguide.sync.S,2,2,33; 106
+seriesguide,depois,app/src/main/java/com/battlelancer/seriesguide/sync/HexagonSyncHelper.kt,com.battlelancer.seriesguide.sync.T,2,2,33; 106

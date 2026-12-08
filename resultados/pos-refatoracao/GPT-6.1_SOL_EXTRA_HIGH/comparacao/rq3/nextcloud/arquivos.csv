@@ -1,0 +1,21 @@
+projeto,status_git,arquivo_antes,arquivo_depois,linguagem,status,complexidade_antes,complexidade_depois,delta_complexidade,magnitude_complexidade,direção
+nextcloud,M,app/src/main/java/com/nextcloud/client/database/entity/UploadEntity.kt,app/src/main/java/com/nextcloud/client/database/entity/UploadEntity.kt,Kotlin,comparável,8,5,-3,3,redução
+nextcloud,M,app/src/main/java/com/nextcloud/client/jobs/BackgroundJobManagerImpl.kt,app/src/main/java/com/nextcloud/client/jobs/BackgroundJobManagerImpl.kt,Kotlin,comparável,79,79,0,0,manutenção
+nextcloud,M,app/src/main/java/com/nextcloud/client/jobs/autoUpload/FileSystemRepository.kt,app/src/main/java/com/nextcloud/client/jobs/autoUpload/FileSystemRepository.kt,Kotlin,comparável,34,33,-1,1,redução
+nextcloud,A,,app/src/main/java/com/nextcloud/utils/extensions/BooleanExtensions.kt,Kotlin,arquivo adicionado,,2,,,
+nextcloud,A,,app/src/main/java/com/nextcloud/utils/extensions/FileDataStorageManagerExtensions.kt,Kotlin,arquivo adicionado,,1,,,
+nextcloud,M,app/src/main/java/com/nextcloud/utils/extensions/OCFileExtensions.kt,app/src/main/java/com/nextcloud/utils/extensions/OCFileExtensions.kt,Kotlin,comparável,30,28,-2,2,redução
+nextcloud,M,app/src/main/java/com/nextcloud/utils/extensions/OCShareExtensions.kt,app/src/main/java/com/nextcloud/utils/extensions/OCShareExtensions.kt,Kotlin,comparável,9,6,-3,3,redução
+nextcloud,M,app/src/main/java/com/owncloud/android/datamodel/FileDataStorageManager.kt,app/src/main/java/com/owncloud/android/datamodel/FileDataStorageManager.kt,Kotlin,comparável,329,327,-2,2,redução
+nextcloud,M,app/src/main/java/com/owncloud/android/ui/dialog/CreateAlbumDialogFragment.kt,app/src/main/java/com/owncloud/android/ui/dialog/CreateAlbumDialogFragment.kt,Kotlin,comparável,24,21,-3,3,redução
+nextcloud,M,app/src/main/java/com/owncloud/android/ui/dialog/CreateFolderDialogFragment.kt,app/src/main/java/com/owncloud/android/ui/dialog/CreateFolderDialogFragment.kt,Kotlin,comparável,24,20,-4,4,redução
+nextcloud,M,app/src/main/java/com/owncloud/android/ui/dialog/ExpirationDatePickerDialogFragment.kt,app/src/main/java/com/owncloud/android/ui/dialog/ExpirationDatePickerDialogFragment.kt,Kotlin,comparável,13,9,-4,4,redução
+nextcloud,M,app/src/main/java/com/owncloud/android/ui/dialog/RenameFileDialogFragment.kt,app/src/main/java/com/owncloud/android/ui/dialog/RenameFileDialogFragment.kt,Kotlin,comparável,15,14,-1,1,redução
+nextcloud,M,app/src/main/java/com/owncloud/android/ui/dialog/extensions/DialogExtensions.kt,app/src/main/java/com/owncloud/android/ui/dialog/extensions/DialogExtensions.kt,Kotlin,comparável,1,4,3,3,aumento
+nextcloud,M,app/src/main/java/com/owncloud/android/utils/BitmapUtils.kt,app/src/main/java/com/owncloud/android/utils/BitmapUtils.kt,Kotlin,comparável,48,47,-1,1,redução
+nextcloud,M,app/src/main/java/com/owncloud/android/utils/FileExportUtils.kt,app/src/main/java/com/owncloud/android/utils/FileExportUtils.kt,Kotlin,comparável,16,14,-2,2,redução
+nextcloud,M,app/src/main/java/com/owncloud/android/utils/FileSortOrder.kt,app/src/main/java/com/owncloud/android/utils/FileSortOrder.kt,Kotlin,comparável,25,15,-10,10,redução
+nextcloud,M,app/src/main/java/com/owncloud/android/utils/FileSortOrderByDate.kt,app/src/main/java/com/owncloud/android/utils/FileSortOrderByDate.kt,Kotlin,comparável,6,4,-2,2,redução
+nextcloud,M,app/src/main/java/com/owncloud/android/utils/FileSortOrderByName.kt,app/src/main/java/com/owncloud/android/utils/FileSortOrderByName.kt,Kotlin,comparável,15,6,-9,9,redução
+nextcloud,M,app/src/main/java/com/owncloud/android/utils/FileSortOrderBySize.kt,app/src/main/java/com/owncloud/android/utils/FileSortOrderBySize.kt,Kotlin,comparável,14,5,-9,9,redução
+nextcloud,A,,app/src/main/java/com/owncloud/android/utils/sort/PriorityComparator.kt,Kotlin,arquivo adicionado,,6,,,

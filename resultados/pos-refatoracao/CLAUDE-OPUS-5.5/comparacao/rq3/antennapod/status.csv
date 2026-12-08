@@ -1,0 +1,7 @@
+projeto,ferramenta,status,quantidade
+antennapod,CodeQL,declaração preservada,39
+antennapod,CodeQL,sem par confiável antes,5
+antennapod,CodeQL,sem par confiável depois,3
+antennapod,CodeQL,tipo alterado comparável,32
+antennapod,SonarQube,arquivo adicionado,4
+antennapod,SonarQube,comparável,31

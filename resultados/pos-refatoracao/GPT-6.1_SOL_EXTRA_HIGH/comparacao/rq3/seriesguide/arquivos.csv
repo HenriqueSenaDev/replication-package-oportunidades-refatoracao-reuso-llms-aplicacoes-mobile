@@ -1,0 +1,21 @@
+projeto,status_git,arquivo_antes,arquivo_depois,linguagem,status,complexidade_antes,complexidade_depois,delta_complexidade,magnitude_complexidade,direção
+seriesguide,A,,app/src/main/java/com/battlelancer/seriesguide/lists/CloudListPayloads.kt,Kotlin,arquivo adicionado,,1,,,
+seriesguide,M,app/src/main/java/com/battlelancer/seriesguide/lists/ListsTools.kt,app/src/main/java/com/battlelancer/seriesguide/lists/ListsTools.kt,Kotlin,comparável,30,30,0,0,manutenção
+seriesguide,M,app/src/main/java/com/battlelancer/seriesguide/movies/collection/MovieCollectionViewModel.kt,app/src/main/java/com/battlelancer/seriesguide/movies/collection/MovieCollectionViewModel.kt,Kotlin,comparável,5,4,-1,1,redução
+seriesguide,M,app/src/main/java/com/battlelancer/seriesguide/movies/similar/SimilarMoviesViewModel.kt,app/src/main/java/com/battlelancer/seriesguide/movies/similar/SimilarMoviesViewModel.kt,Kotlin,comparável,7,5,-2,2,redução
+seriesguide,M,app/src/main/java/com/battlelancer/seriesguide/people/PeopleFragment.kt,app/src/main/java/com/battlelancer/seriesguide/people/PeopleFragment.kt,Kotlin,comparável,22,21,-1,1,redução
+seriesguide,M,app/src/main/java/com/battlelancer/seriesguide/shows/search/discover/SearchResult.kt,app/src/main/java/com/battlelancer/seriesguide/shows/search/discover/SearchResult.kt,Kotlin,comparável,0,4,4,4,aumento
+seriesguide,M,app/src/main/java/com/battlelancer/seriesguide/shows/search/discover/SearchResultPagingAdapter.kt,app/src/main/java/com/battlelancer/seriesguide/shows/search/discover/SearchResultPagingAdapter.kt,Kotlin,comparável,10,7,-3,3,redução
+seriesguide,M,app/src/main/java/com/battlelancer/seriesguide/shows/search/discover/ShowsDiscoverAdapter.kt,app/src/main/java/com/battlelancer/seriesguide/shows/search/discover/ShowsDiscoverAdapter.kt,Kotlin,comparável,41,41,0,0,manutenção
+seriesguide,M,app/src/main/java/com/battlelancer/seriesguide/shows/search/discover/ShowsDiscoverLiveData.kt,app/src/main/java/com/battlelancer/seriesguide/shows/search/discover/ShowsDiscoverLiveData.kt,Kotlin,comparável,7,6,-1,1,redução
+seriesguide,M,app/src/main/java/com/battlelancer/seriesguide/shows/search/discover/TraktAddFragment.kt,app/src/main/java/com/battlelancer/seriesguide/shows/search/discover/TraktAddFragment.kt,Kotlin,comparável,48,43,-5,5,redução
+seriesguide,M,app/src/main/java/com/battlelancer/seriesguide/shows/search/similar/SimilarShowsViewModel.kt,app/src/main/java/com/battlelancer/seriesguide/shows/search/similar/SimilarShowsViewModel.kt,Kotlin,comparável,12,6,-6,6,redução
+seriesguide,M,app/src/main/java/com/battlelancer/seriesguide/tmdbapi/TmdbTools2.kt,app/src/main/java/com/battlelancer/seriesguide/tmdbapi/TmdbTools2.kt,Kotlin,comparável,43,45,2,2,aumento
+seriesguide,A,,app/src/main/java/com/battlelancer/seriesguide/util/NetworkErrorMessage.kt,Kotlin,arquivo adicionado,,2,,,
+seriesguide,A,,app/src/main/java/com/battlelancer/seriesguide/util/RetrofitTools.kt,Kotlin,arquivo adicionado,,3,,,
+seriesguide,M,app/src/main/java/com/battlelancer/seriesguide/util/tasks/AddListTask.kt,app/src/main/java/com/battlelancer/seriesguide/util/tasks/AddListTask.kt,Kotlin,comparável,6,7,1,1,aumento
+seriesguide,M,app/src/main/java/com/battlelancer/seriesguide/util/tasks/BaseActionTask.kt,app/src/main/java/com/battlelancer/seriesguide/util/tasks/BaseActionTask.kt,Kotlin,comparável,22,23,1,1,aumento
+seriesguide,M,app/src/main/java/com/battlelancer/seriesguide/util/tasks/ChangeListItemListsTask.kt,app/src/main/java/com/battlelancer/seriesguide/util/tasks/ChangeListItemListsTask.kt,Kotlin,comparável,12,14,2,2,aumento
+seriesguide,M,app/src/main/java/com/battlelancer/seriesguide/util/tasks/DeleteListTask.kt,app/src/main/java/com/battlelancer/seriesguide/util/tasks/DeleteListTask.kt,Kotlin,comparável,5,6,1,1,aumento
+seriesguide,M,app/src/main/java/com/battlelancer/seriesguide/util/tasks/RemoveListItemTask.kt,app/src/main/java/com/battlelancer/seriesguide/util/tasks/RemoveListItemTask.kt,Kotlin,comparável,6,6,0,0,manutenção
+seriesguide,M,app/src/main/java/com/battlelancer/seriesguide/util/tasks/ReorderListsTask.kt,app/src/main/java/com/battlelancer/seriesguide/util/tasks/ReorderListsTask.kt,Kotlin,comparável,8,9,1,1,aumento

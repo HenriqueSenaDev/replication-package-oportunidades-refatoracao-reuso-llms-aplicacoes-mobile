@@ -1,0 +1,7 @@
+arquivo,complexidade_antes,complexidade_depois,no_diff,motivo
+api/build.gradle.kts,,,nao,script Gradle fora do diff de refatoracao e sem medicao SonarQube
+app/build.gradle.kts,,,nao,script Gradle fora do diff de refatoracao e sem medicao SonarQube
+backend/build.gradle.kts,,,nao,script Gradle fora do diff de refatoracao e sem medicao SonarQube
+build.gradle.kts,,,nao,script Gradle fora do diff de refatoracao e sem medicao SonarQube
+settings.gradle.kts,,,nao,script Gradle fora do diff de refatoracao e sem medicao SonarQube
+widgets/build.gradle.kts,,,nao,script Gradle fora do diff de refatoracao e sem medicao SonarQube
