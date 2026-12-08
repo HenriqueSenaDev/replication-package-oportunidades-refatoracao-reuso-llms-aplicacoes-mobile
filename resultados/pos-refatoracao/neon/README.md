@@ -66,8 +66,8 @@ Os valores abaixo foram extraídos e conferidos por segunda via pelo script [com
 - **Relatórios das refatorações:** disponíveis em [Gemini-4-Neon-High/relatorios/](../Gemini-4-Neon-High/relatorios/) (além dos links de pull request em [Gemini-4-Neon-High/README.md](../Gemini-4-Neon-High/README.md)):
   - AntennaPod: [Relatório neon-AntennaPod.pdf](../Gemini-4-Neon-High/relatorios/Relatório%20neon-AntennaPod.pdf)
   - SeriesGuide: [Relatório neon-SeriesGuide.pdf](../Gemini-4-Neon-High/relatorios/Relatório%20neon-SeriesGuide.pdf)
-  - Nextcloud Android: [Relatório neon-nextcloud-android.pdf](../Gemini-4-Neon-High/relatorios/Relatório%20neon-nextcloud-android.pdf)
-  - Signal Android: [Relatório neon-Signal-Android.pdf](../Gemini-4-Neon-High/relatorios/Relatório%20neon-Signal-Android.pdf)
+  - Nextcloud Android: [Relatório neon nextcloud android.pdf](../Gemini-4-Neon-High/relatorios/Relat%C3%B3rio%20neon%20nextcloud%20android.pdf)
+  - Signal Android: [Relatório neon Signal-Android.pdf](../Gemini-4-Neon-High/relatorios/Relat%C3%B3rio%20neon%20Signal-Android.pdf)
 
 ## Limitações e escopo
 
