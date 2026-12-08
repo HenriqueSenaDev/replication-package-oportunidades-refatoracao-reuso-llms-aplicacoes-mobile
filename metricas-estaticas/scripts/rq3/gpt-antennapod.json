@@ -1,0 +1,23 @@
+{
+  "modelo": "GPT-6.1 Sol Extra High",
+  "projetos": {
+    "antennapod": {
+      "clone": "rq3-antennapod-gpt.git",
+      "antes": "f196548ce87fa92f7ab9ffaa3692e9ab5f70acfc",
+      "depois": "dc30b2467fec59762816e2a8260814b151e89453",
+      "variante_sonar": "playDebug",
+      "entradas": {
+        "antes": {
+          "sonar_csv": "resultados/pre-refatoracao/metricas-estaticas/sonar-qube/antennapod/antennapod-master-playdebug-arquivos-java-kotlin.csv",
+          "sonar_json": "resultados/pre-refatoracao/metricas-estaticas/sonar-qube/antennapod/antennapod-master-playdebug-resumo.json",
+          "codeql_csv": "resultados/pre-refatoracao/metricas-estaticas/code-ql/antennapod/antennapod-acoplamento-relativo.csv"
+        },
+        "depois": {
+          "sonar_csv": "resultados/pos-refatoracao/GPT-6.1_SOL_EXTRA_HIGH/metricas-estaticas/sonar-qube/antennapod/antennapod-master-playdebug-arquivos-java-kotlin.csv",
+          "sonar_json": "resultados/pos-refatoracao/GPT-6.1_SOL_EXTRA_HIGH/metricas-estaticas/sonar-qube/antennapod/antennapod-master-playdebug-resumo.json",
+          "codeql_csv": "resultados/pos-refatoracao/GPT-6.1_SOL_EXTRA_HIGH/metricas-estaticas/code-ql/antennapod/antennapod-acoplamento-relativo.csv"
+        }
+      }
+    }
+  }
+}

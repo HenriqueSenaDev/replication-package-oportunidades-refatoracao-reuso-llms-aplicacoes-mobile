@@ -6,7 +6,7 @@ from pathlib import Path
 
 from matplotlib import pyplot as plt
 from matplotlib.patches import Patch
-from matplotlib.ticker import PercentFormatter
+from matplotlib.ticker import MaxNLocator, PercentFormatter
 
 
 METRICAS = {
@@ -23,25 +23,33 @@ CORES = {
 
 def desenhar_figuras(resumo, destino):
     dados = {(r["métrica"], r["projeto"]): r for r in resumo}
+    projetos = list(dict.fromkeys(r["projeto"] for r in resumo))
+    if not projetos:
+        return
+    passo = len(projetos) + 1
+    posicoes = [g * passo + i for g in range(len(METRICAS)) for i in range(1, passo)]
+    escala = max((abs(int(r["delta_líquido"])) for r in resumo
+                  if r["comparáveis"] and r["delta_líquido"] not in ("", None)), default=0)
+    limite = max(5, escala * 1.3)
     with plt.rc_context({
         "font.family": "DejaVu Sans", "font.size": 8, "pdf.fonttype": 42,
         "text.color": "#172334", "axes.labelcolor": "#172334",
     }):
         for liquida in (False, True):
-            fig, ax = plt.subplots(figsize=(3.33, 3.16))
+            fig, ax = plt.subplots(figsize=(3.33, max(2.45, .35 * (len(posicoes) + 3))))
             fig.subplots_adjust(left=.24, right=.88, top=.86, bottom=.16)
-            ax.set_ylim(8.48, -.65)
-            ax.set_xlim((-32, 39) if liquida else (0, 100))
+            ax.set_ylim(posicoes[-1] + .48, -.65)
+            ax.set_xlim((-limite, limite) if liquida else (0, 100))
             ax.set_axisbelow(True)
             ax.grid(axis="x", color="#E5E9EF", linewidth=.55)
             ax.spines[["top", "left", "right"]].set_visible(False)
             ax.spines["bottom"].set_color("#98A4B3")
-            ax.set_yticks([1, 2, 4, 5, 7, 8], ["Nextcloud", "Signal"] * 3)
+            ax.set_yticks(posicoes, [p.capitalize() for p in projetos] * len(METRICAS))
             ax.tick_params(axis="y", length=0, pad=5, labelsize=7.5)
             ax.tick_params(axis="x", length=2, labelsize=7.5)
             if liquida:
                 ax.axvline(0, color="#526175", linewidth=.8)
-                ax.set_xticks(range(-30, 31, 10))
+                ax.xaxis.set_major_locator(MaxNLocator(nbins=6, integer=True, symmetric=True))
                 ax.set_xlabel("Variação líquida (pós − pré), em pontos")
             else:
                 ax.set_xticks(range(0, 101, 25))
@@ -49,19 +57,25 @@ def desenhar_figuras(resumo, destino):
                 ax.set_xlabel("Pares comparáveis (%)")
 
             for grupo, (metrica, rotulo) in enumerate(METRICAS.items()):
-                topo = grupo * 3
+                topo = grupo * passo
                 ax.text(-.34, topo, rotulo, transform=ax.get_yaxis_transform(),
                         va="center", fontweight="bold")
-                for indice, projeto in enumerate(("nextcloud", "signal"), start=1):
+                for indice, projeto in enumerate(projetos, start=1):
                     y = topo + indice
-                    linha = dados[metrica, projeto]
+                    linha = dados.get((metrica, projeto))
+                    if not linha or not int(linha["comparáveis"]):
+                        ax.text(.5, y, "Sem pares comparáveis", transform=ax.get_yaxis_transform(),
+                                ha="center", va="center", fontsize=7)
+                        if linha and not liquida:
+                            ax.text(102.5, y, "n=0", va="center", fontsize=7)
+                        continue
                     if liquida:
                         delta = int(linha["delta_líquido"])
                         lado = 1 if delta >= 0 else -1
                         cor = CORES["aumento" if delta > 0 else "redução"]
                         ax.barh(y, delta, height=.57, color=cor)
                         valor = f"{delta:+d}".replace("-", "−") if delta else "0"
-                        ax.text(delta + lado * 1.4, y, valor, va="center",
+                        ax.text(delta + lado * limite * .04, y, valor, va="center",
                                 ha="left" if lado > 0 else "right", fontweight="bold")
                     else:
                         total = int(linha["comparáveis"])

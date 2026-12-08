@@ -4,26 +4,26 @@ import json
 import subprocess
 from pathlib import Path
 
-PROJECTS = (
-    ("nextcloud", "nextcloud-claude-opus-5.5",
-     "846e22f76c10b2b156c5f9f3145d8643b85dbc79", "d3432835b10a2a597989d7dc67b57611c3eb0ca7"),
-    ("signal", "Signal-Android-claude-opus-5.5",
-     "2dd57038758b7630c028dcfd5eaf4e27acc0b11a", "2404e3769584de985a6e17e17c6ad8529daf9e2d"),
-)
+from configuracao_rq3 import CLAUDE, ler_configuracao
 
 
 def export(repo, before, after):
     def git(*args):
         return subprocess.check_output(["git", "-C", str(repo), *args])
 
-    if Path(git("rev-parse", "--show-toplevel").decode().strip()).resolve() != repo.resolve():
+    check = "--absolute-git-dir" if git("rev-parse", "--is-bare-repository").strip() == b"true" else "--show-toplevel"
+    if Path(git("rev-parse", check).decode().strip()).resolve() != repo.resolve():
         raise ValueError(f"Clone incorreto: {repo}")
+    for commit in (before, after):
+        if git("cat-file", "-t", commit).strip() != b"commit":
+            raise ValueError(f"Objeto Git não é um commit: {commit}")
     parents = [line.split()[1] for line in git("cat-file", "-p", after).decode().split("\n\n", 1)[0].splitlines()
                if line.startswith("parent ")]
     if parents != [before]:
         raise ValueError(f"O baseline não é o pai imediato de {after}: {parents}")
     options = ("--no-ext-diff", "--no-textconv", "--find-renames=50%", "--ignore-cr-at-eol")
-    items = iter(git("diff", *options, "--name-status", "-z", before, after).decode().rstrip("\0").split("\0"))
+    diff = git("diff", *options, "--name-status", "-z", before, after)
+    items = iter(diff.decode().split("\0")[:-1])
     files = []
     for status in items:
         path = next(items)
@@ -43,7 +43,10 @@ if __name__ == "__main__":
     cli = argparse.ArgumentParser(description=__doc__)
     cli.add_argument("repositorios", type=Path)
     cli.add_argument("saida", type=Path)
+    cli.add_argument("--config", type=Path, default=CLAUDE)
     args = cli.parse_args()
-    results = {project: export(args.repositorios / clone, before, after) for project, clone, before, after in PROJECTS}
+    projects = ler_configuracao(args.config)["projetos"]
+    results = {project: export(args.repositorios / config["clone"], config["antes"], config["depois"])
+               for project, config in projects.items()}
     with args.saida.open("x", encoding="utf-8") as target:
         json.dump(results, target, ensure_ascii=False)

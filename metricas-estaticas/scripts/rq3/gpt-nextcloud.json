@@ -1,0 +1,23 @@
+{
+  "modelo": "GPT-6.1 Sol Extra High",
+  "projetos": {
+    "nextcloud": {
+      "clone": "rq3-nextcloud-gpt-objetos.git",
+      "antes": "846e22f76c10b2b156c5f9f3145d8643b85dbc79",
+      "depois": "289da3da2c34a1f9dd1f0e974401ca11777c774f",
+      "variante_sonar": "genericRelease",
+      "entradas": {
+        "antes": {
+          "sonar_csv": "resultados/pre-refatoracao/metricas-estaticas/sonar-qube/nextcloud/nextcloud-master-genericrelease-arquivos-java-kotlin.csv",
+          "sonar_json": "resultados/pre-refatoracao/metricas-estaticas/sonar-qube/nextcloud/nextcloud-master-genericrelease-resumo.json",
+          "codeql_csv": "resultados/pre-refatoracao/metricas-estaticas/code-ql/nextcloud/nextcloud-master-genericdebug-com-testes-v3-acoplamento-relativo.csv"
+        },
+        "depois": {
+          "sonar_csv": "resultados/pos-refatoracao/GPT-6.1_SOL_EXTRA_HIGH/metricas-estaticas/sonar-qube/nextcloud/nextcloud-master-genericrelease-arquivos-java-kotlin.csv",
+          "sonar_json": "resultados/pos-refatoracao/GPT-6.1_SOL_EXTRA_HIGH/metricas-estaticas/sonar-qube/nextcloud/nextcloud-master-genericrelease-resumo.json",
+          "codeql_csv": "resultados/pos-refatoracao/GPT-6.1_SOL_EXTRA_HIGH/metricas-estaticas/code-ql/nextcloud/nextcloud-master-genericdebug-com-testes-v3-acoplamento-relativo.csv"
+        }
+      }
+    }
+  }
+}

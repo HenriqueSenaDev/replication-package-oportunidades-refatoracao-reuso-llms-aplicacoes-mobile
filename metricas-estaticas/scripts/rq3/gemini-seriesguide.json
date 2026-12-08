@@ -1,0 +1,23 @@
+{
+  "modelo": "Gemini 4 Neon High",
+  "projetos": {
+    "seriesguide": {
+      "clone": "rq3-seriesguide-gemini.git",
+      "antes": "d80704ab561a411d17c9454330930281265b72b8",
+      "depois": "0af808a0cda052e8327d76525581ff07e07b66b7",
+      "variante_sonar": "pureDebug",
+      "entradas": {
+        "antes": {
+          "sonar_csv": "resultados/pre-refatoracao/metricas-estaticas/sonar-qube/seriesguide/seriesguide-main-puredebug-arquivos-java-kotlin.csv",
+          "sonar_json": "resultados/pre-refatoracao/metricas-estaticas/sonar-qube/seriesguide/seriesguide-main-puredebug-resumo.json",
+          "codeql_csv": "resultados/pre-refatoracao/metricas-estaticas/code-ql/seriesguide/seriesguide-main-puredebug-com-testes-acoplamento-relativo.csv"
+        },
+        "depois": {
+          "sonar_csv": "resultados/pos-refatoracao/neon/metricas-estaticas/sonar-qube/seriesguide/seriesguide-main-puredebug-neon-arquivos-java-kotlin.csv",
+          "sonar_json": "resultados/pos-refatoracao/neon/metricas-estaticas/sonar-qube/seriesguide/seriesguide-main-puredebug-neon-resumo.json",
+          "codeql_csv": "resultados/pos-refatoracao/neon/metricas-estaticas/code-ql/seriesguide/seriesguide-neon-acoplamento-relativo.csv"
+        }
+      }
+    }
+  }
+}

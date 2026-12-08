@@ -1,6 +1,7 @@
-"""Compare local SonarQube and CodeQL observations for the Claude RQ3 cohort."""
+"""Compare local SonarQube and CodeQL observations for a configured RQ3 cohort."""
 import argparse
 import csv
+import hashlib
 import json
 import re
 from collections import Counter, defaultdict
@@ -12,7 +13,7 @@ import tree_sitter_java
 import tree_sitter_kotlin
 from tree_sitter import Language, Parser
 
-from figuras_rq3_claude import desenhar_figuras
+from configuracao_rq3 import CLAUDE, RAIZ, ler_configuracao
 
 TYPE_NODES = {
     "class_declaration", "interface_declaration", "record_declaration", "enum_declaration",
@@ -20,18 +21,6 @@ TYPE_NODES = {
     "type_parameter", "enum_entry",
 }
 FUNCTIONAL_NODES = {"lambda_expression", "lambda_literal", "method_reference", "callable_reference"}
-ROOT = Path(__file__).resolve().parents[2]
-BASE = ROOT / "resultados/pre-refatoracao/metricas-estaticas"
-MODEL = ROOT / "resultados/pos-refatoracao/CLAUDE-OPUS-5.5"
-POST = MODEL / "metricas-estaticas"
-PROJECTS = {
-    "nextcloud": ("Nextcloud", "nextcloud-master-genericrelease", "nextcloud-pos-claude-opus-5.5-genericrelease",
-                  "nextcloud-master-genericdebug-com-testes-v3-acoplamento-relativo",
-                  "nextcloud-pos-claude-opus-5.5-genericdebug-acoplamento-relativo"),
-    "signal": ("Signal", "signal-main-playprodrelease", "signal-pos-claude-opus-5.5-playprodrelease",
-               "signal-main-playproddebug-com-testes-v1-acoplamento-relativo-com-wire-handler",
-               "signal-pos-claude-opus-5.5-playproddebug-acoplamento-relativo-com-wire-handler"),
-}
 PARSERS = {
     ".java": Parser(Language(tree_sitter_java.language())),
     ".kt": Parser(Language(tree_sitter_kotlin.language())),
@@ -46,7 +35,7 @@ def read_csv(path):
 
 def write_csv(path, rows, fields=None):
     with path.open("x", encoding="utf-8", newline="") as stream:
-        writer = csv.DictWriter(stream, fieldnames=fields or list(rows[0]))
+        writer = csv.DictWriter(stream, fieldnames=fields or (list(rows[0]) if rows else []))
         writer.writeheader()
         writer.writerows(rows)
 
@@ -169,7 +158,7 @@ class Observation:
     path: str
     name: str
     line: int
-    values: tuple[int, int]
+    values: tuple[int | None, int | None]
     decl: Declaration | None
 
 
@@ -188,7 +177,7 @@ def observations(rows, sources):
         anchors = [d for d in candidates if line in {d.line, d.anchor}]
         candidates = anchors or candidates
         result.append(Observation(
-            path, name, line, tuple(int(row[m]) for m in METRICS),
+            path, name, line, tuple(measure(row, m) for m in METRICS),
             candidates[0] if len(candidates) == 1 else None,
         ))
     named_types = TYPE_NODES - {"type_parameter", "object_literal", "enum_entry"}
@@ -345,12 +334,13 @@ def codeql_types(project, data, before_rows, after_rows):
 
 def summarize(project, metric, rows, field, status):
     matched = [row for row in rows if row["status"] == status]
-    changes = [row[field] for row in matched]
+    changes = [row[field] for row in matched if row[field] is not None]
     return dict(projeto=project, métrica=metric, comparáveis=len(changes),
                 aumento=sum(v > 0 for v in changes), redução=sum(v < 0 for v in changes),
                 manutenção=sum(v == 0 for v in changes), delta_líquido=sum(changes),
-                soma_aumentos=sum(v for v in changes if v > 0),
-                soma_reduções=sum(v for v in changes if v < 0), soma_magnitudes=sum(map(abs, changes)))
+                soma_aumentos=sum(v for v in changes if v > 0) if changes else None,
+                soma_reduções=sum(v for v in changes if v < 0) if changes else None,
+                soma_magnitudes=sum(map(abs, changes)) if changes else None)
 
 
 def main():
@@ -358,23 +348,33 @@ def main():
     cli.add_argument("diffs", type=Path)
     cli.add_argument("saida", type=Path)
     cli.add_argument("--auditoria", type=Path, help="diretório novo para os CSVs de auditoria")
+    cli.add_argument("--config", type=Path, default=CLAUDE)
+    cli.add_argument("--sem-figuras", action="store_true")
     args = cli.parse_args()
     diff = json.loads(args.diffs.read_text(encoding="utf-8"))
     files, types, coverage, missing, groups, summary = [], [], [], [], [], []
-    for project, (_, sonar_pre, sonar_post, codeql_pre, codeql_post) in PROJECTS.items():
+    config = ler_configuracao(args.config)
+    hashes = {}
+    for project, entry in config["projetos"].items():
         data = diff[project]
-        for base, commit, prefix in ((BASE, data["before"], sonar_pre), (POST, data["after"], sonar_post)):
-            metadata = json.loads((base / "sonar-qube" / project / f"{prefix}-resumo.json").read_text(encoding="utf-8"))["metadata"]
-            if metadata["repositoryCommit"] != commit or metadata["analysisStatus"] != "SUCCESS":
-                raise ValueError(f"Coleta SonarQube incompatível: {prefix}")
-        project_files = sonar_files(project, data, *(
-            read_csv(base / "sonar-qube" / project / f"{name}-arquivos-java-kotlin.csv")
-            for base, name in ((BASE, sonar_pre), (POST, sonar_post))
-        ))
-        project_types, project_coverage, project_missing, project_groups = codeql_types(project, data, *(
-            read_csv(base / "code-ql" / project / f"{name}.csv")
-            for base, name in ((BASE, codeql_pre), (POST, codeql_post))
-        ))
+        if (data["before"], data["after"], data["parents"]) != (
+            entry["antes"], entry["depois"], [entry["antes"]]
+        ):
+            raise ValueError(f"Diff ou topologia incompatível com a configuração: {project}")
+        sonar, codeql = [], []
+        for side in ("antes", "depois"):
+            paths = {key: RAIZ / path for key, path in entry["entradas"][side].items()}
+            metadata = json.loads(paths["sonar_json"].read_text(encoding="utf-8"))["metadata"]
+            if (metadata["repositoryCommit"], metadata["analysisStatus"], metadata["variant"]) != (
+                entry[side], "SUCCESS", entry["variante_sonar"]
+            ):
+                raise ValueError(f"Coleta SonarQube incompatível: {paths['sonar_json']}")
+            sonar.append([row for row in read_csv(paths["sonar_csv"]) if row["codeSet"] == "production"])
+            codeql.append(read_csv(paths["codeql_csv"]))
+            for path in paths.values():
+                hashes[path.relative_to(RAIZ).as_posix()] = hashlib.sha256(path.read_bytes()).hexdigest()
+        project_files = sonar_files(project, data, *sonar)
+        project_types, project_coverage, project_missing, project_groups = codeql_types(project, data, *codeql)
         files.extend(project_files)
         types.extend(project_types)
         coverage.extend(project_coverage)
@@ -391,13 +391,21 @@ def main():
     write_csv(audit / "cobertura-codeql-por-arquivo.csv", coverage)
     write_csv(audit / "declaracoes-sem-vinculo-codeql.csv", missing,
               ["projeto", "versão", "arquivo", "declaração", "espécie", "linha"])
-    write_csv(audit / "agrupamentos-codeql.csv", groups)
+    write_csv(audit / "agrupamentos-codeql.csv", groups,
+              ["projeto", "versão", "arquivo", "tipo", "registros", "sem_par", "linhas"])
     write_csv(output / "resumo.csv", summary)
     statuses = Counter((r["projeto"], "SonarQube", r["status"]) for r in files)
     statuses.update((r["projeto"], "CodeQL", r["status"]) for r in types)
-    write_csv(audit / "status.csv", [dict(projeto=p, ferramenta=t, status=s, quantidade=n)
-                                     for (p, t, s), n in sorted(statuses.items())])
-    desenhar_figuras(summary, output)
+    write_csv(output / "status.csv", [dict(projeto=p, ferramenta=t, status=s, quantidade=n)
+                                      for (p, t, s), n in sorted(statuses.items())],
+              ["projeto", "ferramenta", "status", "quantidade"])
+    with (audit / "proveniencia.json").open("x", encoding="utf-8") as stream:
+        json.dump({"configuracao": config, "sha256_entradas": hashes,
+                   "sha256_diff": hashlib.sha256(args.diffs.read_bytes()).hexdigest()},
+                  stream, ensure_ascii=False, indent=2)
+    if not args.sem_figuras:
+        from figuras_rq3_claude import desenhar_figuras
+        desenhar_figuras(summary, output)
 
 
 if __name__ == "__main__":

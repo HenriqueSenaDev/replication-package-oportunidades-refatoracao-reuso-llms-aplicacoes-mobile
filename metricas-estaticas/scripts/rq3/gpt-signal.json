@@ -1,0 +1,24 @@
+{
+  "modelo": "GPT-6.1 Sol Extra High",
+  "projetos": {
+    "signal": {
+      "clone": "rq3-signal-gpt-objetos.git",
+      "antes": "2dd57038758b7630c028dcfd5eaf4e27acc0b11a",
+      "depois": "2db9c3324019c24da474f5fb9035e4206e8813ed",
+      "variante_sonar": "playProdRelease",
+      "entradas": {
+        "antes": {
+          "sonar_csv": "resultados/pre-refatoracao/metricas-estaticas/sonar-qube/signal/signal-main-playprodrelease-arquivos-java-kotlin.csv",
+          "sonar_json": "resultados/pre-refatoracao/metricas-estaticas/sonar-qube/signal/signal-main-playprodrelease-resumo.json",
+          "codeql_csv": "resultados/pre-refatoracao/metricas-estaticas/code-ql/signal/signal-main-playproddebug-com-testes-v1-acoplamento-relativo.csv"
+        },
+        "depois": {
+          "sonar_csv": "resultados/pos-refatoracao/GPT-6.1_SOL_EXTRA_HIGH/metricas-estaticas/sonar-qube/signal/signal-main-playprodrelease-arquivos-java-kotlin.csv",
+          "sonar_json": "resultados/pos-refatoracao/GPT-6.1_SOL_EXTRA_HIGH/metricas-estaticas/sonar-qube/signal/signal-main-playprodrelease-resumo.json",
+          "codeql_csv": "resultados/pos-refatoracao/GPT-6.1_SOL_EXTRA_HIGH/metricas-estaticas/code-ql/signal/signal-main-playproddebug-com-testes-v1-acoplamento-relativo.csv"
+        }
+      },
+      "escopo_codeql": "captura principal em ambos os lados, sem suplemento wire-handler/lib; proveniencia pos nao confirmada"
+    }
+  }
+}

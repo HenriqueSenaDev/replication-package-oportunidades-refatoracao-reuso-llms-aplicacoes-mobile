@@ -1,0 +1,23 @@
+{
+  "modelo": "Claude Opus 5.5",
+  "projetos": {
+    "seriesguide": {
+      "clone": "rq3-seriesguide-claude.git",
+      "antes": "d80704ab561a411d17c9454330930281265b72b8",
+      "depois": "a93b9cd3020300b029ee7f8087dd570aaf6cea6f",
+      "variante_sonar": "pureDebug",
+      "entradas": {
+        "antes": {
+          "sonar_csv": "resultados/pre-refatoracao/metricas-estaticas/sonar-qube/seriesguide/seriesguide-main-puredebug-arquivos-java-kotlin.csv",
+          "sonar_json": "resultados/pre-refatoracao/metricas-estaticas/sonar-qube/seriesguide/seriesguide-main-puredebug-resumo.json",
+          "codeql_csv": "resultados/pre-refatoracao/metricas-estaticas/code-ql/seriesguide/seriesguide-main-puredebug-com-testes-acoplamento-relativo.csv"
+        },
+        "depois": {
+          "sonar_csv": "resultados/pos-refatoracao/CLAUDE-OPUS-5.5/metricas-estaticas/sonar-qube/seriesguide/seriesguide-pos-claude-opus-5.5-puredebug-arquivos-java-kotlin.csv",
+          "sonar_json": "resultados/pos-refatoracao/CLAUDE-OPUS-5.5/metricas-estaticas/sonar-qube/seriesguide/seriesguide-pos-claude-opus-5.5-puredebug-resumo.json",
+          "codeql_csv": "resultados/pos-refatoracao/CLAUDE-OPUS-5.5/metricas-estaticas/code-ql/seriesguide/seriesguide-pos-claude-opus-5.5-acoplamento-relativo.csv"
+        }
+      }
+    }
+  }
+}

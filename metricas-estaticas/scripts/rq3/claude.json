@@ -1,0 +1,41 @@
+{
+  "modelo": "Claude Opus 5.5",
+  "projetos": {
+    "nextcloud": {
+      "clone": "nextcloud-claude-opus-5.5",
+      "antes": "846e22f76c10b2b156c5f9f3145d8643b85dbc79",
+      "depois": "d3432835b10a2a597989d7dc67b57611c3eb0ca7",
+      "variante_sonar": "genericRelease",
+      "entradas": {
+        "antes": {
+          "sonar_csv": "resultados/pre-refatoracao/metricas-estaticas/sonar-qube/nextcloud/nextcloud-master-genericrelease-arquivos-java-kotlin.csv",
+          "sonar_json": "resultados/pre-refatoracao/metricas-estaticas/sonar-qube/nextcloud/nextcloud-master-genericrelease-resumo.json",
+          "codeql_csv": "resultados/pre-refatoracao/metricas-estaticas/code-ql/nextcloud/nextcloud-master-genericdebug-com-testes-v3-acoplamento-relativo.csv"
+        },
+        "depois": {
+          "sonar_csv": "resultados/pos-refatoracao/CLAUDE-OPUS-5.5/metricas-estaticas/sonar-qube/nextcloud/nextcloud-pos-claude-opus-5.5-genericrelease-arquivos-java-kotlin.csv",
+          "sonar_json": "resultados/pos-refatoracao/CLAUDE-OPUS-5.5/metricas-estaticas/sonar-qube/nextcloud/nextcloud-pos-claude-opus-5.5-genericrelease-resumo.json",
+          "codeql_csv": "resultados/pos-refatoracao/CLAUDE-OPUS-5.5/metricas-estaticas/code-ql/nextcloud/nextcloud-pos-claude-opus-5.5-genericdebug-acoplamento-relativo.csv"
+        }
+      }
+    },
+    "signal": {
+      "clone": "Signal-Android-claude-opus-5.5",
+      "antes": "2dd57038758b7630c028dcfd5eaf4e27acc0b11a",
+      "depois": "2404e3769584de985a6e17e17c6ad8529daf9e2d",
+      "variante_sonar": "playProdRelease",
+      "entradas": {
+        "antes": {
+          "sonar_csv": "resultados/pre-refatoracao/metricas-estaticas/sonar-qube/signal/signal-main-playprodrelease-arquivos-java-kotlin.csv",
+          "sonar_json": "resultados/pre-refatoracao/metricas-estaticas/sonar-qube/signal/signal-main-playprodrelease-resumo.json",
+          "codeql_csv": "resultados/pre-refatoracao/metricas-estaticas/code-ql/signal/signal-main-playproddebug-com-testes-v1-acoplamento-relativo-com-wire-handler.csv"
+        },
+        "depois": {
+          "sonar_csv": "resultados/pos-refatoracao/CLAUDE-OPUS-5.5/metricas-estaticas/sonar-qube/signal/signal-pos-claude-opus-5.5-playprodrelease-arquivos-java-kotlin.csv",
+          "sonar_json": "resultados/pos-refatoracao/CLAUDE-OPUS-5.5/metricas-estaticas/sonar-qube/signal/signal-pos-claude-opus-5.5-playprodrelease-resumo.json",
+          "codeql_csv": "resultados/pos-refatoracao/CLAUDE-OPUS-5.5/metricas-estaticas/code-ql/signal/signal-pos-claude-opus-5.5-playproddebug-acoplamento-relativo-com-wire-handler.csv"
+        }
+      }
+    }
+  }
+}

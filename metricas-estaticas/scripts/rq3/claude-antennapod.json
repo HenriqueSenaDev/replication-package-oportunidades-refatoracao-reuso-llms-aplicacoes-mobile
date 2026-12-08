@@ -1,0 +1,23 @@
+{
+  "modelo": "Claude Opus 5.5",
+  "projetos": {
+    "antennapod": {
+      "clone": "rq3-antennapod-claude.git",
+      "antes": "f196548ce87fa92f7ab9ffaa3692e9ab5f70acfc",
+      "depois": "58359170bfebf7dce0dc325f732c6a922491c07b",
+      "variante_sonar": "playDebug",
+      "entradas": {
+        "antes": {
+          "sonar_csv": "resultados/pre-refatoracao/metricas-estaticas/sonar-qube/antennapod/antennapod-master-playdebug-arquivos-java-kotlin.csv",
+          "sonar_json": "resultados/pre-refatoracao/metricas-estaticas/sonar-qube/antennapod/antennapod-master-playdebug-resumo.json",
+          "codeql_csv": "resultados/pre-refatoracao/metricas-estaticas/code-ql/antennapod/antennapod-acoplamento-relativo.csv"
+        },
+        "depois": {
+          "sonar_csv": "resultados/pos-refatoracao/CLAUDE-OPUS-5.5/metricas-estaticas/sonar-qube/antennapod/antennapod-pos-claude-opus-5.5-playdebug-arquivos-java-kotlin.csv",
+          "sonar_json": "resultados/pos-refatoracao/CLAUDE-OPUS-5.5/metricas-estaticas/sonar-qube/antennapod/antennapod-pos-claude-opus-5.5-playdebug-resumo.json",
+          "codeql_csv": "resultados/pos-refatoracao/CLAUDE-OPUS-5.5/metricas-estaticas/code-ql/antennapod/antennapod-pos-claude-opus-5.5-acoplamento-relativo.csv"
+        }
+      }
+    }
+  }
+}
