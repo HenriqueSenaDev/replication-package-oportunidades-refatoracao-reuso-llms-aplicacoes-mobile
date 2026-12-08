@@ -39,11 +39,10 @@ python3 metricas-estaticas/scripts/analisar_rq3_claude.py ferramentas/rq3-diffs-
 
 Por padrão, os CSVs de auditoria são gravados na subpasta `auditoria/` da saída. Use `--auditoria` para indicar outro diretório de destino.
 
-Use um ambiente Python com Matplotlib 3.11.2, tree-sitter 0.27.0, tree-sitter-java 0.23.5 e tree-sitter-kotlin 1.1.0. A [documentação da RQ3](../../../resultados/pos-refatoracao/CLAUDE-OPUS-5.5/metricas-estaticas/auditoria-rq3/README.md) explica os critérios de correspondência e exclusão, os CSVs e as legendas dos PDFs vetoriais.
+Use um ambiente Python com Matplotlib 3.11.2, tree-sitter 0.27.0, tree-sitter-java 0.23.5 e tree-sitter-kotlin 1.1.0. A [documentação da RQ3](../../../resultados/pos-refatoracao/CLAUDE-OPUS-5.5/metricas-estaticas/auditoria-rq3/README.md) explica os critérios de correspondência e exclusão e os CSVs.
 
-Para atualizar apenas os PDFs a partir dos CSVs e relatórios existentes, execute os comandos abaixo na raiz do repositório. O primeiro usa Matplotlib e o segundo usa Markdown 3.8.2 e PyMuPDF 2.2.
+Para atualizar os relatórios narrativos em PDF a partir dos Markdown existentes, execute o comando abaixo na raiz do repositório com Markdown 3.8.2 e PyMuPDF 2.2.
 
 ```bash
-python3 metricas-estaticas/scripts/figuras_rq3_claude.py resultados/pos-refatoracao/CLAUDE-OPUS-5.5/comparacao/rq3/resumo.csv
 python3 metricas-estaticas/scripts/gerar_relatorios_claude.py
 ```

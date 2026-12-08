@@ -36,10 +36,8 @@ O Nextcloud alterou 33 arquivos existentes e adicionou cinco. Os novos arquivos 
 
 - [Resumo de variações](../../comparacao/rq3/resumo.csv), [medidas por arquivo](../../comparacao/rq3/arquivos.csv) e [medidas por tipo](../../comparacao/rq3/tipos.csv).
 - [Contagem por situação](status.csv), [cobertura CodeQL por arquivo](cobertura-codeql-por-arquivo.csv), [agrupamentos CodeQL](agrupamentos-codeql.csv) e [declarações nomeadas sem vínculo](declaracoes-sem-vinculo-codeql.csv).
-- [Direção das variações](../../comparacao/rq3/direcao-variacoes.pdf). *Proporção de pares comparáveis com redução, sem alteração ou com aumento, por projeto e métrica. Os segmentos mostram as contagens das categorias presentes, e n indica o total de pares em cada linha.*
-- [Variação líquida](../../comparacao/rq3/variacao-liquida.pdf). *Soma das diferenças pós menos pré nos pares comparáveis, por projeto e métrica. Valores negativos indicam redução líquida e valores positivos indicam aumento líquido.*
 
-As figuras vetoriais foram exportadas com 3,33 pol. (84,6 mm) de largura para inserção em uma coluna de um artigo de duas colunas. [Guia de figuras da classe ACM](https://www.sigplan-pages.sigplan.hosting.acm.org/sites/default/files/acmart/current/acmart.pdf#page=19).
+O resumo tabular registra as contagens de redução, manutenção e aumento, o total de pares comparáveis e a soma dos deltas por projeto e métrica.
 
 ## Reprodução
 
