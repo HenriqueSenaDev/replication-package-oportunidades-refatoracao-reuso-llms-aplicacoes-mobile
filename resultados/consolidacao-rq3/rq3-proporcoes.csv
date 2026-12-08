@@ -1,0 +1,109 @@
+modelo,aplicativo,métrica,direção,numerador,denominador,percentual,situação_evidência
+Claude Opus 5.5,AntennaPod,Complexidade ciclomática,redução,24,31,77.419355,validado Claude
+Claude Opus 5.5,AntennaPod,Complexidade ciclomática,manutenção,4,31,12.903226,validado Claude
+Claude Opus 5.5,AntennaPod,Complexidade ciclomática,aumento,3,31,9.677419,validado Claude
+Claude Opus 5.5,AntennaPod,Acoplamento direto total,redução,21,32,65.625000,validado Claude
+Claude Opus 5.5,AntennaPod,Acoplamento direto total,manutenção,4,32,12.500000,validado Claude
+Claude Opus 5.5,AntennaPod,Acoplamento direto total,aumento,7,32,21.875000,validado Claude
+Claude Opus 5.5,AntennaPod,Acoplamento direto a código-fonte,redução,12,32,37.500000,validado Claude
+Claude Opus 5.5,AntennaPod,Acoplamento direto a código-fonte,manutenção,6,32,18.750000,validado Claude
+Claude Opus 5.5,AntennaPod,Acoplamento direto a código-fonte,aumento,14,32,43.750000,validado Claude
+Claude Opus 5.5,SeriesGuide,Complexidade ciclomática,redução,27,35,77.142857,validado Claude
+Claude Opus 5.5,SeriesGuide,Complexidade ciclomática,manutenção,6,35,17.142857,validado Claude
+Claude Opus 5.5,SeriesGuide,Complexidade ciclomática,aumento,2,35,5.714286,validado Claude
+Claude Opus 5.5,SeriesGuide,Acoplamento direto total,redução,16,35,45.714286,validado Claude
+Claude Opus 5.5,SeriesGuide,Acoplamento direto total,manutenção,7,35,20.000000,validado Claude
+Claude Opus 5.5,SeriesGuide,Acoplamento direto total,aumento,12,35,34.285714,validado Claude
+Claude Opus 5.5,SeriesGuide,Acoplamento direto a código-fonte,redução,13,35,37.142857,validado Claude
+Claude Opus 5.5,SeriesGuide,Acoplamento direto a código-fonte,manutenção,7,35,20.000000,validado Claude
+Claude Opus 5.5,SeriesGuide,Acoplamento direto a código-fonte,aumento,15,35,42.857143,validado Claude
+Claude Opus 5.5,Nextcloud Android,Complexidade ciclomática,redução,14,33,42.424242,validado Claude
+Claude Opus 5.5,Nextcloud Android,Complexidade ciclomática,manutenção,12,33,36.363636,validado Claude
+Claude Opus 5.5,Nextcloud Android,Complexidade ciclomática,aumento,7,33,21.212121,validado Claude
+Claude Opus 5.5,Nextcloud Android,Acoplamento direto total,redução,8,39,20.512821,validado Claude
+Claude Opus 5.5,Nextcloud Android,Acoplamento direto total,manutenção,23,39,58.974359,validado Claude
+Claude Opus 5.5,Nextcloud Android,Acoplamento direto total,aumento,8,39,20.512821,validado Claude
+Claude Opus 5.5,Nextcloud Android,Acoplamento direto a código-fonte,redução,3,39,7.692308,validado Claude
+Claude Opus 5.5,Nextcloud Android,Acoplamento direto a código-fonte,manutenção,17,39,43.589744,validado Claude
+Claude Opus 5.5,Nextcloud Android,Acoplamento direto a código-fonte,aumento,19,39,48.717949,validado Claude
+Claude Opus 5.5,Signal Android,Complexidade ciclomática,redução,0,53,0.000000,validado Claude
+Claude Opus 5.5,Signal Android,Complexidade ciclomática,manutenção,48,53,90.566038,validado Claude
+Claude Opus 5.5,Signal Android,Complexidade ciclomática,aumento,5,53,9.433962,validado Claude
+Claude Opus 5.5,Signal Android,Acoplamento direto total,redução,8,62,12.903226,validado Claude
+Claude Opus 5.5,Signal Android,Acoplamento direto total,manutenção,40,62,64.516129,validado Claude
+Claude Opus 5.5,Signal Android,Acoplamento direto total,aumento,14,62,22.580645,validado Claude
+Claude Opus 5.5,Signal Android,Acoplamento direto a código-fonte,redução,0,62,0.000000,validado Claude
+Claude Opus 5.5,Signal Android,Acoplamento direto a código-fonte,manutenção,33,62,53.225806,validado Claude
+Claude Opus 5.5,Signal Android,Acoplamento direto a código-fonte,aumento,29,62,46.774194,validado Claude
+Gemini 4 Neon High,AntennaPod,Complexidade ciclomática,redução,53,86,61.627907,disponível Gemini
+Gemini 4 Neon High,AntennaPod,Complexidade ciclomática,manutenção,12,86,13.953488,disponível Gemini
+Gemini 4 Neon High,AntennaPod,Complexidade ciclomática,aumento,21,86,24.418605,disponível Gemini
+Gemini 4 Neon High,AntennaPod,Acoplamento direto total,redução,64,104,61.538462,disponível Gemini
+Gemini 4 Neon High,AntennaPod,Acoplamento direto total,manutenção,21,104,20.192308,disponível Gemini
+Gemini 4 Neon High,AntennaPod,Acoplamento direto total,aumento,19,104,18.269231,disponível Gemini
+Gemini 4 Neon High,AntennaPod,Acoplamento direto a código-fonte,redução,31,104,29.807692,disponível Gemini
+Gemini 4 Neon High,AntennaPod,Acoplamento direto a código-fonte,manutenção,37,104,35.576923,disponível Gemini
+Gemini 4 Neon High,AntennaPod,Acoplamento direto a código-fonte,aumento,36,104,34.615385,disponível Gemini
+Gemini 4 Neon High,SeriesGuide,Complexidade ciclomática,redução,46,67,68.656716,disponível Gemini
+Gemini 4 Neon High,SeriesGuide,Complexidade ciclomática,manutenção,12,67,17.910448,disponível Gemini
+Gemini 4 Neon High,SeriesGuide,Complexidade ciclomática,aumento,9,67,13.432836,disponível Gemini
+Gemini 4 Neon High,SeriesGuide,Acoplamento direto total,redução,34,66,51.515152,disponível Gemini
+Gemini 4 Neon High,SeriesGuide,Acoplamento direto total,manutenção,18,66,27.272727,disponível Gemini
+Gemini 4 Neon High,SeriesGuide,Acoplamento direto total,aumento,14,66,21.212121,disponível Gemini
+Gemini 4 Neon High,SeriesGuide,Acoplamento direto a código-fonte,redução,31,66,46.969697,disponível Gemini
+Gemini 4 Neon High,SeriesGuide,Acoplamento direto a código-fonte,manutenção,23,66,34.848485,disponível Gemini
+Gemini 4 Neon High,SeriesGuide,Acoplamento direto a código-fonte,aumento,12,66,18.181818,disponível Gemini
+Gemini 4 Neon High,Nextcloud Android,Complexidade ciclomática,redução,,,,pendente sem métricas pós
+Gemini 4 Neon High,Nextcloud Android,Complexidade ciclomática,manutenção,,,,pendente sem métricas pós
+Gemini 4 Neon High,Nextcloud Android,Complexidade ciclomática,aumento,,,,pendente sem métricas pós
+Gemini 4 Neon High,Nextcloud Android,Acoplamento direto total,redução,,,,pendente sem métricas pós
+Gemini 4 Neon High,Nextcloud Android,Acoplamento direto total,manutenção,,,,pendente sem métricas pós
+Gemini 4 Neon High,Nextcloud Android,Acoplamento direto total,aumento,,,,pendente sem métricas pós
+Gemini 4 Neon High,Nextcloud Android,Acoplamento direto a código-fonte,redução,,,,pendente sem métricas pós
+Gemini 4 Neon High,Nextcloud Android,Acoplamento direto a código-fonte,manutenção,,,,pendente sem métricas pós
+Gemini 4 Neon High,Nextcloud Android,Acoplamento direto a código-fonte,aumento,,,,pendente sem métricas pós
+Gemini 4 Neon High,Signal Android,Complexidade ciclomática,redução,,,,pendente sem métricas pós
+Gemini 4 Neon High,Signal Android,Complexidade ciclomática,manutenção,,,,pendente sem métricas pós
+Gemini 4 Neon High,Signal Android,Complexidade ciclomática,aumento,,,,pendente sem métricas pós
+Gemini 4 Neon High,Signal Android,Acoplamento direto total,redução,,,,pendente sem métricas pós
+Gemini 4 Neon High,Signal Android,Acoplamento direto total,manutenção,,,,pendente sem métricas pós
+Gemini 4 Neon High,Signal Android,Acoplamento direto total,aumento,,,,pendente sem métricas pós
+Gemini 4 Neon High,Signal Android,Acoplamento direto a código-fonte,redução,,,,pendente sem métricas pós
+Gemini 4 Neon High,Signal Android,Acoplamento direto a código-fonte,manutenção,,,,pendente sem métricas pós
+Gemini 4 Neon High,Signal Android,Acoplamento direto a código-fonte,aumento,,,,pendente sem métricas pós
+GPT-6.1 Sol Extra High,AntennaPod,Complexidade ciclomática,redução,9,17,52.941176,verificado GPT
+GPT-6.1 Sol Extra High,AntennaPod,Complexidade ciclomática,manutenção,4,17,23.529412,verificado GPT
+GPT-6.1 Sol Extra High,AntennaPod,Complexidade ciclomática,aumento,4,17,23.529412,verificado GPT
+GPT-6.1 Sol Extra High,AntennaPod,Acoplamento direto total,redução,6,20,30.000000,provisório GPT
+GPT-6.1 Sol Extra High,AntennaPod,Acoplamento direto total,manutenção,10,20,50.000000,provisório GPT
+GPT-6.1 Sol Extra High,AntennaPod,Acoplamento direto total,aumento,4,20,20.000000,provisório GPT
+GPT-6.1 Sol Extra High,AntennaPod,Acoplamento direto a código-fonte,redução,3,20,15.000000,provisório GPT
+GPT-6.1 Sol Extra High,AntennaPod,Acoplamento direto a código-fonte,manutenção,10,20,50.000000,provisório GPT
+GPT-6.1 Sol Extra High,AntennaPod,Acoplamento direto a código-fonte,aumento,7,20,35.000000,provisório GPT
+GPT-6.1 Sol Extra High,SeriesGuide,Complexidade ciclomática,redução,7,17,41.176471,verificado GPT
+GPT-6.1 Sol Extra High,SeriesGuide,Complexidade ciclomática,manutenção,3,17,17.647059,verificado GPT
+GPT-6.1 Sol Extra High,SeriesGuide,Complexidade ciclomática,aumento,7,17,41.176471,verificado GPT
+GPT-6.1 Sol Extra High,SeriesGuide,Acoplamento direto total,redução,6,17,35.294118,provisório GPT
+GPT-6.1 Sol Extra High,SeriesGuide,Acoplamento direto total,manutenção,5,17,29.411765,provisório GPT
+GPT-6.1 Sol Extra High,SeriesGuide,Acoplamento direto total,aumento,6,17,35.294118,provisório GPT
+GPT-6.1 Sol Extra High,SeriesGuide,Acoplamento direto a código-fonte,redução,5,17,29.411765,provisório GPT
+GPT-6.1 Sol Extra High,SeriesGuide,Acoplamento direto a código-fonte,manutenção,6,17,35.294118,provisório GPT
+GPT-6.1 Sol Extra High,SeriesGuide,Acoplamento direto a código-fonte,aumento,6,17,35.294118,provisório GPT
+GPT-6.1 Sol Extra High,Nextcloud Android,Complexidade ciclomática,redução,15,17,88.235294,verificado GPT
+GPT-6.1 Sol Extra High,Nextcloud Android,Complexidade ciclomática,manutenção,1,17,5.882353,verificado GPT
+GPT-6.1 Sol Extra High,Nextcloud Android,Complexidade ciclomática,aumento,1,17,5.882353,verificado GPT
+GPT-6.1 Sol Extra High,Nextcloud Android,Acoplamento direto total,redução,2,17,11.764706,provisório GPT
+GPT-6.1 Sol Extra High,Nextcloud Android,Acoplamento direto total,manutenção,3,17,17.647059,provisório GPT
+GPT-6.1 Sol Extra High,Nextcloud Android,Acoplamento direto total,aumento,12,17,70.588235,provisório GPT
+GPT-6.1 Sol Extra High,Nextcloud Android,Acoplamento direto a código-fonte,redução,0,17,0.000000,provisório GPT
+GPT-6.1 Sol Extra High,Nextcloud Android,Acoplamento direto a código-fonte,manutenção,5,17,29.411765,provisório GPT
+GPT-6.1 Sol Extra High,Nextcloud Android,Acoplamento direto a código-fonte,aumento,12,17,70.588235,provisório GPT
+GPT-6.1 Sol Extra High,Signal Android,Complexidade ciclomática,redução,22,27,81.481481,verificado GPT
+GPT-6.1 Sol Extra High,Signal Android,Complexidade ciclomática,manutenção,4,27,14.814815,verificado GPT
+GPT-6.1 Sol Extra High,Signal Android,Complexidade ciclomática,aumento,1,27,3.703704,verificado GPT
+GPT-6.1 Sol Extra High,Signal Android,Acoplamento direto total,redução,13,27,48.148148,provisório GPT
+GPT-6.1 Sol Extra High,Signal Android,Acoplamento direto total,manutenção,11,27,40.740741,provisório GPT
+GPT-6.1 Sol Extra High,Signal Android,Acoplamento direto total,aumento,3,27,11.111111,provisório GPT
+GPT-6.1 Sol Extra High,Signal Android,Acoplamento direto a código-fonte,redução,0,27,0.000000,provisório GPT
+GPT-6.1 Sol Extra High,Signal Android,Acoplamento direto a código-fonte,manutenção,19,27,70.370370,provisório GPT
+GPT-6.1 Sol Extra High,Signal Android,Acoplamento direto a código-fonte,aumento,8,27,29.629630,provisório GPT

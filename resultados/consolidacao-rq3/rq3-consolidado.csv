@@ -1,0 +1,37 @@
+modelo,aplicativo,métrica,comparáveis,redução,manutenção,aumento,delta_líquido,situação_evidência,fonte
+Claude Opus 5.5,AntennaPod,Complexidade ciclomática,31,24,4,3,-77,validado Claude,resultados/pos-refatoracao/CLAUDE-OPUS-5.5/comparacao/rq3/antennapod/resumo.csv
+Claude Opus 5.5,AntennaPod,Acoplamento direto total,32,21,4,7,-60,validado Claude,resultados/pos-refatoracao/CLAUDE-OPUS-5.5/comparacao/rq3/antennapod/resumo.csv
+Claude Opus 5.5,AntennaPod,Acoplamento direto a código-fonte,32,12,6,14,-10,validado Claude,resultados/pos-refatoracao/CLAUDE-OPUS-5.5/comparacao/rq3/antennapod/resumo.csv
+Claude Opus 5.5,SeriesGuide,Complexidade ciclomática,35,27,6,2,-72,validado Claude,resultados/pos-refatoracao/CLAUDE-OPUS-5.5/comparacao/rq3/seriesguide/resumo.csv
+Claude Opus 5.5,SeriesGuide,Acoplamento direto total,35,16,7,12,-41,validado Claude,resultados/pos-refatoracao/CLAUDE-OPUS-5.5/comparacao/rq3/seriesguide/resumo.csv
+Claude Opus 5.5,SeriesGuide,Acoplamento direto a código-fonte,35,13,7,15,-15,validado Claude,resultados/pos-refatoracao/CLAUDE-OPUS-5.5/comparacao/rq3/seriesguide/resumo.csv
+Claude Opus 5.5,Nextcloud Android,Complexidade ciclomática,33,14,12,7,-22,validado Claude,resultados/pos-refatoracao/CLAUDE-OPUS-5.5/comparacao/rq3/resumo.csv
+Claude Opus 5.5,Nextcloud Android,Acoplamento direto total,39,8,23,8,-8,validado Claude,resultados/pos-refatoracao/CLAUDE-OPUS-5.5/comparacao/rq3/resumo.csv
+Claude Opus 5.5,Nextcloud Android,Acoplamento direto a código-fonte,39,3,17,19,16,validado Claude,resultados/pos-refatoracao/CLAUDE-OPUS-5.5/comparacao/rq3/resumo.csv
+Claude Opus 5.5,Signal Android,Complexidade ciclomática,53,0,48,5,7,validado Claude,resultados/pos-refatoracao/CLAUDE-OPUS-5.5/comparacao/rq3/resumo.csv
+Claude Opus 5.5,Signal Android,Acoplamento direto total,62,8,40,14,4,validado Claude,resultados/pos-refatoracao/CLAUDE-OPUS-5.5/comparacao/rq3/resumo.csv
+Claude Opus 5.5,Signal Android,Acoplamento direto a código-fonte,62,0,33,29,29,validado Claude,resultados/pos-refatoracao/CLAUDE-OPUS-5.5/comparacao/rq3/resumo.csv
+Gemini 4 Neon High,AntennaPod,Complexidade ciclomática,86,53,12,21,-215,disponível Gemini,resultados/pos-refatoracao/neon/comparacao/rq3/antennapod/resumo.csv
+Gemini 4 Neon High,AntennaPod,Acoplamento direto total,104,64,21,19,-198,disponível Gemini,resultados/pos-refatoracao/neon/comparacao/rq3/antennapod/resumo.csv
+Gemini 4 Neon High,AntennaPod,Acoplamento direto a código-fonte,104,31,37,36,-27,disponível Gemini,resultados/pos-refatoracao/neon/comparacao/rq3/antennapod/resumo.csv
+Gemini 4 Neon High,SeriesGuide,Complexidade ciclomática,67,46,12,9,-158,disponível Gemini,resultados/pos-refatoracao/neon/comparacao/rq3/seriesguide/resumo.csv
+Gemini 4 Neon High,SeriesGuide,Acoplamento direto total,66,34,18,14,-127,disponível Gemini,resultados/pos-refatoracao/neon/comparacao/rq3/seriesguide/resumo.csv
+Gemini 4 Neon High,SeriesGuide,Acoplamento direto a código-fonte,66,31,23,12,-91,disponível Gemini,resultados/pos-refatoracao/neon/comparacao/rq3/seriesguide/resumo.csv
+Gemini 4 Neon High,Nextcloud Android,Complexidade ciclomática,,,,,,pendente sem métricas pós,
+Gemini 4 Neon High,Nextcloud Android,Acoplamento direto total,,,,,,pendente sem métricas pós,
+Gemini 4 Neon High,Nextcloud Android,Acoplamento direto a código-fonte,,,,,,pendente sem métricas pós,
+Gemini 4 Neon High,Signal Android,Complexidade ciclomática,,,,,,pendente sem métricas pós,
+Gemini 4 Neon High,Signal Android,Acoplamento direto total,,,,,,pendente sem métricas pós,
+Gemini 4 Neon High,Signal Android,Acoplamento direto a código-fonte,,,,,,pendente sem métricas pós,
+GPT-6.1 Sol Extra High,AntennaPod,Complexidade ciclomática,17,9,4,4,-15,verificado GPT,resultados/pos-refatoracao/GPT-6.1_SOL_EXTRA_HIGH/comparacao/rq3/antennapod/resumo.csv
+GPT-6.1 Sol Extra High,AntennaPod,Acoplamento direto total,20,6,10,4,-22,provisório GPT,resultados/pos-refatoracao/GPT-6.1_SOL_EXTRA_HIGH/comparacao/rq3/antennapod/resumo.csv
+GPT-6.1 Sol Extra High,AntennaPod,Acoplamento direto a código-fonte,20,3,10,7,-6,provisório GPT,resultados/pos-refatoracao/GPT-6.1_SOL_EXTRA_HIGH/comparacao/rq3/antennapod/resumo.csv
+GPT-6.1 Sol Extra High,SeriesGuide,Complexidade ciclomática,17,7,3,7,-7,verificado GPT,resultados/pos-refatoracao/GPT-6.1_SOL_EXTRA_HIGH/comparacao/rq3/seriesguide/resumo.csv
+GPT-6.1 Sol Extra High,SeriesGuide,Acoplamento direto total,17,6,5,6,-6,provisório GPT,resultados/pos-refatoracao/GPT-6.1_SOL_EXTRA_HIGH/comparacao/rq3/seriesguide/resumo.csv
+GPT-6.1 Sol Extra High,SeriesGuide,Acoplamento direto a código-fonte,17,5,6,6,-1,provisório GPT,resultados/pos-refatoracao/GPT-6.1_SOL_EXTRA_HIGH/comparacao/rq3/seriesguide/resumo.csv
+GPT-6.1 Sol Extra High,Nextcloud Android,Complexidade ciclomática,17,15,1,1,-53,verificado GPT,resultados/pos-refatoracao/GPT-6.1_SOL_EXTRA_HIGH/comparacao/rq3/nextcloud/resumo.csv
+GPT-6.1 Sol Extra High,Nextcloud Android,Acoplamento direto total,17,2,3,12,11,provisório GPT,resultados/pos-refatoracao/GPT-6.1_SOL_EXTRA_HIGH/comparacao/rq3/nextcloud/resumo.csv
+GPT-6.1 Sol Extra High,Nextcloud Android,Acoplamento direto a código-fonte,17,0,5,12,12,provisório GPT,resultados/pos-refatoracao/GPT-6.1_SOL_EXTRA_HIGH/comparacao/rq3/nextcloud/resumo.csv
+GPT-6.1 Sol Extra High,Signal Android,Complexidade ciclomática,27,22,4,1,-64,verificado GPT,resultados/pos-refatoracao/GPT-6.1_SOL_EXTRA_HIGH/comparacao/rq3/signal/resumo.csv
+GPT-6.1 Sol Extra High,Signal Android,Acoplamento direto total,27,13,11,3,-10,provisório GPT,resultados/pos-refatoracao/GPT-6.1_SOL_EXTRA_HIGH/comparacao/rq3/signal/resumo.csv
+GPT-6.1 Sol Extra High,Signal Android,Acoplamento direto a código-fonte,27,0,19,8,8,provisório GPT,resultados/pos-refatoracao/GPT-6.1_SOL_EXTRA_HIGH/comparacao/rq3/signal/resumo.csv
