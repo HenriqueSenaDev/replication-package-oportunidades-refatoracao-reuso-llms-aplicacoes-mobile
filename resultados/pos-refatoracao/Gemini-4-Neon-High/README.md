@@ -16,3 +16,8 @@ As [métricas estáticas](metricas-estaticas/) de AntennaPod e SeriesGuide estã
 No SeriesGuide, o campo `scannerCommand` no JSON de execução foi preenchido pelo modelo do script de exportação; a análise foi realizada com SonarScanner for Gradle. Os CSVs Sonar desta coleta incluem a coluna `files` além das presentes no baseline.
 
 As versões refatoradas do **Nextcloud Android** e do **Signal Android** apresentaram erros de compilação nas alterações produzidas pelo agente. Por isso, as tentativas de criar as bases CodeQL falharam e não produziram métricas válidas. As análises SonarQube também não foram realizadas, pois o procedimento adotado requer a compilação das fontes Java. Assim, as métricas estáticas pós-refatoração desses dois projetos não foram obtidas.
+
+
+## Avaliação das refatorações
+
+Os [CSVs da revisão por inspeção](avaliacao_humana/) seguem o [guia de avaliação](../../avaliacao-humana/README.md).
