@@ -10,3 +10,7 @@ Cada commit reúne as alterações realizadas no projeto, e cada pull request no
 | Signal Android | [`88e33e9d302c491764852a77d1866f5cb8d7a07e`](https://github.com/Emilly-Pinheiro/Signal-Android/commit/88e33e9d302c491764852a77d1866f5cb8d7a07e) | [PR #1](https://github.com/Emilly-Pinheiro/Signal-Android/pull/1) |
 
 Durante as execuções, os agentes não compilaram os projetos nem executaram testes ou ferramentas de métricas.
+
+As [métricas estáticas e comparações](../neon/README.md) estão organizadas por projeto e ferramenta.
+
+As versões refatoradas do **Nextcloud Android** e do **Signal Android** apresentaram erros de compilação nas alterações produzidas pelo agente. Por isso, as tentativas de criar as bases CodeQL falharam e não produziram métricas válidas. As análises SonarQube também não foram realizadas, pois o procedimento adotado requer a compilação das fontes Java. Assim, as métricas estáticas pós-refatoração desses dois projetos não foram obtidas.

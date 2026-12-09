@@ -33,4 +33,19 @@ Consulte [FERRAMENTAS.md](FERRAMENTAS.md) para conhecer e instalar as ferramenta
 
 Consulte [METRICAS_ESTATICAS.md](METRICAS_ESTATICAS.md) para conhecer as métricas, seus objetivos e as ferramentas utilizadas.
 
-Os [resultados antes da refatoração](resultados/README.md) estão organizados por ferramenta, com o histórico das coletas. Os [resultados após refatoração (neon)](resultados/pos-refatoracao/neon/README.md) reúnem as métricas pós-refatoração do modelo `neon` e a comparação com o baseline.
+## Reprodução do estudo
+
+1. **Prepare as ferramentas e os projetos.** Instale as versões indicadas em [FERRAMENTAS.md](FERRAMENTAS.md). O [guia de extração](metricas-estaticas/GUIA_DE_EXTRACAO.md) apresenta os comandos para clonar os projetos completos e fixar os commits originais da tabela acima, além dos requisitos para compilação.
+2. **Execute as refatorações.** Siga o [guia de refatoração com agentes](llms/GUIA_DE_REFATORACAO.md), usando o [prompt](llms/PROMPT_REFATORACAO.md) e o [referencial de reúso](llms/REFERENCIAL_REUSO_SOFTWARE.md). Cada agente trabalha em uma cópia independente de um projeto por vez, a partir do commit original. Durante essa etapa, não deve compilar, executar testes ou extrair métricas.
+3. **Extraia as métricas antes e depois.** Siga o [guia de extração](metricas-estaticas/GUIA_DE_EXTRACAO.md) e as instruções específicas de [AntennaPod](especificidades/antennapod.md), [SeriesGuide](especificidades/seriesguide.md), [Nextcloud Android](especificidades/nextcloud.md) e [Signal Android](especificidades/signal.md). Para analisar uma versão refatorada, use o respectivo commit indicado nos resultados e preserve separadamente as saídas de cada versão. A extração CodeQL exige compilar as fontes; essa compilação ocorre após a execução do agente.
+4. **Avalie as refatorações.** Consulte os relatórios dos agentes e classifique as refatorações manualmente, de forma independente.
+
+## Resultados
+
+O [índice de resultados](resultados/README.md) apresenta as medições anteriores às refatorações e sua organização por ferramenta. Os commits refatorados e os relatórios estão identificados por modelo:
+
+- [GPT-6.1 Sol Extra High](resultados/pos-refatoracao/GPT-6.1_SOL_EXTRA_HIGH/README.md)
+- [Claude Opus 5.5](resultados/pos-refatoracao/CLAUDE-OPUS-5.5/README.md)
+- [Gemini 4 Neon High](resultados/pos-refatoracao/Gemini-4-Neon-High/README.md)
+
+Para comparar os resultados, observe as variantes e os escopos de cada ferramenta, conforme os documentos de resultados e de especificidades.

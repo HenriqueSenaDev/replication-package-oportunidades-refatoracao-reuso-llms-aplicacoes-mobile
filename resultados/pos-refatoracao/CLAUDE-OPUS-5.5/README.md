@@ -13,7 +13,7 @@ Durante as execuções, os agentes não compilaram os projetos nem executaram te
 
 ## Métricas estáticas pós-refatoração
 
-Métricas extraídas para **AntennaPod** e **SeriesGuide** seguindo o [GUIA_DE_EXTRACAO.md](../../../metricas-estaticas/GUIA_DE_EXTRACAO.md), com as mesmas variantes, tarefas Gradle, consultas e scripts da coleta pré-refatoração. Nextcloud e Signal ainda não foram extraídos.
+Métricas extraídas para **AntennaPod** e **SeriesGuide** seguindo o [GUIA_DE_EXTRACAO.md](../../../metricas-estaticas/GUIA_DE_EXTRACAO.md), com as mesmas variantes, tarefas Gradle, consultas e scripts da coleta pré-refatoração.
 
 Arquivos gerados em [`metricas-estaticas/`](metricas-estaticas/):
 

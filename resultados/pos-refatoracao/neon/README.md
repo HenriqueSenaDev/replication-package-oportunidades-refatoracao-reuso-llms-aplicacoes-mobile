@@ -2,7 +2,7 @@
 
 Esta pasta reúne as métricas estáticas coletadas nas worktrees refatoradas pelo modelo `neon` (Gemini 4 Neon High) seguindo o [guia de extração](../../../metricas-estaticas/GUIA_DE_EXTRACAO.md) e os documentos de [especificidades](../../../especificidades/), bem como a comparação descritiva com o baseline em [resultados/pre-refatoracao/](../../pre-refatoracao/).
 
-Nesta rodada foram coletados **AntennaPod** e **SeriesGuide**. **Nextcloud Android** e **Signal Android** encontram-se **pendentes de coleta** (`n/d`).
+Nesta rodada foram coletados **AntennaPod** e **SeriesGuide**.
 
 ## Commits analisados
 
@@ -10,8 +10,6 @@ Nesta rodada foram coletados **AntennaPod** e **SeriesGuide**. **Nextcloud Andro
 | --- | --- | --- | --- | --- |
 | AntennaPod | `neon/antennapod` | `f196548ce87fa92f7ab9ffaa3692e9ab5f70acfc` | `b5d318611039f1c6eef07241c51710e3ad08c334` | Coletado |
 | SeriesGuide | `neon/seriesguide` | `d80704ab561a411d17c9454330930281265b72b8` | `0af808a0cda052e8327d76525581ff07e07b66b7` | Coletado |
-| Nextcloud Android | `neon/nextcloud` | `846e22f76c10b2b156c5f9f3145d8643b85dbc79` | `de76641cfa96ac78f624f62b892531b2879ff00f` | Pendente de coleta |
-| Signal Android | `neon/signal` | `2dd57038758b7630c028dcfd5eaf4e27acc0b11a` | `88e33e9d302c491764852a77d1866f5cb8d7a07e` | Pendente de coleta |
 
 ## Versões das ferramentas
 
@@ -48,8 +46,6 @@ Os valores abaixo foram extraídos e conferidos por segunda via pelo script [com
 | SeriesGuide | Acoplamento total (CodeQL) | Kotlin | 12.425 | 12.404 | -21 | -0.17% |
 | SeriesGuide | Acoplamento a código-fonte (CodeQL) | Java | 422 | 422 | 0 | +0.00% |
 | SeriesGuide | Acoplamento a código-fonte (CodeQL) | Kotlin | 5.052 | 5.004 | -48 | -0.95% |
-| Nextcloud Android | LOC / Sonar / CodeQL | Java / Kotlin | — | Pendente de coleta (`n/d`) | Pendente de coleta (`n/d`) | Pendente de coleta (`n/d`) |
-| Signal Android | LOC / Sonar / CodeQL | Java / Kotlin | — | Pendente de coleta (`n/d`) | Pendente de coleta (`n/d`) | Pendente de coleta (`n/d`) |
 
 ## Índice de arquivos
 
@@ -60,8 +56,8 @@ Os valores abaixo foram extraídos e conferidos por segunda via pelo script [com
   - AntennaPod (`antennapod/`): `antennapod-master-playdebug-neon-arquivos-java-kotlin.csv`, `antennapod-master-playdebug-neon-resumo.json`, `antennapod-master-playdebug-neon-arquivos.json`, `antennapod-master-playdebug-neon-execucao.json`
   - SeriesGuide (`seriesguide/`): `seriesguide-main-puredebug-neon-arquivos-java-kotlin.csv`, `seriesguide-main-puredebug-neon-resumo.json`, `seriesguide-main-puredebug-neon-arquivos.json`, `seriesguide-main-puredebug-neon-execucao.json`
 - **CodeQL (`metricas-estaticas/code-ql/`):**
-  - AntennaPod (`antennapod/`): [antennapod-neon-acoplamento-relativo.csv](metricas-estaticas/code-ql/antennapod/antennapod-neon-acoplamento-relativo.csv) e [antennapod-neon-auditoria-cobertura.txt](metricas-estaticas/code-ql/antennapod/antennapod-neon-auditoria-cobertura.txt)
-  - SeriesGuide (`seriesguide/`): [seriesguide-neon-acoplamento-relativo.csv](metricas-estaticas/code-ql/seriesguide/seriesguide-neon-acoplamento-relativo.csv) e [seriesguide-neon-auditoria-cobertura.txt](metricas-estaticas/code-ql/seriesguide/seriesguide-neon-auditoria-cobertura.txt)
+  - AntennaPod (`antennapod/`): [antennapod-neon-acoplamento-relativo.csv](metricas-estaticas/code-ql/antennapod/antennapod-neon-acoplamento-relativo.csv)
+  - SeriesGuide (`seriesguide/`): [seriesguide-neon-acoplamento-relativo.csv](metricas-estaticas/code-ql/seriesguide/seriesguide-neon-acoplamento-relativo.csv)
   - Bases CodeQL, arquivos `.bqrs`, CSVs brutos com caminhos absolutos e logs de execução (`logs/`) são artefatos locais de grande porte e não devem ser versionados.
 - **Relatórios das refatorações:** disponíveis em [Gemini-4-Neon-High/relatorios/](../Gemini-4-Neon-High/relatorios/) (além dos links de pull request em [Gemini-4-Neon-High/README.md](../Gemini-4-Neon-High/README.md)):
   - AntennaPod: [Relatório neon-AntennaPod.pdf](../Gemini-4-Neon-High/relatorios/Relatório%20neon-AntennaPod.pdf)
@@ -75,7 +71,6 @@ Os valores abaixo foram extraídos e conferidos por segunda via pelo script [com
 - **Interpretação do acoplamento CodeQL:** as somas de acoplamento agregam contagens por tipo de origem (`RefType`), e não pares únicos de tipos; portanto, um mesmo destino pode ser contado em vários tipos de origem.
 - **Variantes distintas entre SonarQube e CodeQL:** no Nextcloud Android, o SonarQube analisa `genericRelease` e o CodeQL captura `genericDebug` (conforme [especificidades/nextcloud.md](../../../especificidades/nextcloud.md)); no Signal Android, o SonarQube analisa `playProdRelease` e o CodeQL captura `playProdDebug` (conforme [especificidades/signal.md](../../../especificidades/signal.md)), enquanto AntennaPod usa `playDebug` e SeriesGuide usa `pureDebug` em ambas as ferramentas.
 - **Sub-build `wire-handler/lib` do Signal Android:** esse sub-build não está incluído na captura principal do CodeQL (no baseline foi registrado em suplemento separado).
-- **Métricas pendentes de coleta:** Nextcloud Android e Signal Android permanecem **pendentes de coleta** (`n/d`) nesta etapa, sem tentativa de build até o momento.
 - **Validação das refatorações:** durante a fase de geração de código pelo agente de refatoração (`neon`), o código produzido não foi compilado nem testado; a compilação para extração ocorreu apenas nesta etapa de coleta (AntennaPod e SeriesGuide compilaram sem erros).
 - **Neutralidade interpretativa:** variações observadas em LOC, complexidade ciclomática ou acoplamento descrevem apenas propriedades estruturais do código e não demonstram aumento de reúso nem melhoria de design. A classificação e avaliação qualitativa das refatorações são tratadas à parte.
 - **Observações de reprodutibilidade:**
