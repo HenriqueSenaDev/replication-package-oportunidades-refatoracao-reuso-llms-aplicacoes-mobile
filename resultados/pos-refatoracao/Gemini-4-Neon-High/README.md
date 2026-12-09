@@ -11,6 +11,8 @@ Cada commit reúne as alterações realizadas no projeto. As descrições dos pu
 
 Durante as execuções, os agentes não compilaram os projetos nem executaram testes ou ferramentas de métricas.
 
-As [métricas estáticas e comparações](../neon/README.md) estão organizadas por projeto e ferramenta.
+As [métricas estáticas](metricas-estaticas/) de AntennaPod e SeriesGuide estão organizadas por projeto e ferramenta.
+
+No SeriesGuide, o campo `scannerCommand` no JSON de execução foi preenchido pelo modelo do script de exportação; a análise foi realizada com SonarScanner for Gradle. Os CSVs Sonar desta coleta incluem a coluna `files` além das presentes no baseline.
 
 As versões refatoradas do **Nextcloud Android** e do **Signal Android** apresentaram erros de compilação nas alterações produzidas pelo agente. Por isso, as tentativas de criar as bases CodeQL falharam e não produziram métricas válidas. As análises SonarQube também não foram realizadas, pois o procedimento adotado requer a compilação das fontes Java. Assim, as métricas estáticas pós-refatoração desses dois projetos não foram obtidas.
