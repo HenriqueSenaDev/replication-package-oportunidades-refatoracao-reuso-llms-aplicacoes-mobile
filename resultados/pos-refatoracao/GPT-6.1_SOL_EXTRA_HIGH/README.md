@@ -1,6 +1,6 @@
 # Resultados das refatorações — GPT-6.1 Sol Extra High
 
-Cada commit reúne as alterações realizadas no projeto e o relatório produzido pelo agente. Os links apontam para commits específicos nos respectivos forks.
+Os relatórios produzidos pelo agente estão nos respectivos forks, em arquivos `RELATORIO_REFATORACAO.md` incluídos nos commits das refatorações. A tabela aponta para cada commit e relatório.
 
 | Projeto | Commit após refatoração | Relatório |
 | --- | --- | --- |

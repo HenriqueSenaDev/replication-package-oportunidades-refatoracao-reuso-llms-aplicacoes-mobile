@@ -1,6 +1,6 @@
 # Resultados das refatorações — Gemini 4 Neon High
 
-Cada commit reúne as alterações realizadas no projeto, e cada pull request nos respectivos forks (comparando a branch de refatoração com `base-original`) registra o relatório ou resumo das alterações. Os links apontam para commits e pull requests específicos nos respectivos forks.
+Cada commit reúne as alterações realizadas no projeto. As descrições dos pull requests nos respectivos forks registram os relatórios completos de AntennaPod e SeriesGuide e resumos das alterações de Nextcloud Android e Signal Android. Os pull requests comparam a branch de refatoração com `base-original`.
 
 | Projeto | Commit após refatoração | Pull Request / Relatório |
 | --- | --- | --- |
