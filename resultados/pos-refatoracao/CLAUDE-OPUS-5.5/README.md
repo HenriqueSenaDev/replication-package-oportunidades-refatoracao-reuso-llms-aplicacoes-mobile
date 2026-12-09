@@ -15,6 +15,8 @@ Durante as execuções, os agentes não compilaram os projetos nem executaram te
 
 Métricas extraídas para **AntennaPod** e **SeriesGuide** seguindo o [GUIA_DE_EXTRACAO.md](../../../metricas-estaticas/GUIA_DE_EXTRACAO.md), com as mesmas variantes, tarefas Gradle, consultas e scripts da coleta pré-refatoração.
 
+As métricas de **Nextcloud Android** e **Signal Android** estão em [`metricas-estaticas/`](metricas-estaticas/), separadas por ferramenta e projeto. A captura CodeQL do Signal inclui um suplemento separado para `wire-handler/lib`, além do resultado principal e do resultado integrado. Durante a captura CodeQL do Nextcloud, a tarefa Gradle de testes unitários executou testes.
+
 Arquivos gerados em [`metricas-estaticas/`](metricas-estaticas/):
 
 - CodeQL: [`code-ql/antennapod/`](metricas-estaticas/code-ql/antennapod/) e [`code-ql/seriesguide/`](metricas-estaticas/code-ql/seriesguide/) (CSV de acoplamento relativo normalizado; a auditoria de cobertura e o log da compilação ficam apenas locais).
