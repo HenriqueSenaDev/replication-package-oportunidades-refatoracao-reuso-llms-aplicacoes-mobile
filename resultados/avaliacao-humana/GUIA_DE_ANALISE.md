@@ -44,10 +44,8 @@ Consulte `justificativa`, relatórios e diffs para explicar as falhas e selecion
 
 ## RQ3: complexidade e acoplamento
 
-Os CSVs de avaliação ajudam a interpretar as refatorações, mas não contêm as métricas necessárias para responder à RQ3. Use os resultados pré e pós-refatoração do SonarQube e do CodeQL, seguindo [métricas estáticas](../../METRICAS_ESTATICAS.md), o [guia de extração](../../metricas-estaticas/GUIA_DE_EXTRACAO.md) e o [índice de resultados](../README.md).
+Use o [índice geral de resultados](../README.md) para localizar as extrações pré e pós-refatoração. Para cada projeto, modelo e linguagem, compare os totais do escopo analisado em cada versão. Use a complexidade ciclomática do SonarQube e, para o CodeQL, some separadamente as colunas de acoplamento total e de acoplamento a código-fonte nos CSVs indicados pelo índice. A contagem de registros CodeQL na tabela do índice informa a cobertura da extração.
 
-Compare arquivos alterados presentes nas duas versões para complexidade e tipos alterados com correspondência confiável para acoplamento. Para cada unidade pareada, calcule `pós − pré` e apresente a quantidade de pares, a soma das diferenças e as quantidades de aumentos, reduções e valores iguais. Registre unidades sem correspondência e mantenha as configurações e os escopos comparáveis.
+Apresente os valores pré e pós e a diferença `pós − pré` para cada métrica. Uma diferença negativa indica redução e uma positiva indica aumento. O acoplamento a código-fonte já está incluído no acoplamento total.
 
-Apresente o acoplamento total e o acoplamento ao código-fonte separadamente: o segundo é parte do primeiro. Use as referências e justificativas do CSV para relacionar as mudanças às práticas e falhas observadas. Como uma refatoração pode afetar vários arquivos e um arquivo pode conter várias refatorações, não atribua o delta a uma intervenção individual sem evidência suficiente. Redução de métrica, por si só, não comprova reúso ou correção.
-
-Antes de comparar ou publicar resultados, confira as pendências de coleta, a proveniência das métricas e as diferenças de escopo documentadas para cada projeto.
+Use o mesmo escopo de análise nas duas versões. Quando faltar uma medição pós ou os escopos forem incompatíveis, registre a situação e deixe o delta sem valor. Interprete as diferenças no nível do projeto, considerando também as adições e remoções de código entre as versões.
