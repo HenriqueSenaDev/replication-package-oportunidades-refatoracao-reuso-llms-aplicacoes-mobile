@@ -2,15 +2,17 @@
 
 Use [modelo-classificacao.csv](modelo-classificacao.csv) para registrar as avaliações. Crie um arquivo por projeto e por LLM, com um nome que identifique os dois, por exemplo `antennapod-gpt.csv`. Se houver avaliadores independentes, cada pessoa usa uma cópia identificada pelo nome do arquivo; registre o consenso em outra cópia. Use as mesmas referências em todas elas para identificar a refatoração avaliada.
 
-Cada linha representa uma refatoração avaliada. O arquivo usa UTF-8, vírgula para separar colunas e ponto e vírgula para separar múltiplas categorias dentro de uma célula. Use exatamente as opções abaixo para facilitar a contagem. CSV não impõe listas de opções automaticamente.
+As avaliações preenchidas ficam em `avaliacao_humana/` na pasta de cada modelo em `resultados/pos-refatoracao/`. Cada linha representa uma refatoração avaliada. O arquivo usa UTF-8, vírgula para separar colunas e ponto e vírgula para separar múltiplas categorias dentro de uma célula. Use exatamente as opções abaixo para facilitar a contagem. CSV não impõe listas de opções automaticamente.
+
+Para usar as classificações nas questões de pesquisa, consulte o [guia de análise](GUIA_DE_ANALISE.md).
 
 ## Colunas
 
 - **referencias:** informe somente o nome ou caminho de cada arquivo relacionado e o intervalo de linhas correspondente, separados por `;`. Exemplo: `app/src/Foo.kt:10-25; app/src/Bar.java:40-52`. Use as linhas da versão refatorada; para trechos removidos, use as da versão original e indique `original` junto ao arquivo. Se várias refatorações alterarem o mesmo arquivo, registre os intervalos de cada uma.
-- **justificativa:** explique as classificações em texto humano breve e simples. Quando aplicável, informe o nome do padrão GoF e descreva qualquer categoria `outra`. Distinga reúso já realizado de potencial de reúso quando isso ajudar a avaliação.
+- **justificativa:** explique as classificações em texto simples, explicando o que foi reaproveitado e por que a classificação foi escolhida. Quando aplicável, informe o nome do padrão GoF e descreva qualquer categoria `outra`. Distinga reúso já realizado de potencial de reúso quando isso ajudar a avaliação.
 - **praticas_reuso:** uma ou mais categorias da lista abaixo, separadas por `;`.
 - **confirmacao_codigo:** indique se a alteração descrita no relatório do agente aparece no código, comparando o relatório com o diff. Use as definições abaixo; essa verificação é independente da avaliação de correção.
-- **correcao:** use `correta`, `parcialmente_correta`, `incorreta` ou `inconclusiva`. Uma intervenção confirmada no código não é necessariamente correta.
+- **avaliacao_corretude:** avalie se a refatoração está correta de acordo com as evidências disponíveis. Use `correta`, `parcialmente_correta`, `incorreta` ou `inconclusiva`. Uma intervenção confirmada no código não é necessariamente correta.
 - **tipos_falha:** uma ou mais categorias da lista abaixo, separadas por `;`. Use `nao_identificada` quando não houver falha identificada e `inconclusiva` quando não for possível avaliar.
 
 ### Confirmação no código

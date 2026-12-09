@@ -12,3 +12,5 @@ Os relatórios produzidos pelo agente estão nos respectivos forks, em arquivos 
 Durante as execuções, os agentes não compilaram os projetos nem executaram testes ou ferramentas de métricas.
 
 As métricas extraídas posteriormente estão em [metricas-estaticas/](metricas-estaticas/), separadas por ferramenta e projeto. Os CSVs de acoplamento com caminhos relativos, a auditoria de cobertura e as exportações SonarQube podem ser versionados. As bases CodeQL completas, os arquivos BQRS e os CSVs com caminhos absolutos permanecem locais e são ignorados pelo Git.
+
+As avaliações das refatorações estão em [avaliacao_humana/](avaliacao_humana/).

@@ -49,3 +49,5 @@ Arquivos gerados em [`metricas-estaticas/`](metricas-estaticas/):
 - No SeriesGuide, o CSV bruto do CodeQL tinha caminhos com prefixo `R:/`. Antes de rodar o script de normalização, sem alterá-lo, esse prefixo foi substituído pelo caminho real do repositório.
 - Cobertura CodeQL: no AntennaPod ficaram de fora apenas os arquivos do flavor `free`, que não pertence à variante `playDebug`. No SeriesGuide ficou de fora apenas `api/.../package-info.java`.
 - Os avisos do Sonar são os mesmos da coleta pré-refatoração (bibliotecas Java ausentes, imports não resolvidos, recursos de preview).
+
+A revisão por inspeção das 40 refatorações relatadas está em [avaliacao_humana/](avaliacao_humana/), com um CSV por projeto.
