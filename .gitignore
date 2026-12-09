@@ -10,9 +10,12 @@ __pycache__/
 *.py[cod]
 
 .venv/
+/resultados/pos-refatoracao/*/metricas-estaticas/code-ql/*/*-auditoria-cobertura.txt
+/resultados/pos-refatoracao/*/metricas-estaticas/code-ql/*/codeql-database-create.log
+/resultados/pos-refatoracao/CLAUDE-OPUS-5.5/metricas-estaticas/code-ql/signal/wire-codeql-database-create*.log
+!/resultados/pos-refatoracao/CLAUDE-OPUS-5.5/metricas-estaticas/code-ql/nextcloud/*-auditoria-cobertura.txt
+!/resultados/pos-refatoracao/CLAUDE-OPUS-5.5/metricas-estaticas/code-ql/signal/*-auditoria-cobertura.txt
+/resultados/pos-refatoracao/*/metricas-estaticas/sonar-qube/*/*.log
 /resultados/pos-refatoracao/*/metricas-estaticas/code-ql/*/*/
 /resultados/pos-refatoracao/*/metricas-estaticas/code-ql/*/*.bqrs
 /resultados/pos-refatoracao/*/metricas-estaticas/code-ql/*/*-acoplamento.csv
-/resultados/pos-refatoracao/*/metricas-estaticas/code-ql/*/*-auditoria-cobertura.txt
-/resultados/pos-refatoracao/*/metricas-estaticas/code-ql/*/codeql-database-create.log
-/resultados/pos-refatoracao/*/metricas-estaticas/sonar-qube/*/*.log

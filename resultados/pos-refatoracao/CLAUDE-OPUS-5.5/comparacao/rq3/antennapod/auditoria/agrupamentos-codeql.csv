@@ -1,0 +1,6 @@
+projeto,versão,arquivo,tipo,registros,sem_par,linhas
+antennapod,antes,app/src/main/java/de/danoeh/antennapod/ui/episodeslist/EpisodesListFragment.java,<anonymous class>,19,0,150; 152; 175; 177; 184; 209; 226; 242; 256; 257; 261; 282; 286; 296; 300; 302; 404; 408; 420
+antennapod,antes,app/src/main/java/de/danoeh/antennapod/ui/swipeactions/RemoveFromQueueSwipeAction.java,<anonymous class>,4,0,44; 47; 57; 60
+antennapod,antes,net/discovery/src/main/java/de/danoeh/antennapod/net/discovery/ItunesPodcastSearcher.java,<anonymous class>,2,1,32; 83
+antennapod,depois,app/src/main/java/de/danoeh/antennapod/ui/episodeslist/EpisodesListFragment.java,<anonymous class>,19,0,156; 158; 181; 183; 190; 215; 232; 248; 262; 263; 267; 288; 292; 302; 306; 308; 410; 414; 426
+antennapod,depois,app/src/main/java/de/danoeh/antennapod/ui/swipeactions/RemoveFromQueueSwipeAction.java,<anonymous class>,4,0,28; 31; 41; 44

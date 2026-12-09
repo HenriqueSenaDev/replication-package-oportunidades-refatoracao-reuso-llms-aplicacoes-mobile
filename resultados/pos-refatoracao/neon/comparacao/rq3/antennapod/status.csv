@@ -1,0 +1,9 @@
+projeto,ferramenta,status,quantidade
+antennapod,CodeQL,correspondência ambígua,119
+antennapod,CodeQL,declaração preservada,181
+antennapod,CodeQL,declaração sem âncora sintática,7
+antennapod,CodeQL,sem par confiável antes,64
+antennapod,CodeQL,sem par confiável depois,35
+antennapod,CodeQL,tipo alterado comparável,104
+antennapod,SonarQube,arquivo adicionado,20
+antennapod,SonarQube,comparável,86

@@ -1,0 +1,32 @@
+projeto,status_git,arquivo_antes,arquivo_depois,linguagem,status,complexidade_antes,complexidade_depois,delta_complexidade,magnitude_complexidade,direção
+signal,A,,app/src/main/java/org/thoughtcrime/securesms/avatar/AvatarEditorExit.kt,Kotlin,arquivo adicionado,,2,,,
+signal,M,app/src/main/java/org/thoughtcrime/securesms/avatar/text/TextAvatarCreationViewModel.kt,app/src/main/java/org/thoughtcrime/securesms/avatar/text/TextAvatarCreationViewModel.kt,Kotlin,comparável,9,7,-2,2,redução
+signal,M,app/src/main/java/org/thoughtcrime/securesms/avatar/vector/VectorAvatarCreationViewModel.kt,app/src/main/java/org/thoughtcrime/securesms/avatar/vector/VectorAvatarCreationViewModel.kt,Kotlin,comparável,6,4,-2,2,redução
+signal,M,app/src/main/java/org/thoughtcrime/securesms/wallpaper/GradientChatWallpaper.java,app/src/main/java/org/thoughtcrime/securesms/wallpaper/GradientChatWallpaper.java,Java,comparável,26,24,-2,2,redução
+signal,M,app/src/main/java/org/thoughtcrime/securesms/wallpaper/SingleColorChatWallpaper.java,app/src/main/java/org/thoughtcrime/securesms/wallpaper/SingleColorChatWallpaper.java,Java,comparável,19,19,0,0,manutenção
+signal,M,app/src/main/java/org/thoughtcrime/securesms/wallpaper/UriChatWallpaper.java,app/src/main/java/org/thoughtcrime/securesms/wallpaper/UriChatWallpaper.java,Java,comparável,29,30,1,1,aumento
+signal,M,core/serialization/src/main/java/org/signal/core/util/serialization/ACISerializer.kt,core/serialization/src/main/java/org/signal/core/util/serialization/ACISerializer.kt,Kotlin,comparável,2,0,-2,2,redução
+signal,M,core/serialization/src/main/java/org/signal/core/util/serialization/AccountEntropyPoolSerializer.kt,core/serialization/src/main/java/org/signal/core/util/serialization/AccountEntropyPoolSerializer.kt,Kotlin,comparável,2,0,-2,2,redução
+signal,M,core/serialization/src/main/java/org/signal/core/util/serialization/ByteArrayToBase64NoPaddingSerializer.kt,core/serialization/src/main/java/org/signal/core/util/serialization/ByteArrayToBase64NoPaddingSerializer.kt,Kotlin,comparável,2,0,-2,2,redução
+signal,M,core/serialization/src/main/java/org/signal/core/util/serialization/ByteArrayToBase64Serializer.kt,core/serialization/src/main/java/org/signal/core/util/serialization/ByteArrayToBase64Serializer.kt,Kotlin,comparável,2,0,-2,2,redução
+signal,M,core/serialization/src/main/java/org/signal/core/util/serialization/ByteArrayToUrlSafeBase64Serializer.kt,core/serialization/src/main/java/org/signal/core/util/serialization/ByteArrayToUrlSafeBase64Serializer.kt,Kotlin,comparável,2,0,-2,2,redução
+signal,M,core/serialization/src/main/java/org/signal/core/util/serialization/ECPublicKeyToBase64NoPaddingSerializer.kt,core/serialization/src/main/java/org/signal/core/util/serialization/ECPublicKeyToBase64NoPaddingSerializer.kt,Kotlin,comparável,2,0,-2,2,redução
+signal,M,core/serialization/src/main/java/org/signal/core/util/serialization/ECPublicKeyToBase64Serializer.kt,core/serialization/src/main/java/org/signal/core/util/serialization/ECPublicKeyToBase64Serializer.kt,Kotlin,comparável,2,0,-2,2,redução
+signal,M,core/serialization/src/main/java/org/signal/core/util/serialization/IdentityKeyToBase64NoPaddingSerializer.kt,core/serialization/src/main/java/org/signal/core/util/serialization/IdentityKeyToBase64NoPaddingSerializer.kt,Kotlin,comparável,2,0,-2,2,redução
+signal,M,core/serialization/src/main/java/org/signal/core/util/serialization/KEMPublicKeyToBase64NoPaddingSerializer.kt,core/serialization/src/main/java/org/signal/core/util/serialization/KEMPublicKeyToBase64NoPaddingSerializer.kt,Kotlin,comparável,2,0,-2,2,redução
+signal,M,core/serialization/src/main/java/org/signal/core/util/serialization/KEMPublicKeyToBase64Serializer.kt,core/serialization/src/main/java/org/signal/core/util/serialization/KEMPublicKeyToBase64Serializer.kt,Kotlin,comparável,2,0,-2,2,redução
+signal,M,core/serialization/src/main/java/org/signal/core/util/serialization/MasterKeyToBase64Serializer.kt,core/serialization/src/main/java/org/signal/core/util/serialization/MasterKeyToBase64Serializer.kt,Kotlin,comparável,2,0,-2,2,redução
+signal,M,core/serialization/src/main/java/org/signal/core/util/serialization/PniSerializer.kt,core/serialization/src/main/java/org/signal/core/util/serialization/PniSerializer.kt,Kotlin,comparável,2,0,-2,2,redução
+signal,M,core/serialization/src/main/java/org/signal/core/util/serialization/ServiceIdSerializer.kt,core/serialization/src/main/java/org/signal/core/util/serialization/ServiceIdSerializer.kt,Kotlin,comparável,2,0,-2,2,redução
+signal,A,,core/serialization/src/main/java/org/signal/core/util/serialization/StringValueSerializer.kt,Kotlin,arquivo adicionado,,3,,,
+signal,M,core/serialization/src/main/java/org/signal/core/util/serialization/UuidSerializer.kt,core/serialization/src/main/java/org/signal/core/util/serialization/UuidSerializer.kt,Kotlin,comparável,2,0,-2,2,redução
+signal,M,core/util/src/main/java/org/signal/core/util/CursorExtensions.kt,core/util/src/main/java/org/signal/core/util/CursorExtensions.kt,Kotlin,comparável,61,51,-10,10,redução
+signal,M,lintchecks/src/main/java/org/signal/lint/AlertDialogBuilderDetector.kt,lintchecks/src/main/java/org/signal/lint/AlertDialogBuilderDetector.kt,Kotlin,comparável,8,5,-3,3,redução
+signal,M,lintchecks/src/main/java/org/signal/lint/CardViewDetector.kt,lintchecks/src/main/java/org/signal/lint/CardViewDetector.kt,Kotlin,comparável,8,4,-4,4,redução
+signal,A,,lintchecks/src/main/java/org/signal/lint/DatabaseReferenceHandler.kt,Kotlin,arquivo adicionado,,8,,,
+signal,M,lintchecks/src/main/java/org/signal/lint/RecipientIdDatabaseDetector.kt,lintchecks/src/main/java/org/signal/lint/RecipientIdDatabaseDetector.kt,Kotlin,comparável,9,2,-7,7,redução
+signal,A,,lintchecks/src/main/java/org/signal/lint/ReplacementFix.kt,Kotlin,arquivo adicionado,,4,,,
+signal,M,lintchecks/src/main/java/org/signal/lint/SignalLogDetector.kt,lintchecks/src/main/java/org/signal/lint/SignalLogDetector.kt,Kotlin,comparável,11,11,0,0,manutenção
+signal,M,lintchecks/src/main/java/org/signal/lint/SystemOutPrintLnDetector.kt,lintchecks/src/main/java/org/signal/lint/SystemOutPrintLnDetector.kt,Kotlin,comparável,11,11,0,0,manutenção
+signal,M,lintchecks/src/main/java/org/signal/lint/ThreadIdDatabaseDetector.kt,lintchecks/src/main/java/org/signal/lint/ThreadIdDatabaseDetector.kt,Kotlin,comparável,9,2,-7,7,redução
+signal,M,lintchecks/src/main/java/org/signal/lint/VersionCodeDetector.kt,lintchecks/src/main/java/org/signal/lint/VersionCodeDetector.kt,Kotlin,comparável,10,10,0,0,manutenção

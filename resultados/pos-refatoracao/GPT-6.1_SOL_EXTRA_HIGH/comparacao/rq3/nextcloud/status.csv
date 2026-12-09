@@ -1,0 +1,7 @@
+projeto,ferramenta,status,quantidade
+nextcloud,CodeQL,declaração preservada,18
+nextcloud,CodeQL,sem par confiável antes,5
+nextcloud,CodeQL,sem par confiável depois,2
+nextcloud,CodeQL,tipo alterado comparável,17
+nextcloud,SonarQube,arquivo adicionado,3
+nextcloud,SonarQube,comparável,17

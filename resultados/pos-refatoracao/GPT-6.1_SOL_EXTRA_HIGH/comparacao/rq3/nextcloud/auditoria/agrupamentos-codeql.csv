@@ -1,0 +1,3 @@
+projeto,versão,arquivo,tipo,registros,sem_par,linhas
+nextcloud,antes,app/src/main/java/com/owncloud/android/datamodel/FileDataStorageManager.kt,com.owncloud.android.datamodel.T,2,0,723; 1870
+nextcloud,depois,app/src/main/java/com/owncloud/android/datamodel/FileDataStorageManager.kt,com.owncloud.android.datamodel.T,2,0,723; 1870

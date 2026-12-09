@@ -1,0 +1,34 @@
+{
+  "configuracao": {
+    "modelo": "Gemini 4 Neon High",
+    "projetos": {
+      "seriesguide": {
+        "clone": "rq3-seriesguide-gemini.git",
+        "antes": "d80704ab561a411d17c9454330930281265b72b8",
+        "depois": "0af808a0cda052e8327d76525581ff07e07b66b7",
+        "variante_sonar": "pureDebug",
+        "entradas": {
+          "antes": {
+            "sonar_csv": "resultados/pre-refatoracao/metricas-estaticas/sonar-qube/seriesguide/seriesguide-main-puredebug-arquivos-java-kotlin.csv",
+            "sonar_json": "resultados/pre-refatoracao/metricas-estaticas/sonar-qube/seriesguide/seriesguide-main-puredebug-resumo.json",
+            "codeql_csv": "resultados/pre-refatoracao/metricas-estaticas/code-ql/seriesguide/seriesguide-main-puredebug-com-testes-acoplamento-relativo.csv"
+          },
+          "depois": {
+            "sonar_csv": "resultados/pos-refatoracao/neon/metricas-estaticas/sonar-qube/seriesguide/seriesguide-main-puredebug-neon-arquivos-java-kotlin.csv",
+            "sonar_json": "resultados/pos-refatoracao/neon/metricas-estaticas/sonar-qube/seriesguide/seriesguide-main-puredebug-neon-resumo.json",
+            "codeql_csv": "resultados/pos-refatoracao/neon/metricas-estaticas/code-ql/seriesguide/seriesguide-neon-acoplamento-relativo.csv"
+          }
+        }
+      }
+    }
+  },
+  "sha256_entradas": {
+    "resultados/pre-refatoracao/metricas-estaticas/sonar-qube/seriesguide/seriesguide-main-puredebug-arquivos-java-kotlin.csv": "541be95e9e8a644bf1c835f96029b75c2af304e6961449d2445a76840367970f",
+    "resultados/pre-refatoracao/metricas-estaticas/sonar-qube/seriesguide/seriesguide-main-puredebug-resumo.json": "759909cd46e277b57a83ace132fa6d5e361bd1883d934affa5fcfdcedfd7bdee",
+    "resultados/pre-refatoracao/metricas-estaticas/code-ql/seriesguide/seriesguide-main-puredebug-com-testes-acoplamento-relativo.csv": "6203dd8a35e35ffd567e2c14bf727c6594f04506947ddd6c4dd0f60c9e30a126",
+    "resultados/pos-refatoracao/neon/metricas-estaticas/sonar-qube/seriesguide/seriesguide-main-puredebug-neon-arquivos-java-kotlin.csv": "a1c9cb0ce8600057927af6ab8568b11a21127236d4e006af2f3bd51412d08e88",
+    "resultados/pos-refatoracao/neon/metricas-estaticas/sonar-qube/seriesguide/seriesguide-main-puredebug-neon-resumo.json": "63296c8d2a672cd07c2d3dd32972f377b390bf8bbf75f30d3c02826519cbe76d",
+    "resultados/pos-refatoracao/neon/metricas-estaticas/code-ql/seriesguide/seriesguide-neon-acoplamento-relativo.csv": "1bb419ac2d62e5084f29f472b29b8b80b6507b6d6a553f52898262af66c6dfeb"
+  },
+  "sha256_diff": "291f18889e3f6305a49debecd7d5ae43009f501770ff68ec01351c6ecafa7302"
+}

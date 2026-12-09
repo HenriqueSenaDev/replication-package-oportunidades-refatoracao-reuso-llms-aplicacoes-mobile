@@ -1,0 +1,4 @@
+projeto,métrica,comparáveis,aumento,redução,manutenção,delta_líquido,soma_aumentos,soma_reduções,soma_magnitudes
+seriesguide,complexidade,17,7,7,3,-7,12,-19,31
+seriesguide,acoplamento_total,17,6,6,5,-6,10,-16,26
+seriesguide,acoplamento_codigo_fonte,17,6,5,6,-1,8,-9,17

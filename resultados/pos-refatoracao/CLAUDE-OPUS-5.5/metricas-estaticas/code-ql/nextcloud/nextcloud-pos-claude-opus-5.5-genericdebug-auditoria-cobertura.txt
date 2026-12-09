@@ -1,0 +1,52 @@
+Repository: /home/ggpinho/projetos/replication-package-oportunidades-refatoracao-reuso-llms-aplicacoes-mobile/repositorios/nextcloud-claude-opus-5.5
+Source archive: /home/ggpinho/projetos/replication-package-oportunidades-refatoracao-reuso-llms-aplicacoes-mobile/ferramentas/claude-nextcloud-codeql/run.NEEwEdxj/db/src.zip
+Tracked Java/Kotlin files: 1458
+
+Coverage by module and source set (present / tracked):
+  app                      androidTest           164/ 166
+  app                      androidTestGeneric      1/   1
+  app                      androidTestGplay        0/   1
+  app                      debug                   3/   3
+  app                      generic                 4/   4
+  app                      gplay                   0/   7
+  app                      huawei                  0/   4
+  app                      main                 1181/1184
+  app                      qa                      0/   4
+  app                      release                 0/   1
+  app                      test                   77/  77
+  app                      versionDev              0/   4
+  appscan                  main                    0/   2
+
+Missing tracked files: 28
+  In generated/build paths (review whether in scope): 0
+  Other missing paths (review; not presumed errors): 28
+    app/src/androidTest/disabledTests/AuthenticatorActivityTest.java
+    app/src/androidTest/disabledTests/uiautomator/InitialTest.java
+    app/src/androidTestGplay/java/com/nextcloud/client/di/VariantModuleTest.kt
+    app/src/gplay/java/com/nextcloud/android/appReview/InAppReviewHelperImpl.kt
+    app/src/gplay/java/com/nextcloud/client/di/VariantComponentsModule.java
+    app/src/gplay/java/com/owncloud/android/authentication/ModifiedAuthenticatorActivity.java
+    app/src/gplay/java/com/owncloud/android/services/firebase/NCFirebaseMessagingService.java
+    app/src/gplay/java/com/owncloud/android/utils/GooglePlayUtils.kt
+    app/src/gplay/java/com/owncloud/android/utils/PushUtils.java
+    app/src/gplay/java/com/owncloud/android/utils/SecurityUtils.java
+    app/src/huawei/java/com/nextcloud/android/appReview/InAppReviewHelperImpl.kt
+    app/src/huawei/java/com/nextcloud/client/di/VariantComponentsModule.java
+    app/src/huawei/java/com/owncloud/android/utils/PushUtils.java
+    app/src/huawei/java/com/owncloud/android/utils/SecurityUtils.java
+    app/src/main/java/com/nextcloud/client/di/package-info.java
+    app/src/main/java/com/owncloud/android/jobs/OfflineSyncJob.java
+    app/src/main/java/com/owncloud/android/utils/ThemeUtils.java
+    app/src/qa/java/com/nextcloud/android/appReview/InAppReviewHelperImpl.kt
+    app/src/qa/java/com/nextcloud/client/di/VariantComponentsModule.java
+    app/src/qa/java/com/owncloud/android/utils/PushUtils.java
+    app/src/qa/java/com/owncloud/android/utils/SecurityUtils.java
+    app/src/release/java/com/nextcloud/client/di/BuildTypeComponentsModule.java
+    app/src/versionDev/java/com/nextcloud/android/appReview/InAppReviewHelperImpl.kt
+    app/src/versionDev/java/com/nextcloud/client/di/VariantComponentsModule.java
+    app/src/versionDev/java/com/owncloud/android/utils/PushUtils.java
+    app/src/versionDev/java/com/owncloud/android/utils/SecurityUtils.java
+    appscan/src/main/java/com/nextcloud/appscan/AppScanActivity.kt
+    appscan/src/main/java/com/nextcloud/appscan/ScanPageContract.kt
+
+Interpretation: absent paths may be outside the selected variant or not compiled. Archive presence alone does not prove semantic extraction; inspect CodeQL logs, database elements, and representative Java/Kotlin results. Generated code must be assessed against the study's exclusion policy separately.

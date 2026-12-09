@@ -1,0 +1,8 @@
+projeto,ferramenta,status,quantidade
+seriesguide,CodeQL,declaração preservada,80
+seriesguide,CodeQL,declaração sem âncora sintática,6
+seriesguide,CodeQL,sem par confiável antes,24
+seriesguide,CodeQL,sem par confiável depois,6
+seriesguide,CodeQL,tipo alterado comparável,66
+seriesguide,SonarQube,arquivo adicionado,7
+seriesguide,SonarQube,comparável,67

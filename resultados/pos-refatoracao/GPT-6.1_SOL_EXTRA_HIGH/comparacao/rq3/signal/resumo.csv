@@ -1,0 +1,4 @@
+projeto,métrica,comparáveis,aumento,redução,manutenção,delta_líquido,soma_aumentos,soma_reduções,soma_magnitudes
+signal,complexidade,27,1,22,4,-64,1,-65,66
+signal,acoplamento_total,27,3,13,11,-10,3,-13,16
+signal,acoplamento_codigo_fonte,27,8,0,19,8,8,0,8

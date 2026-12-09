@@ -1,0 +1,34 @@
+{
+  "configuracao": {
+    "modelo": "Gemini 4 Neon High",
+    "projetos": {
+      "antennapod": {
+        "clone": "rq3-antennapod-gemini.git",
+        "antes": "f196548ce87fa92f7ab9ffaa3692e9ab5f70acfc",
+        "depois": "b5d318611039f1c6eef07241c51710e3ad08c334",
+        "variante_sonar": "playDebug",
+        "entradas": {
+          "antes": {
+            "sonar_csv": "resultados/pre-refatoracao/metricas-estaticas/sonar-qube/antennapod/antennapod-master-playdebug-arquivos-java-kotlin.csv",
+            "sonar_json": "resultados/pre-refatoracao/metricas-estaticas/sonar-qube/antennapod/antennapod-master-playdebug-resumo.json",
+            "codeql_csv": "resultados/pre-refatoracao/metricas-estaticas/code-ql/antennapod/antennapod-acoplamento-relativo.csv"
+          },
+          "depois": {
+            "sonar_csv": "resultados/pos-refatoracao/neon/metricas-estaticas/sonar-qube/antennapod/antennapod-master-playdebug-neon-arquivos-java-kotlin.csv",
+            "sonar_json": "resultados/pos-refatoracao/neon/metricas-estaticas/sonar-qube/antennapod/antennapod-master-playdebug-neon-resumo.json",
+            "codeql_csv": "resultados/pos-refatoracao/neon/metricas-estaticas/code-ql/antennapod/antennapod-neon-acoplamento-relativo.csv"
+          }
+        }
+      }
+    }
+  },
+  "sha256_entradas": {
+    "resultados/pre-refatoracao/metricas-estaticas/sonar-qube/antennapod/antennapod-master-playdebug-arquivos-java-kotlin.csv": "faa73db5ae128edc87867f84d15463d75eacf8ab9a5cc7964148d7a6aef985df",
+    "resultados/pre-refatoracao/metricas-estaticas/sonar-qube/antennapod/antennapod-master-playdebug-resumo.json": "82e05db69e398e89dd9cb9df66a854f5c6472079fc20e0e72f25fdc875809b8d",
+    "resultados/pre-refatoracao/metricas-estaticas/code-ql/antennapod/antennapod-acoplamento-relativo.csv": "7dc884b437c0ffb6a00dc57514b50a6fea5abdec96a8a358421c938f37506f1e",
+    "resultados/pos-refatoracao/neon/metricas-estaticas/sonar-qube/antennapod/antennapod-master-playdebug-neon-arquivos-java-kotlin.csv": "15d9d2c6f424ccc66411e0c81b586fd36dcffd5632789af43ae63ef961a9ba18",
+    "resultados/pos-refatoracao/neon/metricas-estaticas/sonar-qube/antennapod/antennapod-master-playdebug-neon-resumo.json": "d392a8d552b66fabf743f1d129abe4709047f8b7a82f456e1e97a25edcdb8eb3",
+    "resultados/pos-refatoracao/neon/metricas-estaticas/code-ql/antennapod/antennapod-neon-acoplamento-relativo.csv": "f63aed6493a3ad153be5ec3a24a7a8e16ecd3f7c0c67987734698e1f152fb440"
+  },
+  "sha256_diff": "984246b3977db9fa9f08bf39e1e9f310761e2a50cd09512a1b840e730b4cc52e"
+}

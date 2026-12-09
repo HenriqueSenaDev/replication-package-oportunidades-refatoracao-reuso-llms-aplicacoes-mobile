@@ -1,0 +1,4 @@
+projeto,métrica,comparáveis,aumento,redução,manutenção,delta_líquido,soma_aumentos,soma_reduções,soma_magnitudes
+antennapod,complexidade,17,4,9,4,-15,12,-27,39
+antennapod,acoplamento_total,20,4,6,10,-22,16,-38,54
+antennapod,acoplamento_codigo_fonte,20,7,3,10,-6,11,-17,28

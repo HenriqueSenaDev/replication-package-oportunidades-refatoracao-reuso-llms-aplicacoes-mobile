@@ -1,0 +1,4 @@
+projeto,versão,arquivo,tipo,registros,sem_par,linhas
+seriesguide,antes,app/src/main/java/com/battlelancer/seriesguide/shows/search/discover/TraktAddFragment.kt,<anonymous class>,3,0,150; 164; 255
+seriesguide,depois,app/src/main/java/com/battlelancer/seriesguide/shows/search/discover/TraktAddFragment.kt,<anonymous class>,3,0,150; 164; 255
+seriesguide,depois,app/src/main/java/com/battlelancer/seriesguide/util/RetrofitTools.kt,com.battlelancer.seriesguide.util.T,2,2,14; 18

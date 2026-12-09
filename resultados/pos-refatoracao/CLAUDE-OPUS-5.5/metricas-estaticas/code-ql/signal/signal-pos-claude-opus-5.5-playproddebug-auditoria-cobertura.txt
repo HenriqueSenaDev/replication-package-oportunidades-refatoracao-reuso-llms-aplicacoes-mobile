@@ -1,0 +1,203 @@
+Repository: /home/ggpinho/projetos/replication-package-oportunidades-refatoracao-reuso-llms-aplicacoes-mobile/repositorios/Signal-Android-claude-opus-5.5
+Source archive: /home/ggpinho/projetos/replication-package-oportunidades-refatoracao-reuso-llms-aplicacoes-mobile/ferramentas/claude-signal-codeql/run.LZRcm5nk/main/src.zip
+Tracked Java/Kotlin files: 6868
+
+Coverage by module and source set (present / tracked):
+  .idea                    (no src/<set>)          0/   9
+  app                      androidTest            91/  91
+  app                      benchmark               0/   1
+  app                      benchmarkShared        10/  10
+  app                      canary                  0/   1
+  app                      debug                   7/   7
+  app                      main                 3759/3759
+  app                      quickstart              0/   3
+  app                      release                 0/   2
+  app                      screenshotTest          1/   1
+  app                      spinner                 0/  20
+  app                      test                  510/ 510
+  app                      testShared              9/   9
+  baseline-profile         main                    0/   2
+  benchmark                main                    0/   9
+  build-logic/plugins      main                    3/   3
+  build-logic/tools        main                    3/   3
+  build-logic/tools        test                    0/   3
+  core/database            main                    3/   3
+  core/database            test                    3/   3
+  core/network             main                   29/  29
+  core/network             test                    5/   5
+  core/serialization       main                   16/  16
+  core/serialization       testFixtures            2/   2
+  core/ui                  main                  128/ 128
+  core/ui                  test                   26/  26
+  core/ui                  testFixtures            2/   2
+  core/util                main                  133/ 133
+  core/util                test                   34/  34
+  core/util-jvm            main                  102/ 102
+  core/util-jvm            test                   29/  29
+  demo/apng                main                    6/   6
+  demo/apng                test                    1/   1
+  demo/camera              androidTest             1/   1
+  demo/camera              main                   18/  18
+  demo/camera              test                    1/   1
+  demo/contacts            main                   10/  10
+  demo/debuglogs-viewer    main                    2/   2
+  demo/device-transfer     main                    9/   9
+  demo/donations           main                    2/   2
+  demo/image-editor        main                    6/   6
+  demo/image-editor        test                    1/   1
+  demo/list-detail         main                    7/   7
+  demo/media-keyboard      main                   11/  11
+  demo/paging              main                    5/   5
+  demo/qr                  main                    1/   1
+  demo/registration        main                   28/  28
+  demo/spinner             main                    2/   2
+  demo/video               androidTest             1/   1
+  demo/video               main                   18/  18
+  demo/video               test                    1/   1
+  fast-lint                main                   12/  12
+  fast-lint                test                    8/   8
+  feature/app-settings     main                  186/ 186
+  feature/app-settings     test                   85/  85
+  feature/camera           main                   21/  21
+  feature/camera           test                    7/   7
+  feature/chat-settings    main                   10/  10
+  feature/chat-settings    test                    2/   2
+  feature/media-keyboard   main                   49/  49
+  feature/media-keyboard   test                    7/   7
+  feature/media-overview   main                   13/  13
+  feature/media-overview   test                    1/   1
+  feature/media-send       main                   97/  97
+  feature/media-send       screenshotTest          5/   5
+  feature/media-send       test                   29/  29
+  feature/media-viewer     main                   15/  15
+  feature/media-viewer     test                    1/   1
+  feature/registration     main                  197/ 197
+  feature/registration     screenshotTest         21/  21
+  feature/registration     test                   81/  81
+  language-split-tests     main                    2/   2
+  lib/apng                 main                    2/   2
+  lib/apng                 test                    2/   2
+  lib/archive              main                   14/  14
+  lib/billing              main                    4/   4
+  lib/blurhash             main                    5/   5
+  lib/contacts             main                    2/   2
+  lib/contacts             test                    1/   1
+  lib/debuglogs-viewer     main                    1/   1
+  lib/device-transfer      main                   16/  16
+  lib/device-transfer      test                    2/   2
+  lib/donations            main                   24/  24
+  lib/donations            test                    8/   8
+  lib/emoji                main                   30/  30
+  lib/emoji                test                    3/   3
+  lib/emoji                testFixtures            1/   1
+  lib/glide                main                   24/  24
+  lib/image-editor         main                   52/  52
+  lib/image-editor         test                    1/   1
+  lib/libsignal-service    main                  370/ 370
+  lib/libsignal-service    test                   55/  55
+  lib/libsignal-service    testFixtures            1/   1
+  lib/locale               main                    7/   7
+  lib/locale               test                    6/   6
+  lib/network              main                   39/  39
+  lib/network              test                   17/  17
+  lib/paging               main                   13/  13
+  lib/paging               test                    1/   1
+  lib/password-manager     main                    6/   6
+  lib/password-manager     test                    2/   2
+  lib/photoview            main                   13/  13
+  lib/qr                   main                   11/  11
+  lib/remote-config        main                    3/   3
+  lib/remote-config        test                    2/   2
+  lib/remote-config        testFixtures            1/   1
+  lib/signal-login         main                   11/  11
+  lib/spinner              main                   13/  13
+  lib/sticky-header-grid   main                    2/   2
+  lib/storage              main                   36/  36
+  lib/storage              test                    3/   3
+  lib/storage              testFixtures            1/   1
+  lib/ui-components        main                   22/  22
+  lib/ui-components        test                    4/   4
+  lib/video                main                   46/  46
+  lib/video                test                    2/   2
+  lintchecks               main                   10/  10
+  lintchecks               test                    8/  23
+  microbenchmark           androidTest             0/   3
+  screener                 main                   11/  11
+  screener                 test                    5/   5
+  wire-handler/lib         main                    0/   2
+
+Missing tracked files: 70
+  In generated/build paths (review whether in scope): 0
+  Other missing paths (review; not presumed errors): 70
+    .idea/fileTemplates/ViewModel.kt
+    .idea/fileTemplates/internal/AnnotationType.java
+    .idea/fileTemplates/internal/Class.java
+    .idea/fileTemplates/internal/Enum.java
+    .idea/fileTemplates/internal/Interface.java
+    .idea/fileTemplates/internal/Kotlin Class.kt
+    .idea/fileTemplates/internal/Kotlin Enum.kt
+    .idea/fileTemplates/internal/Kotlin File.kt
+    .idea/fileTemplates/internal/Kotlin Interface.kt
+    app/src/benchmark/java/org/thoughtcrime/securesms/BenchmarkApplicationContext.kt
+    app/src/canary/java/org/thoughtcrime/securesms/CanaryApplicationContext.kt
+    app/src/quickstart/java/org/thoughtcrime/securesms/QuickstartApplicationContext.kt
+    app/src/quickstart/java/org/thoughtcrime/securesms/QuickstartInitializer.kt
+    app/src/quickstart/java/org/thoughtcrime/securesms/QuickstartRestoreActivity.kt
+    app/src/release/java/org/thoughtcrime/securesms/components/settings/app/internal/conversation/springboard/InternalConversationSpringboardFragment.kt
+    app/src/release/java/org/thoughtcrime/securesms/components/settings/app/internal/conversation/test/InternalConversationTestFragment.kt
+    app/src/spinner/java/org/thoughtcrime/securesms/ApiPlugin.kt
+    app/src/spinner/java/org/thoughtcrime/securesms/AttachmentPlugin.kt
+    app/src/spinner/java/org/thoughtcrime/securesms/BackupPlugin.kt
+    app/src/spinner/java/org/thoughtcrime/securesms/PluginCache.kt
+    app/src/spinner/java/org/thoughtcrime/securesms/SpinnerApplicationContext.kt
+    app/src/spinner/java/org/thoughtcrime/securesms/StorageServicePlugin.kt
+    app/src/spinner/java/org/thoughtcrime/securesms/database/AttachmentTransformer.kt
+    app/src/spinner/java/org/thoughtcrime/securesms/database/CollapsedStateTransformer.kt
+    app/src/spinner/java/org/thoughtcrime/securesms/database/GV2Transformer.kt
+    app/src/spinner/java/org/thoughtcrime/securesms/database/GV2UpdateTransformer.kt
+    app/src/spinner/java/org/thoughtcrime/securesms/database/IdPopupTransformer.kt
+    app/src/spinner/java/org/thoughtcrime/securesms/database/IsStoryTransformer.kt
+    app/src/spinner/java/org/thoughtcrime/securesms/database/KyberKeyTransformer.kt
+    app/src/spinner/java/org/thoughtcrime/securesms/database/MessageBitmaskColumnTransformer.kt
+    app/src/spinner/java/org/thoughtcrime/securesms/database/MessageRangesTransformer.kt
+    app/src/spinner/java/org/thoughtcrime/securesms/database/PollTransformer.kt
+    app/src/spinner/java/org/thoughtcrime/securesms/database/ProfileKeyCredentialTransformer.kt
+    app/src/spinner/java/org/thoughtcrime/securesms/database/RecipientTransformer.kt
+    app/src/spinner/java/org/thoughtcrime/securesms/database/SignalStoreTransformer.kt
+    app/src/spinner/java/org/thoughtcrime/securesms/database/TimestampTransformer.kt
+    baseline-profile/src/main/java/org/signal/baselineprofile/BaselineProfileGenerator.kt
+    baseline-profile/src/main/java/org/signal/baselineprofile/BenchmarkSetup.kt
+    benchmark/src/main/java/org/thoughtcrime/benchmark/BenchmarkMetrics.kt
+    benchmark/src/main/java/org/thoughtcrime/benchmark/BenchmarkSetup.kt
+    benchmark/src/main/java/org/thoughtcrime/benchmark/ConversationBenchmarks.kt
+    benchmark/src/main/java/org/thoughtcrime/benchmark/GroupMessageProcessingBenchmarks.kt
+    benchmark/src/main/java/org/thoughtcrime/benchmark/MessageProcessingBenchmarks.kt
+    benchmark/src/main/java/org/thoughtcrime/benchmark/SearchBenchmarks.kt
+    benchmark/src/main/java/org/thoughtcrime/benchmark/StartupBenchmarks.kt
+    benchmark/src/main/java/org/thoughtcrime/benchmark/ThreadDeletionBenchmarks.kt
+    benchmark/src/main/java/org/thoughtcrime/benchmark/UIDeviceExt.kt
+    build-logic/tools/src/test/java/org/signal/buildtools/PseudoLanguageTest.kt
+    build-logic/tools/src/test/java/org/signal/buildtools/SmartlingClientTest.kt
+    build-logic/tools/src/test/java/org/signal/buildtools/StaticIpResolverTest.kt
+    lintchecks/src/test/resources/AndroidAlertDialogStub.kt
+    lintchecks/src/test/resources/AndroidAnnotationStub.kt
+    lintchecks/src/test/resources/AndroidBuildStub.kt
+    lintchecks/src/test/resources/AndroidLogStub.kt
+    lintchecks/src/test/resources/AppCompatAlertDialogStub.kt
+    lintchecks/src/test/resources/AppLogStub.kt
+    lintchecks/src/test/resources/CardViewStub.kt
+    lintchecks/src/test/resources/ContextCompatStub.kt
+    lintchecks/src/test/resources/ContextStub.kt
+    lintchecks/src/test/resources/GlideLogStub.kt
+    lintchecks/src/test/resources/KotlinIOStub.kt
+    lintchecks/src/test/resources/RecipientIdDatabaseReferenceStub.kt
+    lintchecks/src/test/resources/RequiresApiStub.kt
+    lintchecks/src/test/resources/ServiceLogStub.kt
+    lintchecks/src/test/resources/ThreadIdDatabaseReferenceStub.kt
+    microbenchmark/src/androidTest/java/org/signal/microbenchmark/ProtocolBenchmarks.kt
+    microbenchmark/src/androidTest/java/org/signal/util/InMemorySignalServiceAccountDataStore.kt
+    microbenchmark/src/androidTest/java/org/signal/util/SignalClient.kt
+    wire-handler/lib/src/main/kotlin/org/signal/wire/Factory.kt
+    wire-handler/lib/src/main/kotlin/org/signal/wire/Handler.kt
+
+Interpretation: absent paths may be outside the selected variant or not compiled. Archive presence alone does not prove semantic extraction; inspect CodeQL logs, database elements, and representative Java/Kotlin results. Generated code must be assessed against the study's exclusion policy separately.

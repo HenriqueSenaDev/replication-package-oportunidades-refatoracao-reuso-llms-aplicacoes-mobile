@@ -13,7 +13,19 @@ Durante as execuções, os agentes não compilaram os projetos nem executaram te
 
 ## Métricas estáticas pós-refatoração
 
-Métricas extraídas para **AntennaPod** e **SeriesGuide** seguindo o [GUIA_DE_EXTRACAO.md](../../../metricas-estaticas/GUIA_DE_EXTRACAO.md), com as mesmas variantes, tarefas Gradle, consultas e scripts da coleta pré-refatoração. Nextcloud e Signal ainda não foram extraídos.
+[Índice dos resultados](../../README.md) · [Reprodução da RQ3](../../../metricas-estaticas/scripts/rq3/README.md) · [Consolidação e limitações](../../consolidacao-rq3/rq3-limitacoes.md)
+
+Recortes locais adicionais da RQ3: [AntennaPod](comparacao/rq3/antennapod/relatorio.md) e [SeriesGuide](comparacao/rq3/seriesguide/relatorio.md).
+
+Métricas extraídas para **AntennaPod** e **SeriesGuide** seguindo o [GUIA_DE_EXTRACAO.md](../../../metricas-estaticas/GUIA_DE_EXTRACAO.md), com as mesmas variantes, tarefas Gradle, consultas e scripts da coleta pré-refatoração.
+
+As comparações globais ficam nos relatórios do [Nextcloud Android](comparacao/nextcloud/relatorio.md) e do [Signal Android](comparacao/signal/relatorio.md). A [comparação da RQ3](comparacao/rq3/) reúne as métricas locais dos arquivos e tipos alterados. Os critérios e os CSVs de cobertura estão na [auditoria da RQ3](metricas-estaticas/auditoria-rq3/README.md).
+
+- Relatórios em PDF: [Nextcloud Android](comparacao/nextcloud/relatorio.pdf), [Signal Android](comparacao/signal/relatorio.pdf) e [RQ3](comparacao/rq3/relatorio.pdf).
+
+Os [artefatos SonarQube](metricas-estaticas/sonar-qube/) incluem CSVs por arquivo e JSONs de execução. Os [artefatos CodeQL](metricas-estaticas/code-ql/) incluem CSVs normalizados e as auditorias de cobertura do Nextcloud e do Signal.
+
+Consulte os [scripts e instruções de reprodução](../../../metricas-estaticas/scripts/claude/README.md) e o [registro de execução](metricas-estaticas/EXECUCAO.md).
 
 Arquivos gerados em [`metricas-estaticas/`](metricas-estaticas/):
 

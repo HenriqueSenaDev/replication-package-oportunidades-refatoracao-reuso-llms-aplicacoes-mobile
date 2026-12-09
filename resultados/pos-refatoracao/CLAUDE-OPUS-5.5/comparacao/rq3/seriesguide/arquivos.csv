@@ -1,0 +1,46 @@
+projeto,status_git,arquivo_antes,arquivo_depois,linguagem,status,complexidade_antes,complexidade_depois,delta_complexidade,magnitude_complexidade,direção
+seriesguide,M,app/src/main/java/com/battlelancer/seriesguide/comments/TraktCommentsLoader.kt,app/src/main/java/com/battlelancer/seriesguide/comments/TraktCommentsLoader.kt,Kotlin,comparável,14,13,-1,1,redução
+seriesguide,A,,app/src/main/java/com/battlelancer/seriesguide/extensions/SearchTermExtension.kt,Kotlin,arquivo adicionado,,6,,,
+seriesguide,M,app/src/main/java/com/battlelancer/seriesguide/extensions/WebSearchExtension.kt,app/src/main/java/com/battlelancer/seriesguide/extensions/WebSearchExtension.kt,Kotlin,comparável,6,1,-5,5,redução
+seriesguide,M,app/src/main/java/com/battlelancer/seriesguide/extensions/YouTubeExtension.kt,app/src/main/java/com/battlelancer/seriesguide/extensions/YouTubeExtension.kt,Kotlin,comparável,6,1,-5,5,redução
+seriesguide,M,app/src/main/java/com/battlelancer/seriesguide/history/TraktEpisodeHistoryLoader.kt,app/src/main/java/com/battlelancer/seriesguide/history/TraktEpisodeHistoryLoader.kt,Kotlin,comparável,10,5,-5,5,redução
+seriesguide,M,app/src/main/java/com/battlelancer/seriesguide/jobs/BaseNetworkJob.kt,app/src/main/java/com/battlelancer/seriesguide/jobs/BaseNetworkJob.kt,Kotlin,comparável,20,20,0,0,manutenção
+seriesguide,M,app/src/main/java/com/battlelancer/seriesguide/jobs/episodes/EpisodeWatchedJob.kt,app/src/main/java/com/battlelancer/seriesguide/jobs/episodes/EpisodeWatchedJob.kt,Kotlin,comparável,16,12,-4,4,redução
+seriesguide,M,app/src/main/java/com/battlelancer/seriesguide/jobs/episodes/SeasonWatchedJob.kt,app/src/main/java/com/battlelancer/seriesguide/jobs/episodes/SeasonWatchedJob.kt,Kotlin,comparável,16,12,-4,4,redução
+seriesguide,M,app/src/main/java/com/battlelancer/seriesguide/jobs/episodes/ShowWatchedJob.kt,app/src/main/java/com/battlelancer/seriesguide/jobs/episodes/ShowWatchedJob.kt,Kotlin,comparável,12,10,-2,2,redução
+seriesguide,M,app/src/main/java/com/battlelancer/seriesguide/jobs/movies/MovieCollectionJob.kt,app/src/main/java/com/battlelancer/seriesguide/jobs/movies/MovieCollectionJob.kt,Kotlin,comparável,3,1,-2,2,redução
+seriesguide,M,app/src/main/java/com/battlelancer/seriesguide/jobs/movies/MovieJob.kt,app/src/main/java/com/battlelancer/seriesguide/jobs/movies/MovieJob.kt,Kotlin,comparável,9,11,2,2,aumento
+seriesguide,M,app/src/main/java/com/battlelancer/seriesguide/jobs/movies/MovieWatchedJob.kt,app/src/main/java/com/battlelancer/seriesguide/jobs/movies/MovieWatchedJob.kt,Kotlin,comparável,4,2,-2,2,redução
+seriesguide,M,app/src/main/java/com/battlelancer/seriesguide/jobs/movies/MovieWatchlistJob.kt,app/src/main/java/com/battlelancer/seriesguide/jobs/movies/MovieWatchlistJob.kt,Kotlin,comparável,3,1,-2,2,redução
+seriesguide,M,app/src/main/java/com/battlelancer/seriesguide/movies/MoviesDiscoverLoader.kt,app/src/main/java/com/battlelancer/seriesguide/movies/MoviesDiscoverLoader.kt,Kotlin,comparável,4,3,-1,1,redução
+seriesguide,M,app/src/main/java/com/battlelancer/seriesguide/movies/TmdbMoviesDataSource.kt,app/src/main/java/com/battlelancer/seriesguide/movies/TmdbMoviesDataSource.kt,Kotlin,comparável,28,25,-3,3,redução
+seriesguide,M,app/src/main/java/com/battlelancer/seriesguide/movies/TraktFriendsMovieHistoryLoader.kt,app/src/main/java/com/battlelancer/seriesguide/movies/TraktFriendsMovieHistoryLoader.kt,Kotlin,comparável,10,3,-7,7,redução
+seriesguide,M,app/src/main/java/com/battlelancer/seriesguide/movies/collection/MovieCollectionViewModel.kt,app/src/main/java/com/battlelancer/seriesguide/movies/collection/MovieCollectionViewModel.kt,Kotlin,comparável,5,4,-1,1,redução
+seriesguide,M,app/src/main/java/com/battlelancer/seriesguide/movies/details/MovieDetailsFragment.kt,app/src/main/java/com/battlelancer/seriesguide/movies/details/MovieDetailsFragment.kt,Kotlin,comparável,77,76,-1,1,redução
+seriesguide,M,app/src/main/java/com/battlelancer/seriesguide/movies/similar/SimilarMoviesViewModel.kt,app/src/main/java/com/battlelancer/seriesguide/movies/similar/SimilarMoviesViewModel.kt,Kotlin,comparável,7,6,-1,1,redução
+seriesguide,M,app/src/main/java/com/battlelancer/seriesguide/people/PeopleFragment.kt,app/src/main/java/com/battlelancer/seriesguide/people/PeopleFragment.kt,Kotlin,comparável,22,21,-1,1,redução
+seriesguide,M,app/src/main/java/com/battlelancer/seriesguide/shows/episodes/EpisodeTools.kt,app/src/main/java/com/battlelancer/seriesguide/shows/episodes/EpisodeTools.kt,Kotlin,comparável,18,23,5,5,aumento
+seriesguide,M,app/src/main/java/com/battlelancer/seriesguide/shows/history/TraktFriendsEpisodeHistoryLoader.kt,app/src/main/java/com/battlelancer/seriesguide/shows/history/TraktFriendsEpisodeHistoryLoader.kt,Kotlin,comparável,16,10,-6,6,redução
+seriesguide,A,,app/src/main/java/com/battlelancer/seriesguide/shows/history/TraktFriendsHistoryLoader.kt,Kotlin,arquivo adicionado,,9,,,
+seriesguide,M,app/src/main/java/com/battlelancer/seriesguide/shows/history/TraktRecentEpisodeHistoryLoader.kt,app/src/main/java/com/battlelancer/seriesguide/shows/history/TraktRecentEpisodeHistoryLoader.kt,Kotlin,comparável,21,16,-5,5,redução
+seriesguide,M,app/src/main/java/com/battlelancer/seriesguide/shows/search/discover/BaseShowResultsDataSource.kt,app/src/main/java/com/battlelancer/seriesguide/shows/search/discover/BaseShowResultsDataSource.kt,Kotlin,comparável,7,5,-2,2,redução
+seriesguide,A,,app/src/main/java/com/battlelancer/seriesguide/shows/search/discover/DiscoverShowsDataSource.kt,Kotlin,arquivo adicionado,,1,,,
+seriesguide,M,app/src/main/java/com/battlelancer/seriesguide/shows/search/discover/ShowsDiscoverLiveData.kt,app/src/main/java/com/battlelancer/seriesguide/shows/search/discover/ShowsDiscoverLiveData.kt,Kotlin,comparável,7,6,-1,1,redução
+seriesguide,M,app/src/main/java/com/battlelancer/seriesguide/shows/search/discover/ShowsDiscoverPagingViewModel.kt,app/src/main/java/com/battlelancer/seriesguide/shows/search/discover/ShowsDiscoverPagingViewModel.kt,Kotlin,comparável,8,8,0,0,manutenção
+seriesguide,D,app/src/main/java/com/battlelancer/seriesguide/shows/search/discover/ShowsNewEpisodesDataSource.kt,,Kotlin,arquivo removido,1,,,,
+seriesguide,D,app/src/main/java/com/battlelancer/seriesguide/shows/search/discover/ShowsPopularDataSource.kt,,Kotlin,arquivo removido,1,,,,
+seriesguide,M,app/src/main/java/com/battlelancer/seriesguide/shows/search/discover/TraktAddLoader.kt,app/src/main/java/com/battlelancer/seriesguide/shows/search/discover/TraktAddLoader.kt,Kotlin,comparável,12,11,-1,1,redução
+seriesguide,M,app/src/main/java/com/battlelancer/seriesguide/shows/search/similar/SimilarShowsViewModel.kt,app/src/main/java/com/battlelancer/seriesguide/shows/search/similar/SimilarShowsViewModel.kt,Kotlin,comparável,12,11,-1,1,redução
+seriesguide,M,app/src/main/java/com/battlelancer/seriesguide/shows/tools/AddShowTask.kt,app/src/main/java/com/battlelancer/seriesguide/shows/tools/AddShowTask.kt,Kotlin,comparável,45,45,0,0,manutenção
+seriesguide,M,app/src/main/java/com/battlelancer/seriesguide/sync/HexagonEpisodeSync.kt,app/src/main/java/com/battlelancer/seriesguide/sync/HexagonEpisodeSync.kt,Kotlin,comparável,54,48,-6,6,redução
+seriesguide,M,app/src/main/java/com/battlelancer/seriesguide/sync/HexagonListsSync.kt,app/src/main/java/com/battlelancer/seriesguide/sync/HexagonListsSync.kt,Kotlin,comparável,45,45,0,0,manutenção
+seriesguide,M,app/src/main/java/com/battlelancer/seriesguide/sync/HexagonMovieSync.kt,app/src/main/java/com/battlelancer/seriesguide/sync/HexagonMovieSync.kt,Kotlin,comparável,34,32,-2,2,redução
+seriesguide,A,,app/src/main/java/com/battlelancer/seriesguide/sync/HexagonPaging.kt,Kotlin,arquivo adicionado,,5,,,
+seriesguide,M,app/src/main/java/com/battlelancer/seriesguide/sync/HexagonShowSync.kt,app/src/main/java/com/battlelancer/seriesguide/sync/HexagonShowSync.kt,Kotlin,comparável,64,60,-4,4,redução
+seriesguide,A,,app/src/main/java/com/battlelancer/seriesguide/tmdbapi/TmdbDates.kt,Kotlin,arquivo adicionado,,2,,,
+seriesguide,M,app/src/main/java/com/battlelancer/seriesguide/tmdbapi/TmdbTools2.kt,app/src/main/java/com/battlelancer/seriesguide/tmdbapi/TmdbTools2.kt,Kotlin,comparável,43,39,-4,4,redução
+seriesguide,M,app/src/main/java/com/battlelancer/seriesguide/traktapi/TraktComments.kt,app/src/main/java/com/battlelancer/seriesguide/traktapi/TraktComments.kt,Kotlin,comparável,16,16,0,0,manutenção
+seriesguide,A,,app/src/main/java/com/battlelancer/seriesguide/traktapi/TraktUserHistory.kt,Kotlin,arquivo adicionado,,8,,,
+seriesguide,A,,app/src/main/java/com/battlelancer/seriesguide/util/ForwardPaging.kt,Kotlin,arquivo adicionado,,4,,,
+seriesguide,A,,app/src/main/java/com/battlelancer/seriesguide/util/ServiceErrorMessages.kt,Kotlin,arquivo adicionado,,3,,,
+seriesguide,M,app/src/main/java/com/battlelancer/seriesguide/util/tasks/BaseActionTask.kt,app/src/main/java/com/battlelancer/seriesguide/util/tasks/BaseActionTask.kt,Kotlin,comparável,22,22,0,0,manutenção

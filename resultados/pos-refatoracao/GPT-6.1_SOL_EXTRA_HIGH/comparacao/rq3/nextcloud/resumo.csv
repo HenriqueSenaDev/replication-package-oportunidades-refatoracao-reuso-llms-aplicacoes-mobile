@@ -1,0 +1,4 @@
+projeto,métrica,comparáveis,aumento,redução,manutenção,delta_líquido,soma_aumentos,soma_reduções,soma_magnitudes
+nextcloud,complexidade,17,1,15,1,-53,3,-56,59
+nextcloud,acoplamento_total,17,12,2,3,11,14,-3,17
+nextcloud,acoplamento_codigo_fonte,17,12,0,5,12,12,0,12

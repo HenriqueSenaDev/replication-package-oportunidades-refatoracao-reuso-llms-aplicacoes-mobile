@@ -1,0 +1,3 @@
+projeto,versão,arquivo,tipo,registros,sem_par,linhas
+antennapod,antes,net/discovery/src/main/java/de/danoeh/antennapod/net/discovery/ItunesPodcastSearcher.java,<anonymous class>,2,0,32; 83
+antennapod,depois,net/discovery/src/main/java/de/danoeh/antennapod/net/discovery/ItunesPodcastSearcher.java,<anonymous class>,2,0,32; 80

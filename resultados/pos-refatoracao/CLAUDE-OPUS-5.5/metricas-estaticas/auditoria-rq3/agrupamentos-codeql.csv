@@ -1,0 +1,43 @@
+projeto,versão,arquivo,tipo,registros,sem_par,linhas
+nextcloud,antes,app/src/main/java/com/owncloud/android/ui/activity/FileDisplayActivity.kt,<anonymous class>,3,0,814; 1308; 1362
+nextcloud,antes,app/src/main/java/com/owncloud/android/ui/activity/ReceiveExternalFilesActivity.java,<anonymous class>,23,0,291; 329; 359; 370; 504; 525; 545; 678; 822; 854; 890; 894; 897; 914; 915; 918; 922; 926; 947; 1026; 1054; 1177; 1319
+nextcloud,antes,app/src/main/java/com/owncloud/android/utils/EncryptionUtils.java,<anonymous class>,6,0,339; 389; 442; 1216; 1270; 1489
+nextcloud,antes,app/src/main/java/com/owncloud/android/utils/EncryptionUtils.java,com.owncloud.android.utils.T,2,0,147; 155
+nextcloud,depois,app/src/main/java/com/owncloud/android/ui/activity/FileDisplayActivity.kt,<anonymous class>,3,0,814; 1308; 1362
+nextcloud,depois,app/src/main/java/com/owncloud/android/ui/activity/ReceiveExternalFilesActivity.java,<anonymous class>,23,0,290; 328; 358; 369; 503; 524; 544; 677; 821; 853; 889; 893; 896; 913; 914; 917; 921; 925; 946; 1025; 1053; 1176; 1314
+nextcloud,depois,app/src/main/java/com/owncloud/android/utils/EncryptionUtils.java,<anonymous class>,6,0,339; 389; 442; 1161; 1215; 1434
+nextcloud,depois,app/src/main/java/com/owncloud/android/utils/EncryptionUtils.java,com.owncloud.android.utils.T,2,0,147; 155
+signal,antes,app/src/main/java/org/thoughtcrime/securesms/PassphrasePromptActivity.java,<anonymous class>,5,0,97; 261; 277; 356; 362
+signal,antes,app/src/main/java/org/thoughtcrime/securesms/components/AudioView.java,<anonymous class>,10,2,93; 93; 95; 143; 172; 174; 235; 243; 434; 585
+signal,antes,app/src/main/java/org/thoughtcrime/securesms/components/DocumentView.java,<anonymous class>,4,2,66; 66; 111; 113
+signal,antes,app/src/main/java/org/thoughtcrime/securesms/components/settings/app/internal/InternalSettingsFragment.kt,<anonymous class>,3,0,193; 209; 1314
+signal,antes,app/src/main/java/org/thoughtcrime/securesms/conversation/ConversationItem.java,<anonymous class>,26,2,206; 303; 309; 1274; 1407; 1413; 1536; 1587; 1823; 1879; 1886; 1932; 2012; 2018; 2042; 2453; 2456; 2459; 2462; 2466; 2470; 2519; 2675; 2894; 2894; 2903
+signal,antes,app/src/main/java/org/thoughtcrime/securesms/conversation/ui/error/EnableCallNotificationSettingsDialog.java,<anonymous class>,8,2,79; 85; 91; 106; 106; 149; 159; 169
+signal,antes,app/src/main/java/org/thoughtcrime/securesms/giph/ui/GiphyActivityToolbar.java,<anonymous class>,4,0,51; 59; 79; 118
+signal,antes,app/src/main/java/org/thoughtcrime/securesms/messagedetails/MessageHeaderViewHolder.java,<anonymous class>,7,0,109; 146; 148; 184; 193; 220; 231
+signal,antes,app/src/main/java/org/thoughtcrime/securesms/messageprocessingalarm/RoutineMessageFetchReceiver.java,<anonymous class>,2,0,62; 64
+signal,antes,app/src/main/java/org/thoughtcrime/securesms/notifications/NotificationChannels.java,<anonymous class>,12,0,123; 202; 303; 347; 369; 415; 437; 523; 575; 580; 792; 794
+signal,antes,app/src/main/java/org/thoughtcrime/securesms/payments/preferences/addmoney/PaymentsAddMoneyFragment.java,<anonymous class>,6,2,47; 49; 51; 51; 54; 56
+signal,antes,app/src/main/java/org/thoughtcrime/securesms/revealable/ViewOnceMessageView.java,<anonymous class>,2,2,45; 45
+signal,antes,app/src/main/java/org/thoughtcrime/securesms/ringrtc/ScreenShareCapturer.kt,<anonymous class>,2,0,42; 71
+signal,antes,app/src/main/java/org/thoughtcrime/securesms/webrtc/locks/AccelerometerListener.java,<anonymous class>,2,0,135; 145
+signal,antes,core/util/src/main/java/org/signal/core/util/Util.java,org.signal.core.util.K,2,0,159; 163
+signal,antes,core/util/src/main/java/org/signal/core/util/Util.java,org.signal.core.util.T,6,0,73; 83; 235; 240; 250; 368
+signal,antes,core/util/src/main/java/org/signal/core/util/Util.java,org.signal.core.util.V,2,0,159; 163
+signal,depois,app/src/main/java/org/thoughtcrime/securesms/PassphrasePromptActivity.java,<anonymous class>,5,0,97; 261; 277; 356; 362
+signal,depois,app/src/main/java/org/thoughtcrime/securesms/components/AudioView.java,<anonymous class>,10,2,93; 93; 95; 143; 172; 174; 235; 243; 434; 585
+signal,depois,app/src/main/java/org/thoughtcrime/securesms/components/DocumentView.java,<anonymous class>,4,2,66; 66; 111; 113
+signal,depois,app/src/main/java/org/thoughtcrime/securesms/components/settings/app/internal/InternalSettingsFragment.kt,<anonymous class>,3,0,191; 207; 1310
+signal,depois,app/src/main/java/org/thoughtcrime/securesms/conversation/ConversationItem.java,<anonymous class>,26,2,206; 303; 309; 1274; 1407; 1413; 1536; 1587; 1823; 1879; 1886; 1932; 2012; 2018; 2042; 2453; 2456; 2459; 2462; 2466; 2470; 2519; 2675; 2894; 2894; 2903
+signal,depois,app/src/main/java/org/thoughtcrime/securesms/conversation/ui/error/EnableCallNotificationSettingsDialog.java,<anonymous class>,8,2,77; 83; 89; 104; 104; 147; 157; 167
+signal,depois,app/src/main/java/org/thoughtcrime/securesms/giph/ui/GiphyActivityToolbar.java,<anonymous class>,4,0,52; 60; 80; 119
+signal,depois,app/src/main/java/org/thoughtcrime/securesms/messagedetails/MessageHeaderViewHolder.java,<anonymous class>,7,0,107; 144; 146; 182; 191; 218; 229
+signal,depois,app/src/main/java/org/thoughtcrime/securesms/messageprocessingalarm/RoutineMessageFetchReceiver.java,<anonymous class>,2,0,63; 65
+signal,depois,app/src/main/java/org/thoughtcrime/securesms/notifications/NotificationChannels.java,<anonymous class>,12,0,123; 217; 318; 362; 384; 430; 452; 538; 590; 595; 807; 809
+signal,depois,app/src/main/java/org/thoughtcrime/securesms/payments/preferences/addmoney/PaymentsAddMoneyFragment.java,<anonymous class>,6,2,46; 48; 50; 50; 53; 55
+signal,depois,app/src/main/java/org/thoughtcrime/securesms/revealable/ViewOnceMessageView.java,<anonymous class>,2,2,45; 45
+signal,depois,app/src/main/java/org/thoughtcrime/securesms/ringrtc/ScreenShareCapturer.kt,<anonymous class>,2,0,42; 71
+signal,depois,app/src/main/java/org/thoughtcrime/securesms/webrtc/locks/AccelerometerListener.java,<anonymous class>,2,0,136; 146
+signal,depois,core/util/src/main/java/org/signal/core/util/Util.java,org.signal.core.util.K,2,0,159; 163
+signal,depois,core/util/src/main/java/org/signal/core/util/Util.java,org.signal.core.util.T,6,0,73; 83; 235; 240; 250; 368
+signal,depois,core/util/src/main/java/org/signal/core/util/Util.java,org.signal.core.util.V,2,0,159; 163

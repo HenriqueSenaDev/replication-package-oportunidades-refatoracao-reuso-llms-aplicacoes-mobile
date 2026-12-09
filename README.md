@@ -2,7 +2,15 @@
 
 Esta pesquisa investiga como modelos de linguagem identificam e implementam oportunidades de reúso de software em aplicativos Android desenvolvidos em Java e Kotlin. Os objetos de estudo são os projetos de código aberto AntennaPod, SeriesGuide, Nextcloud Android e Signal Android.
 
-O repositório reúne procedimentos, ferramentas, métricas extraídas e materiais para a execução da pesquisa.
+O pacote de replicação reúne os protocolos, as versões dos aplicativos, os relatórios de refatoração e os dados usados nas análises. O estudo compara Claude Opus 5.5, GPT-6.1 Sol Extra High e Gemini 4 Neon High nos quatro aplicativos listados abaixo.
+
+## Navegação do pacote
+
+- [Protocolos, prompt e referencial de reúso](llms/) · [Procedimentos por aplicativo](especificidades/)
+- [Dados pré e pós-refatoração e índices dos modelos](resultados/README.md)
+- [RQ1 e RQ2: matriz inicial, protocolo e piloto de avaliação independente](resultados/avaliacao-rq1-rq2/README.md)
+- [RQ3: tabela consolidada](resultados/consolidacao-rq3/rq3-consolidado.csv) · [Limitações e proveniência](resultados/consolidacao-rq3/rq3-limitacoes.md)
+- [Guia de extração](metricas-estaticas/GUIA_DE_EXTRACAO.md) · [Reprodução da análise local da RQ3 com os dados existentes](metricas-estaticas/scripts/rq3/README.md)
 
 ## Projetos analisados
 
@@ -32,5 +40,3 @@ Consulte [FERRAMENTAS.md](FERRAMENTAS.md) para conhecer e instalar as ferramenta
 ## Métricas estáticas
 
 Consulte [METRICAS_ESTATICAS.md](METRICAS_ESTATICAS.md) para conhecer as métricas, seus objetivos e as ferramentas utilizadas.
-
-Os [resultados antes da refatoração](resultados/README.md) estão organizados por ferramenta, com o histórico das coletas. Os [resultados após refatoração (neon)](resultados/pos-refatoracao/neon/README.md) reúnem as métricas pós-refatoração do modelo `neon` e a comparação com o baseline.
