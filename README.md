@@ -38,7 +38,7 @@ Consulte [METRICAS_ESTATICAS.md](METRICAS_ESTATICAS.md) para conhecer as métric
 1. **Prepare as ferramentas e os projetos.** Instale as versões indicadas em [FERRAMENTAS.md](FERRAMENTAS.md). O [guia de extração](metricas-estaticas/GUIA_DE_EXTRACAO.md) apresenta os comandos para clonar os projetos completos e fixar os commits originais da tabela acima, além dos requisitos para compilação.
 2. **Execute as refatorações.** Siga o [guia de refatoração com agentes](llms/GUIA_DE_REFATORACAO.md), usando o [prompt](llms/PROMPT_REFATORACAO.md) e o [referencial de reúso](llms/REFERENCIAL_REUSO_SOFTWARE.md). Cada agente trabalha em uma cópia independente de um projeto por vez, a partir do commit original. Durante essa etapa, não deve compilar, executar testes ou extrair métricas.
 3. **Extraia as métricas antes e depois.** Siga o [guia de extração](metricas-estaticas/GUIA_DE_EXTRACAO.md) e as instruções específicas de [AntennaPod](especificidades/antennapod.md), [SeriesGuide](especificidades/seriesguide.md), [Nextcloud Android](especificidades/nextcloud.md) e [Signal Android](especificidades/signal.md). Para analisar uma versão refatorada, use o respectivo commit indicado nos resultados e preserve separadamente as saídas de cada versão. A extração CodeQL exige compilar as fontes; essa compilação ocorre após a execução do agente.
-4. **Avalie as refatorações.** Consulte os relatórios dos agentes e classifique as refatorações manualmente, de forma independente.
+4. **Avalie as refatorações.** Consulte os relatórios dos agentes e use o [modelo e o guia de avaliação humana](resultados/avaliacao-humana/README.md) para classificar as intervenções independentemente, em um CSV por projeto e LLM.
 
 ## Resultados
 
